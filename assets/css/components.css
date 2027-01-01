@@ -1,5 +1,5 @@
 /* ============================================================================
-   CEUC104 — Object-Oriented Programming
+   CEUC104: Object-Oriented Programming
    components.css : Cards, panels, tables, status pills, search, buttons, callouts
    ============================================================================ */
 
@@ -216,28 +216,44 @@
   background: var(--status-published-bg);
   border-color: var(--status-published-bd);
 }
-.status-published::before { content: "✓"; font-weight: 800; }
+
+.status-published::before {
+  content: "✓";
+  font-weight: 800;
+}
 
 .status-planned {
   color: var(--status-planned-fg);
   background: var(--status-planned-bg);
   border-color: var(--status-planned-bd);
 }
-.status-planned::before { content: "◷"; font-weight: 700; }
+
+.status-planned::before {
+  content: "◷";
+  font-weight: 700;
+}
 
 .status-unavailable {
   color: var(--status-unavailable-fg);
   background: var(--status-unavailable-bg);
   border-color: var(--status-unavailable-bd);
 }
-.status-unavailable::before { content: "—"; font-weight: 700; }
+
+.status-unavailable::before {
+  content: "—";
+  font-weight: 700;
+}
 
 .status-checkpoint {
   color: var(--color-gold);
   background: var(--color-gold-soft);
   border-color: #dfc073;
 }
-.status-checkpoint::before { content: "◆"; font-size: 0.7em; }
+
+.status-checkpoint::before {
+  content: "◆";
+  font-size: 0.7em;
+}
 
 .tag {
   display: inline-block;
@@ -394,12 +410,15 @@ table.data-table {
   .schedule-desktop-only {
     display: none;
   }
+
   .schedule-cards {
     display: flex;
   }
+
   .no-js .schedule-desktop-only {
     display: block;
   }
+
   .no-js .schedule-cards {
     display: none;
   }
@@ -712,11 +731,34 @@ table.data-table {
   }
 }
 
-.mt-2 { margin-top: var(--sp-2); }
-.mt-3 { margin-top: var(--sp-3); }
-.mt-4 { margin-top: var(--sp-4); }
-.mt-6 { margin-top: var(--sp-6); }
-.mb-0 { margin-bottom: 0; }
-.mb-2 { margin-bottom: var(--sp-2); }
-.mb-3 { margin-bottom: var(--sp-3); }
-.mb-4 { margin-bottom: var(--sp-4); }
+.mt-2 {
+  margin-top: var(--sp-2);
+}
+
+.mt-3 {
+  margin-top: var(--sp-3);
+}
+
+.mt-4 {
+  margin-top: var(--sp-4);
+}
+
+.mt-6 {
+  margin-top: var(--sp-6);
+}
+
+.mb-0 {
+  margin-bottom: 0;
+}
+
+.mb-2 {
+  margin-bottom: var(--sp-2);
+}
+
+.mb-3 {
+  margin-bottom: var(--sp-3);
+}
+
+.mb-4 {
+  margin-bottom: var(--sp-4);
+}

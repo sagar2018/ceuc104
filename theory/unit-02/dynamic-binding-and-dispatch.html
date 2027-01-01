@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="en" class="no-js">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="ceuc104-root" content="../../">
-  <meta name="description" content="CEUC104 Unit 2 topic: Dynamic Behaviour, this Pointer, super/Base Class Reference, Virtual Table (vtable), Static vs. Dynamic Binding.">
-  <title>Dynamic Behaviour, this Pointer, super/Base Class Reference, Virtual Table (vtable), Static vs. Dynamic Binding (Unit 2) — CEUC104</title>
+  <meta name="description"
+    content="CEUC104 Unit 2 topic: Dynamic Behaviour, this Pointer, super/Base Class Reference, Virtual Table (vtable), Static vs. Dynamic Binding.">
+  <title>Dynamic Behaviour, this Pointer, super/Base Class Reference, Virtual Table (vtable), Static vs. Dynamic Binding
+    (Unit 2): CEUC104</title>
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/print.css" media="print">
 </head>
+
 <body data-nav="theory">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
@@ -55,44 +59,66 @@
     <div class="container page-hero-inner">
       <div>
         <p class="page-eyebrow">Unit 2 · Topic 2.4 · CO2</p>
-        <h1>Dynamic Behaviour, this Pointer, super/Base Class Reference, Virtual Table (vtable), Static vs. Dynamic Binding</h1>
+        <h1>Dynamic Behaviour, this Pointer, super/Base Class Reference, Virtual Table (vtable), Static vs. Dynamic
+          Binding</h1>
         <p class="page-lead">Part of Basic OOP Concepts: Inheritance, Polymorphism.</p>
       </div>
-      <div class="page-hero-actions"><button type="button" class="btn btn-secondary btn-sm" data-print-page>Print</button></div>
+      <div class="page-hero-actions"><button type="button" class="btn btn-secondary btn-sm"
+          data-print-page>Print</button></div>
     </div>
   </section>
 
   <main id="main-content" class="page-body">
     <div class="container">
       <div class="detail-layout has-toc">
-        <aside class="toc-box" aria-label="On this page" data-auto-toc><h2>On this page</h2></aside>
+        <aside class="toc-box" aria-label="On this page" data-auto-toc>
+          <h2>On this page</h2>
+        </aside>
         <article data-toc-source>
           <div class="meta-grid">
-            <div class="meta-item"><span class="label">Unit</span><span class="value"><a href="../../theory/unit-02/index.html">Unit 2: Basic OOP Concepts: Inheritance, Polymorphism</a></span></div>
-            <div class="meta-item"><span class="label">Outcome</span><span class="value">CO2 (Inheritance &amp; Polymorphism)</span></div>
+            <div class="meta-item"><span class="label">Unit</span><span class="value"><a
+                  href="../../theory/unit-02/index.html">Unit 2: Basic OOP Concepts: Inheritance,
+                  Polymorphism</a></span></div>
+            <div class="meta-item"><span class="label">Outcome</span><span class="value">CO2 (Inheritance &amp;
+                Polymorphism)</span></div>
             <div class="meta-item"><span class="label">Hours</span><span class="value">11 hrs (Unit 2)</span></div>
           </div>
-          <div class="callout callout-info"><strong>Java 25:</strong> Syllabus includes multiple inheritance, operator overloading, and templates as general OOP concepts. Java 25 does not support multiple class inheritance or user-defined operator overloading; it provides interfaces, method overloading, and type-erased generics.</div>
+          <div class="callout callout-info"><strong>Java 25:</strong> Syllabus includes multiple inheritance, operator
+            overloading, and templates as general OOP concepts. Java 25 does not support multiple class inheritance or
+            user-defined operator overloading; it provides interfaces, method overloading, and type-erased generics.
+          </div>
 
           <section class="panel">
             <h2 id="topic-scope">Syllabus Scope</h2>
-            <p><strong>Dynamic Behaviour, this Pointer, super/Base Class Reference, Virtual Table (vtable), Static vs. Dynamic Binding</strong></p>
-            <div class="tag-row"><span class="tag">this</span><span class="tag">super</span><span class="tag">vtable</span><span class="tag">dynamic dispatch</span><span class="tag">static binding</span><span class="tag">dynamic binding</span></div>
+            <p><strong>Dynamic Behaviour, this Pointer, super/Base Class Reference, Virtual Table (vtable), Static vs.
+                Dynamic Binding</strong></p>
+            <div class="tag-row"><span class="tag">this</span><span class="tag">super</span><span
+                class="tag">vtable</span><span class="tag">dynamic dispatch</span><span class="tag">static
+                binding</span><span class="tag">dynamic binding</span></div>
           </section>
 
           <section class="panel">
             <h2 id="related">Related References</h2>
             <ul class="mb-0">
-              <li><strong>Unit:</strong> <a href="../../theory/unit-02/index.html">Unit 2: Basic OOP Concepts: Inheritance, Polymorphism</a></li>
-              <li><strong>Related Practical(s):</strong> <a href="../../practicals/p05.html">P5: Polymorphism and Dynamic Binding</a></li>
-              <li><strong>API Documentation:</strong> <a href="https://docs.oracle.com/en/java/javase/25/docs/api/index.html" target="_blank" rel="noopener noreferrer">Java SE 25 &amp; JDK 25 API Specification</a></li>
-              <li><strong>Session Drive Folder:</strong> <a href="https://drive.google.com/drive/folders/1apCxZrq7t-Cv4c7sFjWLHn4KFwHSCqpv" target="_blank" rel="noopener noreferrer">Open Drive Folder</a></li>
+              <li><strong>Unit:</strong> <a href="../../theory/unit-02/index.html">Unit 2: Basic OOP Concepts:
+                  Inheritance, Polymorphism</a></li>
+              <li><strong>Related Practical(s):</strong> <a href="../../practicals/p05.html">P5: Polymorphism and
+                  Dynamic Binding</a></li>
+              <li><strong>API Documentation:</strong> <a
+                  href="https://docs.oracle.com/en/java/javase/25/docs/api/index.html" target="_blank"
+                  rel="noopener noreferrer">Java SE 25 &amp; JDK 25 API Specification</a></li>
+              <li><strong>Session Drive Folder:</strong> <a
+                  href="https://drive.google.com/drive/folders/1apCxZrq7t-Cv4c7sFjWLHn4KFwHSCqpv" target="_blank"
+                  rel="noopener noreferrer">Open Drive Folder</a></li>
             </ul>
           </section>
           <nav class="pager no-print" aria-label="Page pagination">
-  <a class="pager-link prev" href="../../theory/unit-02/subtype-and-parametric-polymorphism.html"><span class="pager-dir">&larr; Previous</span><span class="pager-title">Subtype Polymorphism (Method Overriding) and Parametric Polymorphism (Templates/Generics)</span></a>
-  <a class="pager-link next" href="../../theory/unit-03/interfaces-and-abstract-classes.html"><span class="pager-dir">Next &rarr;</span><span class="pager-title">Interface and Abstract Classes</span></a>
-</nav>
+            <a class="pager-link prev" href="../../theory/unit-02/subtype-and-parametric-polymorphism.html"><span
+                class="pager-dir">&larr; Previous</span><span class="pager-title">Subtype Polymorphism (Method
+                Overriding) and Parametric Polymorphism (Templates/Generics)</span></a>
+            <a class="pager-link next" href="../../theory/unit-03/interfaces-and-abstract-classes.html"><span
+                class="pager-dir">Next &rarr;</span><span class="pager-title">Interface and Abstract Classes</span></a>
+          </nav>
         </article>
       </div>
     </div>
@@ -140,4 +166,5 @@
 
   <script src="../../assets/js/navigation.js"></script>
 </body>
+
 </html>

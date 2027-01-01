@@ -1,5 +1,5 @@
 /* ============================================================================
-   CEUC104 — Theory Units & Modular Topic Registry
+   CEUC104: Theory Units & Modular Topic Registry
    Add or update a single topic entry here after dropping its HTML page or file.
    Official topic names follow the syllabus; Java 25 notes clarify non-Java terms.
    ============================================================================ */

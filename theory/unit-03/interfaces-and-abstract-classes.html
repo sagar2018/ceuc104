@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="en" class="no-js">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="ceuc104-root" content="../../">
   <meta name="description" content="CEUC104 Unit 3 topic: Interface and Abstract Classes.">
-  <title>Interface and Abstract Classes (Unit 3) — CEUC104</title>
+  <title>Interface and Abstract Classes (Unit 3): CEUC104</title>
   <link rel="stylesheet" href="../../assets/css/base.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/components.css">
   <link rel="stylesheet" href="../../assets/css/print.css" media="print">
 </head>
+
 <body data-nav="theory">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
@@ -58,41 +60,60 @@
         <h1>Interface and Abstract Classes</h1>
         <p class="page-lead">Part of Advanced OOP Concepts and Modular Programming.</p>
       </div>
-      <div class="page-hero-actions"><button type="button" class="btn btn-secondary btn-sm" data-print-page>Print</button></div>
+      <div class="page-hero-actions"><button type="button" class="btn btn-secondary btn-sm"
+          data-print-page>Print</button></div>
     </div>
   </section>
 
   <main id="main-content" class="page-body">
     <div class="container">
       <div class="detail-layout has-toc">
-        <aside class="toc-box" aria-label="On this page" data-auto-toc><h2>On this page</h2></aside>
+        <aside class="toc-box" aria-label="On this page" data-auto-toc>
+          <h2>On this page</h2>
+        </aside>
         <article data-toc-source>
           <div class="meta-grid">
-            <div class="meta-item"><span class="label">Unit</span><span class="value"><a href="../../theory/unit-03/index.html">Unit 3: Advanced OOP Concepts and Modular Programming</a></span></div>
-            <div class="meta-item"><span class="label">Outcome</span><span class="value">CO4 (Modular &amp; Robust Programming)</span></div>
+            <div class="meta-item"><span class="label">Unit</span><span class="value"><a
+                  href="../../theory/unit-03/index.html">Unit 3: Advanced OOP Concepts and Modular
+                  Programming</a></span></div>
+            <div class="meta-item"><span class="label">Outcome</span><span class="value">CO4 (Modular &amp; Robust
+                Programming)</span></div>
             <div class="meta-item"><span class="label">Hours</span><span class="value">9 hrs (Unit 3)</span></div>
           </div>
-          <div class="callout callout-info"><strong>Java 25:</strong> Syllabus mentions templates/specialization and namespaces conceptually. In Java 25, generics use type erasure (not C++ template specialization), and modular organization uses packages and the Java Platform Module System (JPMS).</div>
+          <div class="callout callout-info"><strong>Java 25:</strong> Syllabus mentions templates/specialization and
+            namespaces conceptually. In Java 25, generics use type erasure (not C++ template specialization), and
+            modular organization uses packages and the Java Platform Module System (JPMS).</div>
 
           <section class="panel">
             <h2 id="topic-scope">Syllabus Scope</h2>
             <p><strong>Interface and Abstract Classes</strong></p>
-            <div class="tag-row"><span class="tag">interface</span><span class="tag">abstract class</span><span class="tag">contract</span><span class="tag">default method</span></div>
+            <div class="tag-row"><span class="tag">interface</span><span class="tag">abstract class</span><span
+                class="tag">contract</span><span class="tag">default method</span></div>
           </section>
 
           <section class="panel">
             <h2 id="related">Related References</h2>
             <ul class="mb-0">
-              <li><strong>Unit:</strong> <a href="../../theory/unit-03/index.html">Unit 3: Advanced OOP Concepts and Modular Programming</a></li>
-              <li><strong>Related Practical(s):</strong> <a href="../../practicals/p06.html">P6: Interfaces, Abstract Classes, Exception Handling and Generics</a></li>
-              <li><strong>API Documentation:</strong> <a href="https://docs.oracle.com/en/java/javase/25/docs/api/index.html" target="_blank" rel="noopener noreferrer">Java SE 25 &amp; JDK 25 API Specification</a></li>
-              <li><strong>Session Drive Folder:</strong> <a href="https://drive.google.com/drive/folders/1apCxZrq7t-Cv4c7sFjWLHn4KFwHSCqpv" target="_blank" rel="noopener noreferrer">Open Drive Folder</a></li>
+              <li><strong>Unit:</strong> <a href="../../theory/unit-03/index.html">Unit 3: Advanced OOP Concepts and
+                  Modular Programming</a></li>
+              <li><strong>Related Practical(s):</strong> <a href="../../practicals/p06.html">P6: Interfaces, Abstract
+                  Classes, Exception Handling and Generics</a></li>
+              <li><strong>API Documentation:</strong> <a
+                  href="https://docs.oracle.com/en/java/javase/25/docs/api/index.html" target="_blank"
+                  rel="noopener noreferrer">Java SE 25 &amp; JDK 25 API Specification</a></li>
+              <li><strong>Session Drive Folder:</strong> <a
+                  href="https://drive.google.com/drive/folders/1apCxZrq7t-Cv4c7sFjWLHn4KFwHSCqpv" target="_blank"
+                  rel="noopener noreferrer">Open Drive Folder</a></li>
             </ul>
           </section>
           <nav class="pager no-print" aria-label="Page pagination">
-  <a class="pager-link prev" href="../../theory/unit-02/dynamic-binding-and-dispatch.html"><span class="pager-dir">&larr; Previous</span><span class="pager-title">Dynamic Behaviour, this Pointer, super/Base Class Reference, Virtual Table (vtable), Static vs. Dynamic Binding</span></a>
-  <a class="pager-link next" href="../../theory/unit-03/exception-hierarchy-and-design.html"><span class="pager-dir">Next &rarr;</span><span class="pager-title">Exception Hierarchy and Design Considerations</span></a>
-</nav>
+            <a class="pager-link prev" href="../../theory/unit-02/dynamic-binding-and-dispatch.html"><span
+                class="pager-dir">&larr; Previous</span><span class="pager-title">Dynamic Behaviour, this Pointer,
+                super/Base Class Reference, Virtual Table (vtable), Static vs. Dynamic Binding</span></a>
+            <a class="pager-link next" href="../../theory/unit-03/exception-hierarchy-and-design.html"><span
+                class="pager-dir">Next &rarr;</span><span class="pager-title">Exception Hierarchy and Design
+                Considerations</span></a>
+          </nav>
         </article>
       </div>
     </div>
@@ -140,4 +161,5 @@
 
   <script src="../../assets/js/navigation.js"></script>
 </body>
+
 </html>

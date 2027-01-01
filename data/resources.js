@@ -1,5 +1,5 @@
 /* ============================================================================
-   CEUC104 — Central Resources Registry
+   CEUC104: Central Resources Registry
    Contains only verified public references and approved course folder links.
    ============================================================================ */
 
@@ -59,7 +59,7 @@ window.CEUC104_DATA.resources = [
   },
   {
     id: "res-jls-25",
-    title: "The Java Language Specification — Java SE 25 Edition",
+    title: "The Java Language Specification: Java SE 25 Edition",
     category: "Java 25 Docs",
     type: "Official Specification",
     scope: "Units 1–5",
@@ -71,7 +71,7 @@ window.CEUC104_DATA.resources = [
   },
   {
     id: "res-jvms-25",
-    title: "The Java Virtual Machine Specification — Java SE 25 Edition",
+    title: "The Java Virtual Machine Specification: Java SE 25 Edition",
     category: "Java 25 Docs",
     type: "Official Specification",
     scope: "Unit 2 / Unit 3 / Unit 5",

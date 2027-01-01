@@ -1,5 +1,5 @@
 /* ============================================================================
-   CEUC104 — Shared Navigation, Path Helper & Progressive UI Enhancement
+   CEUC104: Shared Navigation, Path Helper & Progressive UI Enhancement
    ============================================================================ */
 
 (function () {
@@ -79,19 +79,19 @@
 
     header.innerHTML =
       '<div class="container header-inner">' +
-        '<a class="brand-link" href="' + esc(resolvePath("index.html")) + '">' +
-          '<span class="brand-mark" aria-hidden="true">OOP</span>' +
-          '<span class="brand-text">' +
-            '<span class="brand-code">CEUC104</span>' +
-            '<span class="brand-sub">Object-Oriented Programming &middot; Java 25</span>' +
-          "</span>" +
-        "</a>" +
-        '<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">' +
-          '<span aria-hidden="true">&#9776;</span> Menu' +
-        "</button>" +
-        '<nav id="primary-navigation" class="primary-nav" aria-label="Primary">' +
-          '<ul class="nav-list">' + navLinks + "</ul>" +
-        "</nav>" +
+      '<a class="brand-link" href="' + esc(resolvePath("index.html")) + '">' +
+      '<span class="brand-mark" aria-hidden="true">OOP</span>' +
+      '<span class="brand-text">' +
+      '<span class="brand-code">CEUC104</span>' +
+      '<span class="brand-sub">Object-Oriented Programming &middot; Java 25</span>' +
+      "</span>" +
+      "</a>" +
+      '<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">' +
+      '<span aria-hidden="true">&#9776;</span> Menu' +
+      "</button>" +
+      '<nav id="primary-navigation" class="primary-nav" aria-label="Primary">' +
+      '<ul class="nav-list">' + navLinks + "</ul>" +
+      "</nav>" +
       "</div>";
 
     var toggle = header.querySelector(".nav-toggle");
@@ -116,41 +116,41 @@
     if (!footer) return;
     footer.innerHTML =
       '<div class="container">' +
-        '<div class="footer-grid">' +
-          "<div>" +
-            "<h3>CEUC104 &mdash; Object-Oriented Programming</h3>" +
-            "<p>Charotar University of Science and Technology (CHARUSAT)</p>" +
-            "<p>B.Tech Semester II &middot; Even Semester 2026&ndash;27 &middot; Java 25</p>" +
-          "</div>" +
-          "<div>" +
-            "<h3>Course &amp; Theory</h3>" +
-            "<ul>" +
-              '<li><a href="' + esc(resolvePath("course.html")) + '">Course Overview</a></li>' +
-              '<li><a href="' + esc(resolvePath("theory.html")) + '">Theory Units</a></li>' +
-              '<li><a href="' + esc(resolvePath("sessions.html")) + '">Sessions</a></li>' +
-            "</ul>" +
-          "</div>" +
-          "<div>" +
-            "<h3>Laboratory &amp; Project</h3>" +
-            "<ul>" +
-              '<li><a href="' + esc(resolvePath("practicals.html")) + '">Practical Schedule</a></li>' +
-              '<li><a href="' + esc(resolvePath("lab-manuals.html")) + '">Lab Manuals</a></li>' +
-              '<li><a href="' + esc(resolvePath("mini-project.html")) + '">Mini Project (CECMS)</a></li>' +
-            "</ul>" +
-          "</div>" +
-          "<div>" +
-            "<h3>Assessment &amp; References</h3>" +
-            "<ul>" +
-              '<li><a href="' + esc(resolvePath("evaluation.html")) + '">Evaluation</a></li>' +
-              '<li><a href="' + esc(resolvePath("resources.html")) + '">Resources</a></li>' +
-              '<li><a href="' + esc(resolvePath("index.html")) + '">Home</a></li>' +
-            "</ul>" +
-          "</div>" +
-        "</div>" +
-        '<div class="footer-bottom">' +
-          "<span>&copy; 2026&ndash;2027 CHARUSAT</span>" +
-          "<span>CEUC104 &middot; Object-Oriented Programming</span>" +
-        "</div>" +
+      '<div class="footer-grid">' +
+      "<div>" +
+      "<h3>CEUC104 &mdash; Object-Oriented Programming</h3>" +
+      "<p>Charotar University of Science and Technology (CHARUSAT)</p>" +
+      "<p>B.Tech Semester II &middot; Even Semester 2026&ndash;27 &middot; Java 25</p>" +
+      "</div>" +
+      "<div>" +
+      "<h3>Course &amp; Theory</h3>" +
+      "<ul>" +
+      '<li><a href="' + esc(resolvePath("course.html")) + '">Course Overview</a></li>' +
+      '<li><a href="' + esc(resolvePath("theory.html")) + '">Theory Units</a></li>' +
+      '<li><a href="' + esc(resolvePath("sessions.html")) + '">Sessions</a></li>' +
+      "</ul>" +
+      "</div>" +
+      "<div>" +
+      "<h3>Laboratory &amp; Project</h3>" +
+      "<ul>" +
+      '<li><a href="' + esc(resolvePath("practicals.html")) + '">Practical Schedule</a></li>' +
+      '<li><a href="' + esc(resolvePath("lab-manuals.html")) + '">Lab Manuals</a></li>' +
+      '<li><a href="' + esc(resolvePath("mini-project.html")) + '">Mini Project (CECMS)</a></li>' +
+      "</ul>" +
+      "</div>" +
+      "<div>" +
+      "<h3>Assessment &amp; References</h3>" +
+      "<ul>" +
+      '<li><a href="' + esc(resolvePath("evaluation.html")) + '">Evaluation</a></li>' +
+      '<li><a href="' + esc(resolvePath("resources.html")) + '">Resources</a></li>' +
+      '<li><a href="' + esc(resolvePath("index.html")) + '">Home</a></li>' +
+      "</ul>" +
+      "</div>" +
+      "</div>" +
+      '<div class="footer-bottom">' +
+      "<span>&copy; 2026&ndash;2027 CHARUSAT</span>" +
+      "<span>CEUC104 &middot; Object-Oriented Programming</span>" +
+      "</div>" +
       "</div>";
   }
 

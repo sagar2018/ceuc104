@@ -1,5 +1,5 @@
 /* ============================================================================
-   CEUC104 — Theory Sessions / Lesson Plan Registry
+   CEUC104: Theory Sessions / Lesson Plan Registry
    ============================================================================ */
 
 window.CEUC104_DATA = window.CEUC104_DATA || {};

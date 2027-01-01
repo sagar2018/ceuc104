@@ -1,5 +1,5 @@
 /* ============================================================================
-   CEUC104 — Central Course, Outcomes & Evaluation Metadata
+   CEUC104: Central Course, Outcomes & Evaluation Metadata
    ============================================================================ */
 
 window.CEUC104_DATA = window.CEUC104_DATA || {};
@@ -98,7 +98,7 @@ window.CEUC104_DATA.course = {
     projectTrack: {
       label: "Mini-Project (CECMS)",
       termworkNote:
-        "Evaluated under Practical (Internal) — Termwork + Mini Project (20 marks, All syllabus) and Practical (External) — Viva (10 marks). Review checkpoints are scheduled across Weeks 4, 9, 14, and 15.",
+        "Evaluated under Practical (Internal): Termwork + Mini Project (20 marks, All syllabus) and Practical (External): Viva (10 marks). Review checkpoints are scheduled across Weeks 4, 9, 14, and 15.",
       checkpoints: [
         { id: "CP1", label: "Checkpoint 1", week: 4, dateRange: "11–17 Jan 2027", milestones: "M1–M3" },
         { id: "CP2", label: "Checkpoint 2", week: 9, dateRange: "15–21 Feb 2027", milestones: "M4–M6" },

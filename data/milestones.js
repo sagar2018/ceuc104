@@ -1,5 +1,5 @@
 /* ============================================================================
-   CEUC104 — CECMS Mini-Project & Milestones (M1–M9) Registry
+   CEUC104: CECMS Mini-Project & Milestones (M1–M9) Registry
    Official Name: Campus Event and Competition Management System (CECMS)
    Checkpoint marks are defined centrally in data/course.js (10 / 10 / 15 / 15 = 50).
    ============================================================================ */

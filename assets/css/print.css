@@ -1,5 +1,5 @@
 /* ============================================================================
-   CEUC104 — Object-Oriented Programming
+   CEUC104: Object-Oriented Programming
    print.css : Clean print stylesheet for notes, practicals, manuals & milestones
    ============================================================================ */
 
@@ -45,7 +45,10 @@
 
   .page-hero h1,
   .site-masthead h1,
-  h1, h2, h3, h4 {
+  h1,
+  h2,
+  h3,
+  h4 {
     color: #000000 !important;
     page-break-after: avoid;
     break-after: avoid;

@@ -1,5 +1,5 @@
 /* ============================================================================
-   CEUC104 — Object-Oriented Programming
+   CEUC104: Object-Oriented Programming
    layout.css : Container, header, navigation, breadcrumbs, detail grid, footer
    Note: Header is non-sticky so it never obscures anchored content or mobile viewports.
    ============================================================================ */
@@ -113,6 +113,7 @@
 .no-js .primary-nav {
   display: block;
 }
+
 .no-js .nav-toggle {
   display: none;
 }
@@ -203,7 +204,7 @@
   gap: 0.35rem;
 }
 
-.breadcrumbs li + li::before {
+.breadcrumbs li+li::before {
   content: "/";
   color: var(--border-strong);
 }
@@ -378,22 +379,52 @@
   gap: var(--sp-4);
 }
 
-.grid-2 { grid-template-columns: 1fr; }
-.grid-3 { grid-template-columns: 1fr; }
-.grid-4 { grid-template-columns: 1fr; }
-.grid-5 { grid-template-columns: 1fr; }
+.grid-2 {
+  grid-template-columns: 1fr;
+}
+
+.grid-3 {
+  grid-template-columns: 1fr;
+}
+
+.grid-4 {
+  grid-template-columns: 1fr;
+}
+
+.grid-5 {
+  grid-template-columns: 1fr;
+}
 
 @media (min-width: 600px) {
-  .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .grid-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-5 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (min-width: 960px) {
-  .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .grid-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .grid-5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
 }
 
 /* ─── Detail Page Layout (Content + Optional TOC Sidebar) ──────────────── */

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CEUC104 Milestone M9 - Concurrent Registration">
+    <title>M9: Concurrent Registration - CEUC104</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo"><h1>CEUC104</h1><p>Object-Oriented Programming</p></div>
+                <ul class="nav-menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../course.html">Course</a></li>
+                    <li><a href="../theory.html">Theory</a></li>
+                    <li><a href="../sessions.html">Sessions</a></li>
+                    <li><a href="../practicals.html">Practicals</a></li>
+                    <li><a href="../lab-manuals.html">Lab Manuals</a></li>
+                    <li><a href="../mini-project.html">Project</a></li>
+                    <li><a href="../resources.html">Resources</a></li>
+                    <li><a href="../evaluation.html">Evaluation</a></li>
+                </ul>
+                <div class="hamburger"><span></span><span></span><span></span></div>
+            </div>
+        </nav>
+    </header>
+
+    <nav class="breadcrumb">
+        <div class="container">
+            <ul class="breadcrumb-list">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../mini-project.html">Mini-Project</a></li>
+                <li class="active">M9: Concurrent Registration</li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>M9: Concurrent Registration</h1>
+                <p>Threads and Synchronization - Week 14</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="milestone-header">
+                    <div class="milestone-info">
+                        <div class="info-item"><span class="label">Week:</span><span class="value">14</span></div>
+                        <div class="info-item"><span class="label">Phase:</span><span class="value">Advanced</span></div>
+                        <div class="info-item"><span class="label">Difficulty:</span><span class="value">Advanced</span></div>
+                    </div>
+                </div>
+
+                <h2>Objective</h2>
+                <p>Implement multi-threaded registration processing for handling concurrent participant registrations. Use synchronization mechanisms to ensure data integrity when multiple threads access shared resources.</p>
+
+                <h2>Key Concepts</h2>
+                <ul class="content-list">
+                    <li>Thread creation and lifecycle</li>
+                    <li>Runnable interface</li>
+                    <li>Synchronization and locks</li>
+                    <li>Thread-safe collections</li>
+                    <li>Race conditions and deadlocks</li>
+                </ul>
+
+                <h2>Requirements</h2>
+                <div class="requirements-box">
+                    <h3>Concurrent Registration System</h3>
+                    <ul class="content-list">
+                        <li>Multiple registration threads</li>
+                        <li>Synchronized registration method</li>
+                        <li>Thread-safe participant list</li>
+                        <li>Capacity management with synchronization</li>
+                        <li>Registration conflict handling</li>
+                    </ul>
+                </div>
+
+                <h2>Deliverables</h2>
+                <ul class="content-list">
+                    <li>RegistrationWorker.java (Runnable)</li>
+                    <li>ThreadSafeEventManager.java</li>
+                    <li>Synchronization mechanisms</li>
+                    <li>M9Main.java with concurrent test scenarios</li>
+                </ul>
+
+                <div class="milestone-nav">
+                    <div><strong>Previous:</strong> <a href="m08.html">M8: Design & Reporting</a></div>
+                    <div><strong>Next:</strong> Final Submission (Week 15)</div>
+                    <div><strong>Checkpoint:</strong> Checkpoint 3 (Week 14)</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Mini-Project</h4>
+                <ul><li><a href="../mini-project.html">Project Overview</a></li></ul>
+            </div>
+            <div class="footer-section">
+                <h4>CHARUSAT</h4>
+                <p>Chandubhai S. Patel Institute of Technology</p>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 CHARUSAT. CEUC104 Course Website.</p></div>
+    </footer>
+
+    <style>
+        .milestone-header { background-color: var(--light-bg); padding: var(--spacing-lg); border-radius: var(--border-radius); margin-bottom: var(--spacing-xl); }
+        .milestone-info { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--spacing-lg); }
+        .info-item { display: flex; flex-direction: column; }
+        .info-item .label { font-weight: 600; color: var(--light-text); font-size: 0.9rem; }
+        .info-item .value { font-size: 1.5rem; color: var(--secondary-color); font-weight: 700; }
+        .requirements-box { background-color: var(--light-bg); padding: var(--spacing-lg); border-radius: var(--border-radius); margin-bottom: var(--spacing-lg); border-left: 4px solid var(--secondary-color); }
+        .milestone-nav { background-color: var(--light-bg); padding: var(--spacing-lg); border-radius: var(--border-radius); display: grid; gap: var(--spacing-md); margin-top: var(--spacing-xl); }
+        .milestone-nav a { color: var(--secondary-color); font-weight: 600; text-decoration: none; }
+        @media (max-width: 768px) { .milestone-info { grid-template-columns: 1fr; } }
+    </style>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

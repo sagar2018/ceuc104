@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CEUC104 Milestone M5 - Registration Workflows">
+    <title>M5: Registration Workflows - CEUC104</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>CEUC104</h1>
+                    <p>Object-Oriented Programming</p>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../course.html">Course</a></li>
+                    <li><a href="../theory.html">Theory</a></li>
+                    <li><a href="../sessions.html">Sessions</a></li>
+                    <li><a href="../practicals.html">Practicals</a></li>
+                    <li><a href="../lab-manuals.html">Lab Manuals</a></li>
+                    <li><a href="../mini-project.html">Project</a></li>
+                    <li><a href="../resources.html">Resources</a></li>
+                    <li><a href="../evaluation.html">Evaluation</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <nav class="breadcrumb">
+        <div class="container">
+            <ul class="breadcrumb-list">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../mini-project.html">Mini-Project</a></li>
+                <li class="active">M5: Registration Workflows</li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>M5: Registration Workflows & Eligibility</h1>
+                <p>Complex Logic and Multi-Step Processes - Weeks 6-7</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="milestone-header">
+                    <div class="milestone-info">
+                        <div class="info-item">
+                            <span class="label">Week:</span>
+                            <span class="value">6-7</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Phase:</span>
+                            <span class="value">Abstraction</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Difficulty:</span>
+                            <span class="value">Advanced</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h2>Objective</h2>
+                <p>Implement comprehensive registration workflows with multi-step eligibility checking and approval processes. Build complex business logic for participant registration with event-specific requirements.</p>
+
+                <h2>Key Concepts</h2>
+                <ul class="content-list">
+                    <li>Workflow state management</li>
+                    <li>Multi-step validation processes</li>
+                    <li>Eligibility rule engines</li>
+                    <li>Approval workflows</li>
+                </ul>
+
+                <h2>Requirements</h2>
+                <div class="requirements-box">
+                    <h3>Registration Workflow Phases</h3>
+                    <ul class="content-list">
+                        <li>Validation phase - Check participant eligibility</li>
+                        <li>Approval phase - Event-specific approval logic</li>
+                        <li>Confirmation phase - Register participant</li>
+                        <li>Notification phase - Send confirmation</li>
+                    </ul>
+                </div>
+
+                <h2>Deliverables</h2>
+                <ul class="content-list">
+                    <li>RegistrationWorkflow.java</li>
+                    <li>EligibilityEngine.java</li>
+                    <li>ApprovalHandler.java</li>
+                    <li>M5Main.java</li>
+                </ul>
+
+                <h2>Milestone Navigation</h2>
+                <div class="milestone-nav">
+                    <div><strong>Previous:</strong> <a href="m04.html">M4: Event Classification</a></div>
+                    <div><strong>Next:</strong> <a href="m06.html">M6: Validation & Collections</a></div>
+                    <div><strong>Checkpoint:</strong> Checkpoint 2 (Week 9)</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Mini-Project</h4>
+                <ul>
+                    <li><a href="../mini-project.html">Project Overview</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>CHARUSAT</h4>
+                <p>Chandubhai S. Patel Institute of Technology</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CHARUSAT. CEUC104 Course Website.</p>
+        </div>
+    </footer>
+
+    <style>
+        .milestone-header { background-color: var(--light-bg); padding: var(--spacing-lg); border-radius: var(--border-radius); margin-bottom: var(--spacing-xl); }
+        .milestone-info { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--spacing-lg); }
+        .info-item { display: flex; flex-direction: column; }
+        .info-item .label { font-weight: 600; color: var(--light-text); font-size: 0.9rem; }
+        .info-item .value { font-size: 1.5rem; color: var(--secondary-color); font-weight: 700; }
+        .requirements-box { background-color: var(--light-bg); padding: var(--spacing-lg); border-radius: var(--border-radius); margin-bottom: var(--spacing-lg); border-left: 4px solid var(--secondary-color); }
+        .milestone-nav { background-color: var(--light-bg); padding: var(--spacing-lg); border-radius: var(--border-radius); display: grid; gap: var(--spacing-md); }
+        .milestone-nav a { color: var(--secondary-color); font-weight: 600; text-decoration: none; }
+        @media (max-width: 768px) { .milestone-info { grid-template-columns: 1fr; } }
+    </style>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

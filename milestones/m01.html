@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CEUC104 Milestone M1 - Basic Event & Participant Records">
+    <title>M1: Basic Records - CEUC104</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>CEUC104</h1>
+                    <p>Object-Oriented Programming</p>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../course.html">Course</a></li>
+                    <li><a href="../theory.html">Theory</a></li>
+                    <li><a href="../sessions.html">Sessions</a></li>
+                    <li><a href="../practicals.html">Practicals</a></li>
+                    <li><a href="../lab-manuals.html">Lab Manuals</a></li>
+                    <li><a href="../mini-project.html">Project</a></li>
+                    <li><a href="../resources.html">Resources</a></li>
+                    <li><a href="../evaluation.html">Evaluation</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <nav class="breadcrumb">
+        <div class="container">
+            <ul class="breadcrumb-list">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../mini-project.html">Mini-Project</a></li>
+                <li class="active">M1: Basic Records</li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>M1: Basic Event & Participant Records</h1>
+                <p>Foundation for the CECMS Project - Week 1</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="milestone-header">
+                    <div class="milestone-info">
+                        <div class="info-item">
+                            <span class="label">Week:</span>
+                            <span class="value">1</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Phase:</span>
+                            <span class="value">Foundation</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Difficulty:</span>
+                            <span class="value">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h2>Objective</h2>
+                <p>Create basic class structures for Event and Participant entities. These foundation classes form the core data model for the entire CECMS system. Students will define attributes, constructors, and basic accessor methods.</p>
+
+                <h2>Key Concepts</h2>
+                <ul class="content-list">
+                    <li>Class definition and structure</li>
+                    <li>Attributes (fields) and their types</li>
+                    <li>Constructor patterns</li>
+                    <li>Getter methods (accessors)</li>
+                    <li>Setter methods (mutators)</li>
+                    <li>String representation (toString)</li>
+                </ul>
+
+                <h2>Requirements</h2>
+                <div class="requirements-box">
+                    <h3>Event Class</h3>
+                    <ul class="content-list">
+                        <li><strong>Attributes:</strong>
+                            <ul>
+                                <li>eventId (String): Unique event identifier</li>
+                                <li>eventName (String): Name of the event</li>
+                                <li>eventDate (String): Date in DD/MM/YYYY format</li>
+                                <li>eventCategory (String): Type of event (Seminar, Competition, Workshop, etc.)</li>
+                                <li>maxCapacity (int): Maximum participants allowed</li>
+                                <li>currentParticipants (int): Current number of registrations</li>
+                            </ul>
+                        </li>
+                        <li><strong>Methods:</strong>
+                            <ul>
+                                <li>Constructor with all parameters</li>
+                                <li>Getters for all attributes</li>
+                                <li>Setters for event name and date</li>
+                                <li>toString() method</li>
+                                <li>getAvailableSlots() - returns remaining capacity</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="requirements-box">
+                    <h3>Participant Class</h3>
+                    <ul class="content-list">
+                        <li><strong>Attributes:</strong>
+                            <ul>
+                                <li>participantId (String): Unique participant identifier</li>
+                                <li>name (String): Full name</li>
+                                <li>email (String): Email address</li>
+                                <li>department (String): Department name</li>
+                                <li>semester (int): Current semester (1-8)</li>
+                                <li>registrationDate (String): Date of registration</li>
+                            </ul>
+                        </li>
+                        <li><strong>Methods:</strong>
+                            <ul>
+                                <li>Constructor with all parameters</li>
+                                <li>Getters for all attributes</li>
+                                <li>Setters for name, email, and department</li>
+                                <li>toString() method</li>
+                                <li>isValidEmail() - basic email validation</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <h2>Sample Implementation Structure</h2>
+                <div class="code-block">
+                    <pre><code>public class Event {
+    // Attributes
+    private String eventId;
+    private String eventName;
+    private String eventDate;
+    private String eventCategory;
+    private int maxCapacity;
+    private int currentParticipants;
+
+    // Constructor
+    public Event(String eventId, String eventName, String eventDate, 
+                 String eventCategory, int maxCapacity) {
+        this.eventId = eventId;
+        this.eventName = eventName;
+        this.eventDate = eventDate;
+        this.eventCategory = eventCategory;
+        this.maxCapacity = maxCapacity;
+        this.currentParticipants = 0;
+    }
+
+    // Getters and Setters
+    public String getEventId() { return eventId; }
+    public String getEventName() { return eventName; }
+    public void setEventName(String eventName) { this.eventName = eventName; }
+    // ... other getters/setters
+
+    public int getAvailableSlots() {
+        return maxCapacity - currentParticipants;
+    }
+
+    @Override
+    public String toString() {
+        return "Event{" +
+                "eventId='" + eventId + '\'' +
+                ", eventName='" + eventName + '\'' +
+                ", eventDate='" + eventDate + '\'' +
+                ", category='" + eventCategory + '\'' +
+                ", capacity=" + maxCapacity +
+                '}';
+    }
+}
+
+public class Participant {
+    // Similar structure as Event class
+    // Define attributes for participant information
+    // Implement constructor and accessor methods
+}</code></pre>
+                </div>
+
+                <h2>Test Cases</h2>
+                <div class="test-cases">
+                    <div class="test-case">
+                        <h4>Test Case 1: Event Creation</h4>
+                        <p><strong>Input:</strong> Create Event("EVT001", "Tech Summit", "15/03/2026", "Seminar", 100)</p>
+                        <p><strong>Expected Output:</strong> Event object with correct attributes, 100 available slots</p>
+                        <p><strong>Verification:</strong> Check all getter methods return correct values</p>
+                    </div>
+                    <div class="test-case">
+                        <h4>Test Case 2: Participant Creation</h4>
+                        <p><strong>Input:</strong> Create Participant("P001", "John Doe", "john@charusat.ac.in", "CSE", 2)</p>
+                        <p><strong>Expected Output:</strong> Participant object with all details stored</p>
+                        <p><strong>Verification:</strong> Email validation should return true for valid email</p>
+                    </div>
+                    <div class="test-case">
+                        <h4>Test Case 3: Available Slots Calculation</h4>
+                        <p><strong>Input:</strong> Event with capacity 50, increment currentParticipants to 35</p>
+                        <p><strong>Expected Output:</strong> getAvailableSlots() returns 15</p>
+                        <p><strong>Verification:</strong> Formula correct: maxCapacity - currentParticipants</p>
+                    </div>
+                    <div class="test-case">
+                        <h4>Test Case 4: toString() Method</h4>
+                        <p><strong>Input:</strong> Print event and participant objects</p>
+                        <p><strong>Expected Output:</strong> Readable string representation with all key information</p>
+                        <p><strong>Verification:</strong> Output format is consistent and informative</p>
+                    </div>
+                    <div class="test-case">
+                        <h4>Test Case 5: Email Validation</h4>
+                        <p><strong>Input:</strong> Valid email "user@example.com" and invalid "invalid.email"</p>
+                        <p><strong>Expected Output:</strong> True for valid, false for invalid</p>
+                        <p><strong>Verification:</strong> Basic pattern matching for email format</p>
+                    </div>
+                </div>
+
+                <h2>Viva Questions</h2>
+                <div class="viva-questions">
+                    <div class="question">
+                        <h4>Q1: What is a class in Java? How is it different from an object?</h4>
+                        <p><strong>Answer Focus:</strong> Class is a blueprint; object is an instance. Classes define structure; objects have state.</p>
+                    </div>
+                    <div class="question">
+                        <h4>Q2: Why do we use constructors? What is the default constructor?</h4>
+                        <p><strong>Answer Focus:</strong> Constructors initialize objects. Default constructor exists even if not defined explicitly.</p>
+                    </div>
+                    <div class="question">
+                        <h4>Q3: What is the purpose of getter and setter methods?</h4>
+                        <p><strong>Answer Focus:</strong> Encapsulation: control access to private attributes, validate data before setting.</p>
+                    </div>
+                    <div class="question">
+                        <h4>Q4: How would you validate an email address in Java?</h4>
+                        <p><strong>Answer Focus:</strong> String methods (contains, indexOf), regex patterns, or Apache Commons Validator library.</p>
+                    </div>
+                    <div class="question">
+                        <h4>Q5: Why do we override the toString() method?</h4>
+                        <p><strong>Answer Focus:</strong> Provides meaningful string representation of objects; called implicitly in print statements.</p>
+                    </div>
+                </div>
+
+                <h2>Common Mistakes</h2>
+                <ul class="mistake-list">
+                    <li><strong>Forgetting 'private':</strong> Always mark attributes as private for encapsulation</li>
+                    <li><strong>No parameterized constructor:</strong> Provide constructor to initialize all attributes</li>
+                    <li><strong>Missing getter/setter methods:</strong> Follow convention: get/set + AttributeName</li>
+                    <li><strong>Not validating input:</strong> Check for null values and invalid data types</li>
+                    <li><strong>Poor toString() format:</strong> Make it readable and include key information</li>
+                </ul>
+
+                <h2>Deliverables</h2>
+                <ul class="content-list">
+                    <li>Event.java - Fully implemented Event class</li>
+                    <li>Participant.java - Fully implemented Participant class</li>
+                    <li>M1Main.java - Test driver program demonstrating both classes</li>
+                    <li>Comments and documentation for all methods</li>
+                </ul>
+
+                <h2>Related Concepts</h2>
+                <div class="related-concepts">
+                    <div class="concept-link">
+                        <h4><a href="../theory.html">Unit 1: Introduction to OOP</a></h4>
+                        <p>Classes, objects, and attributes</p>
+                    </div>
+                    <div class="concept-link">
+                        <h4><a href="../lab-manuals.html">Practical P1</a></h4>
+                        <p>Class structures and constructors</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="course-highlights">
+            <div class="container">
+                <h2>Milestone Navigation</h2>
+                <div class="milestone-nav">
+                    <div><strong>Previous:</strong> N/A (First milestone)</div>
+                    <div><strong>Next:</strong> <a href="m02.html">M2: Secure & Validate Data</a></div>
+                    <div><strong>Checkpoint:</strong> <a href="../mini-project.html">Checkpoint 1 (Week 4)</a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Mini-Project</h4>
+                <ul>
+                    <li><a href="../mini-project.html">Project Overview</a></li>
+                    <li><a href="m01.html">M1-M3: Foundations</a></li>
+                    <li><a href="m04.html">M4-M6: Abstraction</a></li>
+                    <li><a href="m07.html">M7-M9: Advanced</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Course</h4>
+                <ul>
+                    <li><a href="../theory.html">Theory Units</a></li>
+                    <li><a href="../practicals.html">Practicals</a></li>
+                    <li><a href="../evaluation.html">Evaluation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>CHARUSAT</h4>
+                <p>Chandubhai S. Patel Institute of Technology</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CHARUSAT. CEUC104 Course Website.</p>
+        </div>
+    </footer>
+
+    <style>
+        .milestone-header {
+            background-color: var(--light-bg);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .milestone-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: var(--spacing-lg);
+        }
+
+        .info-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .info-item .label {
+            font-weight: 600;
+            color: var(--light-text);
+            font-size: 0.9rem;
+        }
+
+        .info-item .value {
+            font-size: 1.5rem;
+            color: var(--secondary-color);
+            font-weight: 700;
+        }
+
+        .requirements-box {
+            background-color: var(--light-bg);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            margin-bottom: var(--spacing-lg);
+            border-left: 4px solid var(--secondary-color);
+        }
+
+        .requirements-box h3 {
+            margin-bottom: var(--spacing-md);
+            color: var(--primary-color);
+        }
+
+        .code-block {
+            background-color: #f4f4f4;
+            border: 1px solid var(--border-color);
+            border-radius: var(--border-radius);
+            padding: var(--spacing-lg);
+            margin: var(--spacing-lg) 0;
+            overflow-x: auto;
+        }
+
+        .code-block pre {
+            margin: 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .test-cases {
+            margin: var(--spacing-lg) 0;
+        }
+
+        .test-case {
+            background-color: var(--light-bg);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            margin-bottom: var(--spacing-md);
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .test-case h4 {
+            margin-bottom: var(--spacing-sm);
+            color: var(--primary-color);
+        }
+
+        .test-case p {
+            margin: var(--spacing-sm) 0;
+            font-size: 0.95rem;
+        }
+
+        .test-case strong {
+            color: var(--secondary-color);
+        }
+
+        .viva-questions {
+            margin: var(--spacing-lg) 0;
+        }
+
+        .question {
+            background-color: var(--white);
+            border: 1px solid var(--border-color);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .question h4 {
+            margin-bottom: var(--spacing-sm);
+            color: var(--secondary-color);
+        }
+
+        .question p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .mistake-list {
+            background-color: var(--light-bg);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            border-left: 4px solid #d9534f;
+        }
+
+        .mistake-list li {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .related-concepts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+
+        .concept-link {
+            background-color: var(--light-bg);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .concept-link h4 {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .concept-link a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .concept-link a:hover {
+            text-decoration: underline;
+        }
+
+        .milestone-nav {
+            background-color: var(--light-bg);
+            padding: var(--spacing-lg);
+            border-radius: var(--border-radius);
+            display: grid;
+            gap: var(--spacing-md);
+        }
+
+        .milestone-nav a {
+            color: var(--secondary-color);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .milestone-nav a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .milestone-info {
+                grid-template-columns: 1fr;
+            }
+
+            .related-concepts {
+                grid-template-columns: 1fr;
+            }
+
+            .code-block {
+                padding: var(--spacing-md);
+            }
+
+            .code-block pre {
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

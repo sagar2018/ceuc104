@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Project - CEUC104</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ── Navbar ─────────────────────────────────────────────────────────────── -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">CEUC104</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="course.html">Course Overview</a></li>
+        <li class="nav-item"><a class="nav-link" href="theory.html">Theory Units</a></li>
+        <li class="nav-item"><a class="nav-link" href="practicals.html">Practicals</a></li>
+        <li class="nav-item"><a class="nav-link active" href="mini-project.html">Mini Project</a></li>
+        <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ── Page Header ────────────────────────────────────────────────────────── -->
+<div class="page-header">
+  <div class="container">
+    <h1>Mini Project: Event Management System</h1>
+    <p class="sub">CEUC104 - Comprehensive OOP Implementation</p>
+  </div>
+</div>
+
+<!-- ── Main content ───────────────────────────────────────────────────────── -->
+<main class="container">
+
+  <!-- Project Overview -->
+  <div class="section-block">
+    <h2>Project Overview</h2>
+    <p>
+      The <strong>Comprehensive Event Management System (CECMS)</strong> is a semester-long mini project
+      where students incrementally build a complete event management application using Java.
+    </p>
+    <p>
+      The project is divided into <strong>9 progressive milestones</strong> across <strong>3 checkpoints</strong>,
+      covering all OOP concepts from basic classes to advanced features.
+    </p>
+  </div>
+
+  <!-- Project Statistics -->
+  <div class="row g-3 mb-4">
+    <div class="col-6 col-md-3">
+      <div class="stat-box">
+        <h3>9</h3>
+        <p>Milestones</p>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="stat-box">
+        <h3>3</h3>
+        <p>Checkpoints</p>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="stat-box">
+        <h3>50</h3>
+        <p>Total Marks</p>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="stat-box">
+        <h3>15</h3>
+        <p>Weeks</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Features -->
+  <div class="section-block">
+    <h2>System Features</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <h5>Core Features</h5>
+        <ul>
+          <li>Event creation and management</li>
+          <li>User registration and authentication</li>
+          <li>Event registration system</li>
+          <li>Participant management</li>
+          <li>Ticket generation</li>
+        </ul>
+      </div>
+      <div class="col-md-6">
+        <h5>Advanced Features</h5>
+        <ul>
+          <li>Payment processing</li>
+          <li>Report generation</li>
+          <li>Data persistence (file storage)</li>
+          <li>Search and filter functionality</li>
+          <li>Concurrent booking system</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Timeline -->
+  <div class="section-block">
+    <h2>Project Timeline & Checkpoints</h2>
+    
+    <h5 class="mb-3">Checkpoint 1: Weeks 1-4 (10 marks)</h5>
+    <div class="accordion mb-3" id="checkpoint1">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#m1">
+            <span class="badge bg-success me-2">M1</span> Basic Event Records
+          </button>
+        </h2>
+        <div id="m1" class="accordion-collapse collapse show" data-bs-parent="#checkpoint1">
+          <div class="accordion-body">
+            Create Event and User classes with properties and basic methods. (2.5 marks)
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m2">
+            <span class="badge bg-success me-2">M2</span> Secure & Validate Data
+          </button>
+        </h2>
+        <div id="m2" class="accordion-collapse collapse" data-bs-parent="#checkpoint1">
+          <div class="accordion-body">
+            Add validation logic, exception handling, and secure input validation. (3.75 marks)
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m3">
+            <span class="badge bg-success me-2">M3</span> Categories & Relationships
+          </button>
+        </h2>
+        <div id="m3" class="accordion-collapse collapse" data-bs-parent="#checkpoint1">
+          <div class="accordion-body">
+            Implement event categories, relationships, and inheritance hierarchy. (3.75 marks)
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h5 class="mb-3">Checkpoint 2: Weeks 5-9 (15 marks)</h5>
+    <div class="accordion mb-3" id="checkpoint2">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#m4">
+            <span class="badge bg-info me-2">M4</span> Event Classification System
+          </button>
+        </h2>
+        <div id="m4" class="accordion-collapse collapse" data-bs-parent="#checkpoint2">
+          <div class="accordion-body">
+            Implement abstract classes and polymorphism for event types. (3 marks)
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m5">
+            <span class="badge bg-info me-2">M5</span> Registration Workflows
+          </button>
+        </h2>
+        <div id="m5" class="accordion-collapse collapse" data-bs-parent="#checkpoint2">
+          <div class="accordion-body">
+            Create registration process and participant management system. (4 marks)
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m6">
+            <span class="badge bg-info me-2">M6</span> Validation & Collections
+          </button>
+        </h2>
+        <div id="m6" class="accordion-collapse collapse" data-bs-parent="#checkpoint2">
+          <div class="accordion-body">
+            Use Collections Framework for managing participants and events. (4 marks)
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m7">
+            <span class="badge bg-info me-2">M7</span> File Persistence
+          </button>
+        </h2>
+        <div id="m7" class="accordion-collapse collapse" data-bs-parent="#checkpoint2">
+          <div class="accordion-body">
+            Implement file I/O for data persistence and serialization. (4 marks)
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h5 class="mb-3">Checkpoint 3: Weeks 10-15 (25 marks)</h5>
+    <div class="accordion" id="checkpoint3">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#m8">
+            <span class="badge bg-warning me-2">M8</span> Advanced Design & Reporting
+          </button>
+        </h2>
+        <div id="m8" class="accordion-collapse collapse" data-bs-parent="#checkpoint3">
+          <div class="accordion-body">
+            Add design patterns and reporting features. (5 marks)
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m9">
+            <span class="badge bg-warning me-2">M9</span> Concurrent Registration
+          </button>
+        </h2>
+        <div id="m9" class="accordion-collapse collapse" data-bs-parent="#checkpoint3">
+          <div class="accordion-body">
+            Implement multithreading for concurrent booking and synchronization. (5 marks)
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#final">
+            <span class="badge bg-warning me-2">Final</span> Final Submission & Viva
+          </button>
+        </h2>
+        <div id="final" class="accordion-collapse collapse" data-bs-parent="#checkpoint3">
+          <div class="accordion-body">
+            Complete project submission with documentation and viva voce examination. (10 marks)
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Evaluation Criteria -->
+  <div class="section-block">
+    <h2>Evaluation Criteria</h2>
+    <div class="table-responsive">
+      <table class="table table-sm">
+        <thead>
+          <tr>
+            <th>Component</th>
+            <th>Marks</th>
+            <th>Criteria</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Checkpoint 1</td>
+            <td>10</td>
+            <td>Basic implementation, encapsulation</td>
+          </tr>
+          <tr>
+            <td>Checkpoint 2</td>
+            <td>15</td>
+            <td>OOP concepts, exception handling</td>
+          </tr>
+          <tr>
+            <td>Checkpoint 3</td>
+            <td>15</td>
+            <td>Advanced features, file I/O, threading</td>
+          </tr>
+          <tr>
+            <td>Final Viva</td>
+            <td>10</td>
+            <td>Code understanding, design decisions</td>
+          </tr>
+          <tr>
+            <td class="fw-bold">Total</td>
+            <td class="fw-bold">50</td>
+            <td>Comprehensive OOP mastery</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Requirements -->
+  <div class="section-block">
+    <h2>Project Requirements</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <h5>Functional Requirements</h5>
+        <ul class="list-unstyled">
+          <li><i class="bi bi-check-circle text-primary"></i> Event CRUD operations</li>
+          <li><i class="bi bi-check-circle text-primary"></i> User authentication</li>
+          <li><i class="bi bi-check-circle text-primary"></i> Registration workflow</li>
+          <li><i class="bi bi-check-circle text-primary"></i> Data validation</li>
+          <li><i class="bi bi-check-circle text-primary"></i> Report generation</li>
+        </ul>
+      </div>
+      <div class="col-md-6">
+        <h5>Non-Functional Requirements</h5>
+        <ul class="list-unstyled">
+          <li><i class="bi bi-check-circle text-primary"></i> OOP principles</li>
+          <li><i class="bi bi-check-circle text-primary"></i> Clean code</li>
+          <li><i class="bi bi-check-circle text-primary"></i> Proper documentation</li>
+          <li><i class="bi bi-check-circle text-primary"></i> Error handling</li>
+          <li><i class="bi bi-check-circle text-primary"></i> Performance</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Links -->
+  <div class="section-block">
+    <h2>Related Resources</h2>
+    <div class="d-flex flex-wrap gap-2">
+      <a href="theory.html" class="btn btn-primary"><i class="bi bi-book"></i> Theory Units</a>
+      <a href="practicals.html" class="btn btn-primary"><i class="bi bi-code-slash"></i> Practicals</a>
+      <a href="resources.html" class="btn btn-primary"><i class="bi bi-bookmark"></i> Resources</a>
+      <a href="course.html" class="btn btn-outline-primary"><i class="bi bi-journal-text"></i> Course Overview</a>
+    </div>
+  </div>
+
+</main>
+
+<!-- ── Footer ─────────────────────────────────────────────────────────────── -->
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>CEUC104 Object-Oriented Programming</strong></p>
+    <p>Charotar University of Science and Technology (CHARUSAT) &middot; Faculty of Technology and Engineering</p>
+    <p class="text-muted">2nd Semester &nbsp;&middot;&nbsp; Academic Year 2026–27 &nbsp;&middot;&nbsp; &copy; 2026 CHARUSAT</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

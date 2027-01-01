@@ -1,7 +1,5 @@
 /* ============================================================================
    CEUC104 — Central Course, Outcomes & Evaluation Metadata
-   Single source of truth used by index, course, mini-project, and evaluation pages.
-   Update values here only when officially approved by the course coordinator.
    ============================================================================ */
 
 window.CEUC104_DATA = window.CEUC104_DATA || {};
@@ -12,19 +10,15 @@ window.CEUC104_DATA.course = {
   program: "B.Tech Semester II",
   term: "Even Semester 2026–27",
   institution: "Charotar University of Science and Technology (CHARUSAT)",
-  facultyDivision: "Faculty of Technology and Engineering (FTE)",
   language: "Java 25",
   credits: { total: 5, theory: 3, practical: 2 },
   hoursPerWeek: { theory: 3, practical: 4, total: 7, lab1: 2, lab2: 2 },
   totalHours: { theory: 45, practical: 60, total: 105 },
   weeks: 15,
-  syllabusReference: "CEUC104 Object Oriented Programming_final_1 July 2026.docx",
-  calendarReference: "EVEN SEM Academic Calendar 2026 -27.pdf",
-  lastUpdated: "2027-01-01",
   overview:
     "CEUC104 introduces students to Object-Oriented Programming using Java 25. Students progress from core object modelling, encapsulation, and immutability through inheritance, polymorphism, abstraction, generics, exceptions, persistence, object-oriented design principles, and concurrent programming.",
   outcomesNote:
-    "Final approved Course Outcomes (CO1–CO5). Official CO descriptions are preserved without renumbering: CO3 covers object-oriented design and patterns (Unit 4), and CO4 covers modular and robust programming (Unit 3).",
+    "Official CO descriptions are preserved without renumbering: CO3 covers object-oriented design and patterns (Unit 4), and CO4 covers modular and robust programming (Unit 3).",
   courseOutcomes: [
     {
       id: "CO1",
@@ -70,29 +64,46 @@ window.CEUC104_DATA.course = {
   evaluation: {
     totalMarks: 200,
     theoryTotal: 100,
-    theorySplitConfirmed: false,
-    theorySplitNote:
-      "Theory component splits follow official institutional assessment circulars.",
     practicalTotal: 100,
-    practicalTrack: {
-      label: "Numbered Practicals (P1–P9)",
-      count: 9,
-      rawPerPractical: 20,
-      rawTotal: 180,
-      normalizedMarks: 50,
-      optionalProblemPolicy:
-        "Optional Problem C exercises carry no marks unless officially approved and announced by the course coordinator."
-    },
+    marksDistribution: [
+      {
+        section: "Theory (Internal)",
+        total: 50,
+        items: [
+          { no: 1, pedagogy: "Continuous Internal Evaluation (CIE)", marks: 20, syllabus: "Unit 1, 2" },
+          { no: 2, pedagogy: "Continuous and Comprehensive Evaluation (CCE)", marks: 20, syllabus: "Unit 1, 2, 3" },
+          { no: 3, pedagogy: "NPTEL (Programming In Java)", marks: 10, syllabus: "" }
+        ]
+      },
+      {
+        section: "Practical (Internal)",
+        total: 50,
+        items: [
+          { no: 1, pedagogy: "(CCE)", marks: 20, syllabus: "Unit 1, 2, 3" },
+          { no: 2, pedagogy: "Termwork + Mini Project", marks: 20, syllabus: "All" },
+          { no: 3, pedagogy: "Debugging Quiz", marks: 10, syllabus: "" }
+        ]
+      },
+      {
+        section: "Practical (External)",
+        total: 50,
+        items: [
+          { no: 1, pedagogy: "Viva", marks: 10, syllabus: "" },
+          { no: 2, pedagogy: "Practical Exam", marks: 40, syllabus: "" }
+        ]
+      }
+    ],
+    theoryExternalNote:
+      "Theory (External) accounts for the remaining 50 marks of the 100-mark Theory component (200 total course marks).",
     projectTrack: {
       label: "Mini-Project (CECMS)",
-      totalMarks: 50,
-      milestoneSplitNote:
-        "Marks are allocated at checkpoint level only. Individual milestone-level mark splits are not published.",
+      termworkNote:
+        "Evaluated under Practical (Internal) — Termwork + Mini Project (20 marks, All syllabus) and Practical (External) — Viva (10 marks). Review checkpoints are scheduled across Weeks 4, 9, 14, and 15.",
       checkpoints: [
-        { id: "CP1", label: "Checkpoint 1", week: 4, dateRange: "11–17 Jan 2027", milestones: "M1–M3", marks: 10 },
-        { id: "CP2", label: "Checkpoint 2", week: 9, dateRange: "15–21 Feb 2027", milestones: "M4–M6", marks: 10 },
-        { id: "CP3", label: "Checkpoint 3", week: 14, dateRange: "22–28 Mar 2027", milestones: "M7–M9", marks: 15 },
-        { id: "FINAL", label: "Final Integration, Viva & Demo", week: 15, dateRange: "29 Mar–4 Apr 2027", milestones: "Full CECMS", marks: 15 }
+        { id: "CP1", label: "Checkpoint 1", week: 4, dateRange: "11–17 Jan 2027", milestones: "M1–M3" },
+        { id: "CP2", label: "Checkpoint 2", week: 9, dateRange: "15–21 Feb 2027", milestones: "M4–M6" },
+        { id: "CP3", label: "Checkpoint 3", week: 14, dateRange: "22–28 Mar 2027", milestones: "M7–M9" },
+        { id: "FINAL", label: "Final Integration, Viva & Demo", week: 15, dateRange: "29 Mar–4 Apr 2027", milestones: "Full CECMS" }
       ]
     },
     policies: [
@@ -110,7 +121,7 @@ window.CEUC104_DATA.course = {
       },
       {
         title: "Limited Resubmission",
-        detail: "Remediation/resubmission opportunities follow the course owner's scheduled reserve windows and announced limits."
+        detail: "Remediation/resubmission opportunities follow the scheduled reserve windows and announced limits."
       },
       {
         title: "Hybrid Submission",
@@ -142,29 +153,6 @@ window.CEUC104_DATA.course = {
       year: "2024",
       isbn: "978-9393330765",
       note: "Primary reference for UML modelling, OOD, design principles, and case-study-driven Java design."
-    }
-  ],
-  syllabusConflicts: [
-    {
-      area: "Unit 3 & Unit 4 CO mapping (Final)",
-      observed:
-        "Prior website versions swapped CO3 and CO4 descriptions to match unit numbers.",
-      actionTaken:
-        "Finalized: official CO descriptions are preserved (CO3 = design → Unit 4; CO4 = modular/robust programming → Unit 3) without renumbering."
-    },
-    {
-      area: "Theory & practical assessment totals (Final)",
-      observed:
-        "Prior course.html listed unverified theory splits (20/20/60) and practical entries summing to 120.",
-      actionTaken:
-        "Finalized single-source marks model in data/course.js: 100 theory (splits per official institutional circulars) + 50 normalized practicals + 50 CECMS mini-project (10/10/15/15) = 200 total."
-    },
-    {
-      area: "Lab reserve windows vs academic calendar exams (Final)",
-      observed:
-        "Lab Weeks 8 and 12 are designated reserve/revision/review windows in the practical schedule and distinct from institute-wide academic calendar examinations.",
-      actionTaken:
-        "Week 8 and Week 12 remain labelled strictly as lab reserve windows. Official institutional examination schedules follow EVEN SEM Academic Calendar 2026 -27.pdf."
     }
   ]
 };

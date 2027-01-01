@@ -16,7 +16,6 @@ window.CEUC104_DATA.practicals = [
     unitIds: ["unit-01"],
     weeks: [2],
     parts: [],
-    rawMarks: 20,
     pagePath: "practicals/p01.html",
     relatedTopics: ["u01-intro-oop", "u01-object-model", "u01-class-object-rel", "u01-constructors-raii"],
     milestoneIds: ["M1"],
@@ -38,7 +37,6 @@ window.CEUC104_DATA.practicals = [
     unitIds: ["unit-01"],
     weeks: [3],
     parts: [],
-    rawMarks: 20,
     pagePath: "practicals/p02.html",
     relatedTopics: ["u01-encapsulation", "u01-immutability"],
     milestoneIds: ["M2"],
@@ -60,7 +58,6 @@ window.CEUC104_DATA.practicals = [
     unitIds: ["unit-01"],
     weeks: [4],
     parts: [],
-    rawMarks: 20,
     pagePath: "practicals/p03.html",
     relatedTopics: ["u01-creation-memory", "u01-copying-binding"],
     milestoneIds: ["M3"],
@@ -82,7 +79,6 @@ window.CEUC104_DATA.practicals = [
     unitIds: ["unit-02"],
     weeks: [5],
     parts: [],
-    rawMarks: 20,
     pagePath: "practicals/p04.html",
     relatedTopics: ["u02-inheritance", "u02-polymorphism-adhoc"],
     milestoneIds: ["M4"],
@@ -107,7 +103,6 @@ window.CEUC104_DATA.practicals = [
       { id: "part-a", label: "Part A", week: 6, scope: "Problem A (mandatory)" },
       { id: "part-b", label: "Part B", week: 7, scope: "Problem B (mandatory) and Problem C (optional)" }
     ],
-    rawMarks: 20,
     pagePath: "practicals/p05.html",
     relatedTopics: ["u02-subtype-parametric", "u02-dynamic-behaviour"],
     milestoneIds: ["M5"],
@@ -129,7 +124,6 @@ window.CEUC104_DATA.practicals = [
     unitIds: ["unit-03"],
     weeks: [9],
     parts: [],
-    rawMarks: 20,
     pagePath: "practicals/p06.html",
     relatedTopics: ["u03-interfaces-abstract", "u03-exceptions", "u03-generics-modules"],
     milestoneIds: ["M6"],
@@ -151,7 +145,6 @@ window.CEUC104_DATA.practicals = [
     unitIds: ["unit-03"],
     weeks: [10],
     parts: [],
-    rawMarks: 20,
     pagePath: "practicals/p07.html",
     relatedTopics: ["u03-file-io-serialization"],
     milestoneIds: ["M7"],
@@ -176,7 +169,6 @@ window.CEUC104_DATA.practicals = [
       { id: "part-a", label: "Part A", week: 11, scope: "Problem A (mandatory)" },
       { id: "part-b", label: "Part B", week: 13, scope: "Problem B (mandatory) and Problem C (optional)" }
     ],
-    rawMarks: 20,
     pagePath: "practicals/p08.html",
     relatedTopics: ["u04-ood-crc-rel", "u04-uml-modelling", "u04-solid-cohesion", "u04-design-patterns"],
     milestoneIds: ["M8"],
@@ -198,7 +190,6 @@ window.CEUC104_DATA.practicals = [
     unitIds: ["unit-05"],
     weeks: [14],
     parts: [],
-    rawMarks: 20,
     pagePath: "practicals/p09.html",
     relatedTopics: ["u05-threads-lifecycle", "u05-modern-concurrency"],
     milestoneIds: ["M9"],
@@ -308,7 +299,7 @@ window.CEUC104_DATA.labSchedule = [
     lab2Label: "M3 Categories, relationships and copies",
     lab2Ref: "milestones/m03.html",
     milestoneId: "M3",
-    checkpoint: { id: "CP1", label: "Checkpoint 1 (10 marks)" }
+    checkpoint: { id: "CP1", label: "Checkpoint 1" }
   },
   {
     weekNo: 5,
@@ -398,7 +389,7 @@ window.CEUC104_DATA.labSchedule = [
     lab2Label: "M6 Validation, exceptions and collections",
     lab2Ref: "milestones/m06.html",
     milestoneId: "M6",
-    checkpoint: { id: "CP2", label: "Checkpoint 2 (10 marks)" }
+    checkpoint: { id: "CP2", label: "Checkpoint 2" }
   },
   {
     weekNo: 10,
@@ -488,7 +479,7 @@ window.CEUC104_DATA.labSchedule = [
     lab2Label: "M9 Thread-safe concurrent registration",
     lab2Ref: "milestones/m09.html",
     milestoneId: "M9",
-    checkpoint: { id: "CP3", label: "Checkpoint 3 (15 marks)" }
+    checkpoint: { id: "CP3", label: "Checkpoint 3" }
   },
   {
     weekNo: 15,
@@ -506,6 +497,6 @@ window.CEUC104_DATA.labSchedule = [
     lab2Label: "Final integration, Git submission, viva and demonstration",
     lab2Ref: "practicals/revision-and-final.html#week-15",
     milestoneId: null,
-    checkpoint: { id: "FINAL", label: "Final (15 marks)" }
+    checkpoint: { id: "FINAL", label: "Final Viva & Demo" }
   }
 ];

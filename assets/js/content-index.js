@@ -168,40 +168,45 @@
     }).join("");
   }
 
-  /* ── SHARED SINGLE-SOURCE EVALUATION TABLE ──────────────────────────── */
+  /* ── SHARED SINGLE-SOURCE MARKS DISTRIBUTION TABLE ────────────────────── */
   function renderEvaluationSummary() {
     var targets = document.querySelectorAll("[data-eval-summary]");
     if (!targets.length || !data.course) return;
     var ev = data.course.evaluation;
-    var pt = ev.practicalTrack;
-    var pj = ev.projectTrack;
+    var groups = ev.marksDistribution || [];
+
+    var bodyHtml = groups.map(function (g) {
+      var headerRow =
+        '<tr style="background:var(--color-navy-50)">' +
+          '<th colspan="4" scope="colgroup" style="color:var(--color-navy-950);font-weight:700">' + esc(g.section) + "</th>" +
+        "</tr>";
+      var itemRows = g.items.map(function (it) {
+        return (
+          "<tr>" +
+            '<td class="num">' + esc(it.no) + "</td>" +
+            "<td>" + esc(it.pedagogy) + "</td>" +
+            '<td class="num">' + esc(it.marks) + "</td>" +
+            "<td>" + (it.syllabus ? esc(it.syllabus) : "&mdash;") + "</td>" +
+          "</tr>"
+        );
+      }).join("");
+      var totalRow =
+        '<tr style="background:var(--color-navy-100);font-weight:700">' +
+          '<td colspan="2" style="text-align:right">Total</td>' +
+          '<td class="num">' + esc(g.total) + "</td>" +
+          "<td>&mdash;</td>" +
+        "</tr>";
+      return headerRow + itemRows + totalRow;
+    }).join("");
 
     var html =
       '<div class="table-wrap">' +
         '<table class="data-table">' +
-          '<thead><tr><th>Component</th><th>Basis</th><th class="num">Marks</th></tr></thead>' +
-          "<tbody>" +
-            "<tr>" +
-              "<td><strong>Theory (Units 1&ndash;5)</strong><br><span class=\"text-xs text-muted\">" + esc(ev.theorySplitNote) + "</span></td>" +
-              "<td>3 hrs/week (45 hrs total)</td>" +
-              '<td class="num">' + ev.theoryTotal + "</td>" +
-            "</tr>" +
-            "<tr>" +
-              "<td><strong>" + esc(pt.label) + "</strong><br><span class=\"text-xs text-muted\">" + pt.count + " practicals &times; " + pt.rawPerPractical + " = " + pt.rawTotal + " raw marks, normalized to " + pt.normalizedMarks + ". " + esc(pt.optionalProblemPolicy) + "</span></td>" +
-              "<td>18 mandatory (A/B) problems</td>" +
-              '<td class="num">' + pt.normalizedMarks + "</td>" +
-            "</tr>" +
-            "<tr>" +
-              "<td><strong>" + esc(pj.label) + "</strong><br><span class=\"text-xs text-muted\">Checkpoints: Week 4 (10), Week 9 (10), Week 14 (15), Final Week 15 (15).</span></td>" +
-              "<td>9 milestones across 4 evaluations</td>" +
-              '<td class="num">' + pj.totalMarks + "</td>" +
-            "</tr>" +
-          "</tbody>" +
-          "<tfoot>" +
-            '<tr><th colspan="2">Total Course Marks (100 Theory + 100 Practical)</th><td class="num">' + ev.totalMarks + "</td></tr>" +
-          "</tfoot>" +
+          '<thead><tr><th class="num" style="width:4rem">No</th><th>Course Pedagogy</th><th class="num" style="width:6rem">Marks</th><th style="width:9rem">Syllabus</th></tr></thead>' +
+          "<tbody>" + bodyHtml + "</tbody>" +
         "</table>" +
-      "</div>";
+      "</div>" +
+      '<p class="text-xs text-muted mt-2 mb-0">' + esc(ev.theoryExternalNote || "") + "</p>";
 
     targets.forEach(function (el) { el.innerHTML = html; });
   }
@@ -218,7 +223,6 @@
           "<td>Week " + c.week + "</td>" +
           '<td class="nowrap">' + esc(c.dateRange) + "</td>" +
           "<td>" + esc(c.milestones) + "</td>" +
-          '<td class="num">' + c.marks + "</td>" +
         "</tr>"
       );
     }).join("");
@@ -226,11 +230,11 @@
     var html =
       '<div class="table-wrap">' +
         '<table class="data-table">' +
-          '<thead><tr><th>Evaluation</th><th>Week</th><th>Dates</th><th>Scope</th><th class="num">Marks</th></tr></thead>' +
+          "<thead><tr><th>Review Checkpoint</th><th>Week</th><th>Dates</th><th>Scope</th></tr></thead>" +
           "<tbody>" + rows + "</tbody>" +
-          '<tfoot><tr><th colspan="4">Total Mini-Project (CECMS) Marks</th><td class="num">' + pj.totalMarks + "</td></tr></tfoot>" +
         "</table>" +
-      "</div>";
+      "</div>" +
+      '<p class="text-xs text-muted mt-2 mb-0">' + esc(pj.termworkNote || "") + "</p>";
 
     targets.forEach(function (el) { el.innerHTML = html; });
   }
@@ -428,7 +432,7 @@
         return (
           "<tr>" +
             '<th scope="row" class="nowrap">' + esc(p.id) + "</th>" +
-            '<td><a href="' + esc(rp(p.pagePath)) + '"><strong>' + esc(p.title) + '</strong></a><br><span class="text-xs text-muted">' + wkText + " &middot; Raw " + p.rawMarks + " marks</span></td>" +
+            '<td><a href="' + esc(rp(p.pagePath)) + '"><strong>' + esc(p.title) + '</strong></a><br><span class="text-xs text-muted">' + wkText + "</span></td>" +
             '<td><ul class="plain-list" style="margin:0">' + probList + "</ul></td>" +
             '<td class="nowrap"><a href="' + esc(rp("milestones/" + p.milestoneIds[0].toLowerCase().replace(/^m(\d)$/, "m0$1") + ".html")) + '">' + esc(p.milestoneIds.join(", ")) + "</a></td>" +
           "</tr>"

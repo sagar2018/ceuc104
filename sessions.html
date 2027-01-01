@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="ceuc104-root" content="./">
+  <meta name="description" content="45-hour theory session plan for CEUC104.">
+  <title>Sessions — CEUC104</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
+</head>
+<body data-nav="sessions">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark" aria-hidden="true">OOP</span>
+        <span class="brand-text">
+          <span class="brand-code">CEUC104</span>
+          <span class="brand-sub">Object-Oriented Programming &middot; Java 25</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="course.html">Course</a></li>
+          <li><a href="theory.html">Theory</a></li>
+          <li><a href="sessions.html" class="active" aria-current="page">Sessions</a></li>
+          <li><a href="practicals.html">Practicals</a></li>
+          <li><a href="lab-manuals.html">Lab Manuals</a></li>
+          <li><a href="mini-project.html">Mini Project</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="evaluation.html">Evaluation</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="theory.html">Theory</a></li>
+        <li aria-current="page">Sessions</li>
+      </ol>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <p class="page-eyebrow">45 Theory Hours</p>
+        <h1>Theory Sessions</h1>
+        <p class="page-lead">Session-wise mapping across all five syllabus units. Lecture dates follow the official timetable.</p>
+      </div>
+      <div class="page-hero-actions">
+        <a class="btn btn-secondary btn-sm" href="https://drive.google.com/drive/folders/1apCxZrq7t-Cv4c7sFjWLHn4KFwHSCqpv" target="_blank" rel="noopener noreferrer">Session Drive Folder</a>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="page-body">
+    <div class="container">
+
+      <div class="toolbar no-print" role="search" aria-label="Filter sessions">
+        <div class="filter-field">
+          <label for="session-search">Search session title or number</label>
+          <input type="search" id="session-search" placeholder="e.g., Session 01, Inheritance">
+        </div>
+        <div class="filter-field">
+          <label for="session-unit-filter">Unit</label>
+          <select id="session-unit-filter">
+            <option value="">All units</option>
+            <option value="unit-01">Unit 1</option>
+            <option value="unit-02">Unit 2</option>
+            <option value="unit-03">Unit 3</option>
+            <option value="unit-04">Unit 4</option>
+            <option value="unit-05">Unit 5</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="session-status" class="filter-status" aria-live="polite"></p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Session</th>
+              <th>Week</th>
+              <th>Date</th>
+              <th>Unit</th>
+              <th>Topic / Block</th>
+              <th class="num">Hrs</th>
+            </tr>
+          </thead>
+          <tbody id="sessions-table-body">
+            <tr><th scope="row">01</th><td>Week 1</td><td>Per timetable</td><td>Unit 1</td><td><a href="sessions/session-01.html">Course Orientation, Java 25 Setup &amp; Introduction to OOP</a></td><td class="num">1</td></tr>
+            <tr><th scope="row">02&ndash;10</th><td>Weeks 1&ndash;4</td><td>Per timetable</td><td>Unit 1</td><td><a href="theory/unit-01/index.html">OOP Foundations</a></td><td class="num">9</td></tr>
+            <tr><th scope="row">11&ndash;21</th><td>Weeks 4&ndash;7</td><td>Per timetable</td><td>Unit 2</td><td><a href="theory/unit-02/index.html">Inheritance, Polymorphism &amp; Dynamic Dispatch</a></td><td class="num">11</td></tr>
+            <tr><th scope="row">22&ndash;30</th><td>Weeks 8&ndash;10</td><td>Per timetable</td><td>Unit 3</td><td><a href="theory/unit-03/index.html">Abstract Classes, Interfaces, Exceptions, Generics &amp; Persistence</a></td><td class="num">9</td></tr>
+            <tr><th scope="row">31&ndash;38</th><td>Weeks 11&ndash;13</td><td>Per timetable</td><td>Unit 4</td><td><a href="theory/unit-04/index.html">OOD, UML, SOLID Principles &amp; Design Patterns</a></td><td class="num">8</td></tr>
+            <tr><th scope="row">39&ndash;45</th><td>Weeks 13&ndash;15</td><td>Per timetable</td><td>Unit 5</td><td><a href="theory/unit-05/index.html">Concurrency, Reflection &amp; Type Inference</a></td><td class="num">7</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>CEUC104 &mdash; Object-Oriented Programming</h3>
+          <p>Charotar University of Science and Technology (CHARUSAT)</p>
+          <p>B.Tech Semester II &middot; Even Semester 2026&ndash;27 &middot; Java 25</p>
+        </div>
+        <div>
+          <h3>Course &amp; Theory</h3>
+          <ul>
+            <li><a href="course.html">Course Overview</a></li>
+            <li><a href="theory.html">Theory Units</a></li>
+            <li><a href="sessions.html">Sessions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Laboratory &amp; Project</h3>
+          <ul>
+            <li><a href="practicals.html">Practical Schedule</a></li>
+            <li><a href="lab-manuals.html">Lab Manuals</a></li>
+            <li><a href="mini-project.html">Mini Project (CECMS)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Assessment &amp; References</h3>
+          <ul>
+            <li><a href="evaluation.html">Evaluation</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="index.html">Home</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026&ndash;2027 CHARUSAT</span>
+        <span>CEUC104 &middot; Object-Oriented Programming</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/theory.js"></script>
+  <script src="data/sessions.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/search.js"></script>
+  <script src="assets/js/content-index.js"></script>
+</body>
+</html>

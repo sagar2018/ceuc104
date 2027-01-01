@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="ceuc104-root" content="../../">
+  <meta name="description" content="CEUC104 Unit 5 topic: Process vs Thread, Thread Model, Thread Lifecycle, Thread Creation and Management.">
+  <title>Process vs Thread, Thread Model, Thread Lifecycle, Thread Creation and Management (Unit 5) — CEUC104</title>
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/print.css" media="print">
+</head>
+<body data-nav="theory">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">OOP</span>
+        <span class="brand-text">
+          <span class="brand-code">CEUC104</span>
+          <span class="brand-sub">Object-Oriented Programming &middot; Java 25</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../course.html">Course</a></li>
+          <li><a href="../../theory.html" class="active" aria-current="page">Theory</a></li>
+          <li><a href="../../sessions.html">Sessions</a></li>
+          <li><a href="../../practicals.html">Practicals</a></li>
+          <li><a href="../../lab-manuals.html">Lab Manuals</a></li>
+          <li><a href="../../mini-project.html">Mini Project</a></li>
+          <li><a href="../../resources.html">Resources</a></li>
+          <li><a href="../../evaluation.html">Evaluation</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../../theory.html">Theory</a></li>
+        <li><a href="../../theory/unit-05/index.html">Unit 5</a></li>
+        <li aria-current="page">Topic 5.1</li>
+      </ol>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <p class="page-eyebrow">Unit 5 · Topic 5.1 · CO5</p>
+        <h1>Process vs Thread, Thread Model, Thread Lifecycle, Thread Creation and Management</h1>
+        <p class="page-lead">Part of Concurrent Programming &amp; Language Design Issues.</p>
+      </div>
+      <div class="page-hero-actions"><button type="button" class="btn btn-secondary btn-sm" data-print-page>Print</button></div>
+    </div>
+  </section>
+
+  <main id="main-content" class="page-body">
+    <div class="container">
+      <div class="detail-layout has-toc">
+        <aside class="toc-box" aria-label="On this page" data-auto-toc><h2>On this page</h2></aside>
+        <article data-toc-source>
+          <div class="meta-grid">
+            <div class="meta-item"><span class="label">Unit</span><span class="value"><a href="../../theory/unit-05/index.html">Unit 5: Concurrent Programming &amp; Language Design Issues</a></span></div>
+            <div class="meta-item"><span class="label">Outcome</span><span class="value">CO5 (Concurrency &amp; Language Features)</span></div>
+            <div class="meta-item"><span class="label">Hours</span><span class="value">7 hrs (Unit 5)</span></div>
+          </div>
+          <div class="callout callout-info"><strong>Java 25:</strong> In Java 25, concurrency covers platform threads, synchronization, java.util.concurrent executors/collections, and modern language updates such as local variable type inference (var) and standard reflection APIs.</div>
+
+          <section class="panel">
+            <h2 id="topic-scope">Syllabus Scope</h2>
+            <p><strong>Process vs Thread, Thread Model, Thread Lifecycle, Thread Creation and Management</strong></p>
+            <div class="tag-row"><span class="tag">thread</span><span class="tag">process</span><span class="tag">lifecycle</span><span class="tag">runnable</span><span class="tag">synchronization</span></div>
+          </section>
+
+          <section class="panel">
+            <h2 id="related">Related References</h2>
+            <ul class="mb-0">
+              <li><strong>Unit:</strong> <a href="../../theory/unit-05/index.html">Unit 5: Concurrent Programming &amp; Language Design Issues</a></li>
+              <li><strong>Related Practical(s):</strong> <a href="../../practicals/p09.html">P9: Multithreading and Concurrent Programming</a></li>
+              <li><strong>API Documentation:</strong> <a href="https://docs.oracle.com/en/java/javase/25/docs/api/index.html" target="_blank" rel="noopener noreferrer">Java SE 25 &amp; JDK 25 API Specification</a></li>
+              <li><strong>Session Drive Folder:</strong> <a href="https://drive.google.com/drive/folders/1apCxZrq7t-Cv4c7sFjWLHn4KFwHSCqpv" target="_blank" rel="noopener noreferrer">Open Drive Folder</a></li>
+            </ul>
+          </section>
+          <nav class="pager no-print" aria-label="Page pagination">
+  <a class="pager-link prev" href="../../theory/unit-04/design-patterns-and-tradeoffs.html"><span class="pager-dir">&larr; Previous</span><span class="pager-title">Interface-Based vs Inheritance-Based Design, Design Patterns, Common Mistakes, Mixins, Traits and Protocols</span></a>
+  <a class="pager-link next" href="../../theory/unit-05/modern-concurrency-and-executors.html"><span class="pager-dir">Next &rarr;</span><span class="pager-title">Modern Concurrent Programming: Concurrent Collections, Futures, Executors, Parallel Streams and Actor Model Basics</span></a>
+</nav>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>CEUC104 &mdash; Object-Oriented Programming</h3>
+          <p>Charotar University of Science and Technology (CHARUSAT)</p>
+          <p>B.Tech Semester II &middot; Even Semester 2026&ndash;27 &middot; Java 25</p>
+        </div>
+        <div>
+          <h3>Course &amp; Theory</h3>
+          <ul>
+            <li><a href="../../course.html">Course Overview</a></li>
+            <li><a href="../../theory.html">Theory Units</a></li>
+            <li><a href="../../sessions.html">Sessions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Laboratory &amp; Project</h3>
+          <ul>
+            <li><a href="../../practicals.html">Practical Schedule</a></li>
+            <li><a href="../../lab-manuals.html">Lab Manuals</a></li>
+            <li><a href="../../mini-project.html">Mini Project (CECMS)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Assessment &amp; References</h3>
+          <ul>
+            <li><a href="../../evaluation.html">Evaluation</a></li>
+            <li><a href="../../resources.html">Resources</a></li>
+            <li><a href="../../index.html">Home</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026&ndash;2027 CHARUSAT</span>
+        <span>CEUC104 &middot; Object-Oriented Programming</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/navigation.js"></script>
+</body>
+</html>

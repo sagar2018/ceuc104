@@ -1,494 +1,136 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CEUC104 Milestone M3 - Categories, Relationships & Copies">
-    <title>M3: Categories & Relationships - CEUC104</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="../assets/css/responsive.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="ceuc104-root" content="../">
+  <meta name="description" content="CEUC104 CECMS Milestone M3: Categories, relationships and copies.">
+  <title>M3: Categories, relationships and copies — CEUC104</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/print.css" media="print">
 </head>
-<body>
-    <header class="header">
-        <nav class="navbar">
-            <div class="nav-container">
-                <div class="logo">
-                    <h1>CEUC104</h1>
-                    <p>Object-Oriented Programming</p>
-                </div>
-                <ul class="nav-menu">
-                    <li><a href="../index.html">Home</a></li>
-                    <li><a href="../course.html">Course</a></li>
-                    <li><a href="../theory.html">Theory</a></li>
-                    <li><a href="../sessions.html">Sessions</a></li>
-                    <li><a href="../practicals.html">Practicals</a></li>
-                    <li><a href="../lab-manuals.html">Lab Manuals</a></li>
-                    <li><a href="../mini-project.html">Project</a></li>
-                    <li><a href="../resources.html">Resources</a></li>
-                    <li><a href="../evaluation.html">Evaluation</a></li>
-                </ul>
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
-        </nav>
-    </header>
+<body data-nav="mini-project">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <nav class="breadcrumb">
-        <div class="container">
-            <ul class="breadcrumb-list">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../mini-project.html">Mini-Project</a></li>
-                <li class="active">M3: Categories & Relationships</li>
-            </ul>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">OOP</span>
+        <span class="brand-text">
+          <span class="brand-code">CEUC104</span>
+          <span class="brand-sub">Object-Oriented Programming &middot; Java 25</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../course.html">Course</a></li>
+          <li><a href="../theory.html">Theory</a></li>
+          <li><a href="../sessions.html">Sessions</a></li>
+          <li><a href="../practicals.html">Practicals</a></li>
+          <li><a href="../lab-manuals.html">Lab Manuals</a></li>
+          <li><a href="../mini-project.html" class="active" aria-current="page">Mini Project</a></li>
+          <li><a href="../resources.html">Resources</a></li>
+          <li><a href="../evaluation.html">Evaluation</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../mini-project.html">Mini Project (CECMS)</a></li>
+        <li aria-current="page">M3</li>
+      </ol>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <p class="page-eyebrow">CECMS Milestone M3 · Week 4</p>
+        <h1>M3: Categories, relationships and copies</h1>
+        <p class="page-lead">Campus Event and Competition Management System (CECMS) — Java 25 console project.</p>
+      </div>
+      <div class="page-hero-actions"><a class="btn btn-secondary btn-sm" href="../mini-project.html">All milestones</a><button type="button" class="btn btn-secondary btn-sm" data-print-page>Print</button></div>
+    </div>
+  </section>
+
+  <main id="main-content" class="page-body">
+    <div class="container">
+      <div class="meta-grid">
+        <div class="meta-item"><span class="label">Milestone</span><span class="value">M3 of 9</span></div>
+        <div class="meta-item"><span class="label">Schedule</span><span class="value">Week 4 (11–17 Jan 2027)</span></div>
+        <div class="meta-item"><span class="label">Depends On</span><span class="value"><a href="m02.html">M2</a></span></div>
+        <div class="meta-item"><span class="label">Checkpoint</span><span class="value">Checkpoint 1 (Wk 4, 10 marks)</span></div>
+      </div>
+
+      <section class="panel">
+        <h2>Summary</h2>
+        <p>Model configurable event categories, object relationships, and safe independent copying (shallow vs deep copy). Reviewed at Checkpoint 1 (Week 4).</p>
+        <p class="mb-0"><strong>Aligned Practical:</strong> <a href="../practicals/p03.html">P3: Object References, Shallow Copy and Deep Copy</a></p>
+      </section>
+
+      <section class="panel">
+        <h2>Scope &amp; Integrity</h2>
+        <ul class="mb-0">
+          <li>Individual, common Java 25 console application (simulated roles only).</li>
+          <li>Out of scope: real authentication, payment gateways, ticket generation, GUI/web UI, external databases, or networking.</li>
+          <li>No AI coding tools permitted for implementation.</li>
+        </ul>
+      </section>
+      <nav class="pager no-print" aria-label="Page pagination">
+  <a class="pager-link prev" href="m02.html"><span class="pager-dir">&larr; Previous</span><span class="pager-title">M2: Secure and validate data</span></a>
+  <a class="pager-link next" href="m04.html"><span class="pager-dir">Next &rarr;</span><span class="pager-title">M4: Event classification and individual/team participation</span></a>
+</nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>CEUC104 &mdash; Object-Oriented Programming</h3>
+          <p>Charotar University of Science and Technology (CHARUSAT)</p>
+          <p>B.Tech Semester II &middot; Even Semester 2026&ndash;27 &middot; Java 25</p>
         </div>
-    </nav>
-
-    <main>
-        <section class="hero">
-            <div class="container">
-                <h1>M3: Categories, Relationships & Copies</h1>
-                <p>Inheritance Hierarchies and Object Cloning - Week 3</p>
-            </div>
-        </section>
-
-        <section>
-            <div class="container">
-                <div class="milestone-header">
-                    <div class="milestone-info">
-                        <div class="info-item">
-                            <span class="label">Week:</span>
-                            <span class="value">3</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="label">Phase:</span>
-                            <span class="value">Foundation</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="label">Difficulty:</span>
-                            <span class="value">Intermediate</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="label">Prerequisites:</span>
-                            <span class="value">M1, M2</span>
-                        </div>
-                    </div>
-                </div>
-
-                <h2>Objective</h2>
-                <p>Introduce inheritance hierarchies for Event categories and implement object cloning mechanisms. Create specialized Event subclasses for different event types and enable copying of objects with deep/shallow copy strategies.</p>
-
-                <h2>Key Concepts</h2>
-                <ul class="content-list">
-                    <li>Inheritance and class hierarchy</li>
-                    <li>Method overriding</li>
-                    <li>Super keyword</li>
-                    <li>Object cloning (Cloneable interface)</li>
-                    <li>Deep copy vs shallow copy</li>
-                    <li>Polymorphic references</li>
-                </ul>
-
-                <h2>Requirements</h2>
-                <div class="requirements-box">
-                    <h3>Event Hierarchy</h3>
-                    <ul class="content-list">
-                        <li><strong>Event (Base Class):</strong> Generic event from M1 & M2</li>
-                        <li><strong>Seminar:</strong> Extends Event, adds speaker name and topic</li>
-                        <li><strong>Competition:</strong> Extends Event, adds prize pool and rules</li>
-                        <li><strong>Workshop:</strong> Extends Event, adds instructor and duration in hours</li>
-                        <li><strong>Fest:</strong> Extends Event, adds multiple event names and start-end dates</li>
-                    </ul>
-                </div>
-
-                <div class="requirements-box">
-                    <h3>Seminar Class</h3>
-                    <ul class="content-list">
-                        <li><strong>Attributes:</strong>
-                            <ul>
-                                <li>speakerName (String): Name of the speaker</li>
-                                <li>topic (String): Seminar topic</li>
-                            </ul>
-                        </li>
-                        <li><strong>Methods:</strong>
-                            <ul>
-                                <li>Constructor calling super()</li>
-                                <li>Getters and setters for new attributes</li>
-                                <li>Override toString() to include speaker info</li>
-                            </ul>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="requirements-box">
-                    <h3>Cloning Mechanism</h3>
-                    <ul class="content-list">
-                        <li><strong>Implement Cloneable interface</strong> for Event and subclasses</li>
-                        <li><strong>Override clone() method</strong> to create copies</li>
-                        <li><strong>Provide deep copy</strong> for complex objects</li>
-                        <li><strong>Handle CloneNotSupportedException</strong></li>
-                    </ul>
-                </div>
-
-                <h2>Sample Implementation Structure</h2>
-                <div class="code-block">
-                    <pre><code>// Base Event class (implements Cloneable)
-public class Event implements Cloneable {
-    // M1 & M2 attributes and methods
-    
-    @Override
-    public Object clone() throws CloneNotSupportedException {
-        return super.clone();
-    }
-}
-
-// Seminar extends Event
-public class Seminar extends Event {
-    private String speakerName;
-    private String topic;
-
-    public Seminar(String eventId, String eventName, 
-                   String eventDate, int maxCapacity,
-                   String speakerName, String topic) {
-        super(eventId, eventName, eventDate, 
-              "Seminar", maxCapacity);
-        this.speakerName = speakerName;
-        this.topic = topic;
-    }
-
-    public String getSpeakerName() { return speakerName; }
-    public void setSpeakerName(String name) { 
-        this.speakerName = name; 
-    }
-
-    @Override
-    public Object clone() throws CloneNotSupportedException {
-        return super.clone();
-    }
-
-    @Override
-    public String toString() {
-        return super.toString() + ", Speaker: " + 
-               speakerName + ", Topic: " + topic;
-    }
-}
-
-// Competition extends Event
-public class Competition extends Event {
-    private double prizePool;
-    private String rules;
-
-    // Constructor, getters, setters, clone(), toString()
-}
-
-// Workshop extends Event
-public class Workshop extends Event {
-    private String instructor;
-    private int durationHours;
-
-    // Constructor, getters, setters, clone(), toString()
-}</code></pre>
-                </div>
-
-                <h2>Test Cases</h2>
-                <div class="test-cases">
-                    <div class="test-case">
-                        <h4>Test Case 1: Seminar Creation</h4>
-                        <p><strong>Input:</strong> Create Seminar with speaker="Dr. John" and topic="OOP Basics"</p>
-                        <p><strong>Expected:</strong> Seminar object with inherited and new attributes</p>
-                    </div>
-                    <div class="test-case">
-                        <h4>Test Case 2: Polymorphic Array</h4>
-                        <p><strong>Input:</strong> Create array of Event[] containing Seminar, Competition, Workshop</p>
-                        <p><strong>Expected:</strong> All subclass objects stored in parent reference</p>
-                    </div>
-                    <div class="test-case">
-                        <h4>Test Case 3: Cloning Event Object</h4>
-                        <p><strong>Input:</strong> Event e1 = new Seminar(...); Event e2 = (Event)e1.clone();</p>
-                        <p><strong>Expected:</strong> e1 and e2 are different objects but same values</p>
-                    </div>
-                    <div class="test-case">
-                        <h4>Test Case 4: Modify Clone Independence</h4>
-                        <p><strong>Input:</strong> Clone object, modify clone's speaker name</p>
-                        <p><strong>Expected:</strong> Original object unchanged</p>
-                    </div>
-                    <div class="test-case">
-                        <h4>Test Case 5: Override toString()</h4>
-                        <p><strong>Input:</strong> Print Seminar, Competition, Workshop objects</p>
-                        <p><strong>Expected:</strong> Each displays appropriate type-specific information</p>
-                    </div>
-                </div>
-
-                <h2>Viva Questions</h2>
-                <div class="viva-questions">
-                    <div class="question">
-                        <h4>Q1: What is inheritance and what problem does it solve?</h4>
-                        <p><strong>Answer Focus:</strong> Code reuse; establishing IS-A relationship; hierarchy; parent-child relationship.</p>
-                    </div>
-                    <div class="question">
-                        <h4>Q2: What is method overriding and how is it different from overloading?</h4>
-                        <p><strong>Answer Focus:</strong> Overriding: same method in parent and child with different implementation. Overloading: multiple methods same name, different parameters.</p>
-                    </div>
-                    <div class="question">
-                        <h4>Q3: What is the purpose of the super keyword?</h4>
-                        <p><strong>Answer Focus:</strong> Reference parent class; call parent constructor; call parent methods.</p>
-                    </div>
-                    <div class="question">
-                        <h4>Q4: What is object cloning and what is Cloneable interface?</h4>
-                        <p><strong>Answer Focus:</strong> Creating copy of object; Cloneable is marker interface; clone() method creates copy.</p>
-                    </div>
-                    <div class="question">
-                        <h4>Q5: What is the difference between deep copy and shallow copy?</h4>
-                        <p><strong>Answer Focus:</strong> Shallow: copies reference; Deep: copies entire object tree; important for mutable fields.</p>
-                    </div>
-                </div>
-
-                <h2>Common Mistakes</h2>
-                <ul class="mistake-list">
-                    <li><strong>Forgetting super() in constructor:</strong> Always call parent constructor to initialize parent fields</li>
-                    <li><strong>Wrong clone() implementation:</strong> Must handle CloneNotSupportedException</li>
-                    <li><strong>Shallow copy of arrays/objects:</strong> Use deep copy for mutable references in clone</li>
-                    <li><strong>Not understanding IS-A relationship:</strong> Inheritance is not for HAS-A; use composition for that</li>
-                    <li><strong>Incorrect toString() override:</strong> Call super.toString() and add subclass-specific info</li>
-                </ul>
-
-                <h2>Deliverables</h2>
-                <ul class="content-list">
-                    <li>Enhanced Event.java (implements Cloneable)</li>
-                    <li>Seminar.java - extends Event</li>
-                    <li>Competition.java - extends Event</li>
-                    <li>Workshop.java - extends Event</li>
-                    <li>Fest.java - extends Event</li>
-                    <li>M3Main.java - Test program demonstrating inheritance and cloning</li>
-                    <li>Documentation of class hierarchy</li>
-                </ul>
-
-                <h2>Related Concepts</h2>
-                <div class="related-concepts">
-                    <div class="concept-link">
-                        <h4><a href="../theory.html">Unit 2: Inheritance & Polymorphism</a></h4>
-                        <p>Class hierarchies and method overriding</p>
-                    </div>
-                    <div class="concept-link">
-                        <h4><a href="../lab-manuals.html">Practical P3</a></h4>
-                        <p>Inheritance implementations</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="course-highlights">
-            <div class="container">
-                <h2>Milestone Navigation</h2>
-                <div class="milestone-nav">
-                    <div><strong>Previous:</strong> <a href="m02.html">M2: Secure & Validate Data</a></div>
-                    <div><strong>Next:</strong> <a href="m04.html">M4: Event Classification & Participation</a></div>
-                    <div><strong>Checkpoint:</strong> <a href="../mini-project.html">Checkpoint 1 (Week 4)</a></div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>Mini-Project</h4>
-                <ul>
-                    <li><a href="../mini-project.html">Project Overview</a></li>
-                    <li><a href="m01.html">M1-M3: Foundations</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>Course</h4>
-                <ul>
-                    <li><a href="../theory.html">Theory Units</a></li>
-                    <li><a href="../practicals.html">Practicals</a></li>
-                    <li><a href="../evaluation.html">Evaluation</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>CHARUSAT</h4>
-                <p>Chandubhai S. Patel Institute of Technology</p>
-            </div>
+        <div>
+          <h3>Course &amp; Theory</h3>
+          <ul>
+            <li><a href="../course.html">Course Overview</a></li>
+            <li><a href="../theory.html">Theory Units</a></li>
+            <li><a href="../sessions.html">Sessions</a></li>
+          </ul>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 CHARUSAT. CEUC104 Course Website.</p>
+        <div>
+          <h3>Laboratory &amp; Project</h3>
+          <ul>
+            <li><a href="../practicals.html">Practical Schedule</a></li>
+            <li><a href="../lab-manuals.html">Lab Manuals</a></li>
+            <li><a href="../mini-project.html">Mini Project (CECMS)</a></li>
+          </ul>
         </div>
-    </footer>
+        <div>
+          <h3>Assessment &amp; References</h3>
+          <ul>
+            <li><a href="../evaluation.html">Evaluation</a></li>
+            <li><a href="../resources.html">Resources</a></li>
+            <li><a href="../index.html">Home</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026&ndash;2027 CHARUSAT</span>
+        <span>CEUC104 &middot; Object-Oriented Programming</span>
+      </div>
+    </div>
+  </footer>
 
-    <style>
-        .milestone-header {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            margin-bottom: var(--spacing-xl);
-        }
-
-        .milestone-info {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: var(--spacing-lg);
-        }
-
-        .info-item {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .info-item .label {
-            font-weight: 600;
-            color: var(--light-text);
-            font-size: 0.9rem;
-        }
-
-        .info-item .value {
-            font-size: 1.5rem;
-            color: var(--secondary-color);
-            font-weight: 700;
-        }
-
-        .requirements-box {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            margin-bottom: var(--spacing-lg);
-            border-left: 4px solid var(--secondary-color);
-        }
-
-        .requirements-box h3 {
-            margin-bottom: var(--spacing-md);
-            color: var(--primary-color);
-        }
-
-        .code-block {
-            background-color: #f4f4f4;
-            border: 1px solid var(--border-color);
-            border-radius: var(--border-radius);
-            padding: var(--spacing-lg);
-            margin: var(--spacing-lg) 0;
-            overflow-x: auto;
-        }
-
-        .code-block pre {
-            margin: 0;
-            font-family: 'Courier New', monospace;
-            font-size: 0.9rem;
-            line-height: 1.5;
-        }
-
-        .test-cases {
-            margin: var(--spacing-lg) 0;
-        }
-
-        .test-case {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            margin-bottom: var(--spacing-md);
-            border-left: 4px solid var(--accent-color);
-        }
-
-        .test-case h4 {
-            margin-bottom: var(--spacing-sm);
-            color: var(--primary-color);
-        }
-
-        .test-case p {
-            margin: var(--spacing-sm) 0;
-            font-size: 0.95rem;
-        }
-
-        .viva-questions {
-            margin: var(--spacing-lg) 0;
-        }
-
-        .question {
-            background-color: var(--white);
-            border: 1px solid var(--border-color);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            margin-bottom: var(--spacing-md);
-        }
-
-        .question h4 {
-            margin-bottom: var(--spacing-sm);
-            color: var(--secondary-color);
-        }
-
-        .question p {
-            margin: 0;
-            font-size: 0.95rem;
-        }
-
-        .mistake-list {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            border-left: 4px solid #d9534f;
-        }
-
-        .mistake-list li {
-            margin-bottom: var(--spacing-sm);
-        }
-
-        .related-concepts {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: var(--spacing-lg);
-            margin-top: var(--spacing-lg);
-        }
-
-        .concept-link {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            border-left: 4px solid var(--accent-color);
-        }
-
-        .concept-link h4 {
-            margin-bottom: var(--spacing-sm);
-        }
-
-        .concept-link a {
-            color: var(--secondary-color);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .concept-link a:hover {
-            text-decoration: underline;
-        }
-
-        .milestone-nav {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            display: grid;
-            gap: var(--spacing-md);
-        }
-
-        .milestone-nav a {
-            color: var(--secondary-color);
-            font-weight: 600;
-            text-decoration: none;
-        }
-
-        .milestone-nav a:hover {
-            text-decoration: underline;
-        }
-
-        @media (max-width: 768px) {
-            .milestone-info {
-                grid-template-columns: 1fr;
-            }
-
-            .related-concepts {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
-
-    <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/navigation.js"></script>
 </body>
 </html>

@@ -1,410 +1,136 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CEUC104 Milestone M4 - Event Classification & Participation">
-    <title>M4: Event Classification - CEUC104</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="../assets/css/responsive.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="ceuc104-root" content="../">
+  <meta name="description" content="CEUC104 CECMS Milestone M4: Event classification and individual/team participation.">
+  <title>M4: Event classification and individual/team participation — CEUC104</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/print.css" media="print">
 </head>
-<body>
-    <header class="header">
-        <nav class="navbar">
-            <div class="nav-container">
-                <div class="logo">
-                    <h1>CEUC104</h1>
-                    <p>Object-Oriented Programming</p>
-                </div>
-                <ul class="nav-menu">
-                    <li><a href="../index.html">Home</a></li>
-                    <li><a href="../course.html">Course</a></li>
-                    <li><a href="../theory.html">Theory</a></li>
-                    <li><a href="../sessions.html">Sessions</a></li>
-                    <li><a href="../practicals.html">Practicals</a></li>
-                    <li><a href="../lab-manuals.html">Lab Manuals</a></li>
-                    <li><a href="../mini-project.html">Project</a></li>
-                    <li><a href="../resources.html">Resources</a></li>
-                    <li><a href="../evaluation.html">Evaluation</a></li>
-                </ul>
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
-        </nav>
-    </header>
+<body data-nav="mini-project">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <nav class="breadcrumb">
-        <div class="container">
-            <ul class="breadcrumb-list">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../mini-project.html">Mini-Project</a></li>
-                <li class="active">M4: Event Classification & Participation</li>
-            </ul>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">OOP</span>
+        <span class="brand-text">
+          <span class="brand-code">CEUC104</span>
+          <span class="brand-sub">Object-Oriented Programming &middot; Java 25</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../course.html">Course</a></li>
+          <li><a href="../theory.html">Theory</a></li>
+          <li><a href="../sessions.html">Sessions</a></li>
+          <li><a href="../practicals.html">Practicals</a></li>
+          <li><a href="../lab-manuals.html">Lab Manuals</a></li>
+          <li><a href="../mini-project.html" class="active" aria-current="page">Mini Project</a></li>
+          <li><a href="../resources.html">Resources</a></li>
+          <li><a href="../evaluation.html">Evaluation</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../mini-project.html">Mini Project (CECMS)</a></li>
+        <li aria-current="page">M4</li>
+      </ol>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <p class="page-eyebrow">CECMS Milestone M4 · Week 5</p>
+        <h1>M4: Event classification and individual/team participation</h1>
+        <p class="page-lead">Campus Event and Competition Management System (CECMS) — Java 25 console project.</p>
+      </div>
+      <div class="page-hero-actions"><a class="btn btn-secondary btn-sm" href="../mini-project.html">All milestones</a><button type="button" class="btn btn-secondary btn-sm" data-print-page>Print</button></div>
+    </div>
+  </section>
+
+  <main id="main-content" class="page-body">
+    <div class="container">
+      <div class="meta-grid">
+        <div class="meta-item"><span class="label">Milestone</span><span class="value">M4 of 9</span></div>
+        <div class="meta-item"><span class="label">Schedule</span><span class="value">Week 5 (18–24 Jan 2027)</span></div>
+        <div class="meta-item"><span class="label">Depends On</span><span class="value"><a href="m03.html">M3</a></span></div>
+        <div class="meta-item"><span class="label">Checkpoint</span><span class="value">Checkpoint 2 (Wk 9)</span></div>
+      </div>
+
+      <section class="panel">
+        <h2>Summary</h2>
+        <p>Classify campus events using inheritance hierarchies and support both individual and team participation structures.</p>
+        <p class="mb-0"><strong>Aligned Practical:</strong> <a href="../practicals/p04.html">P4: Inheritance and Method Overloading</a></p>
+      </section>
+
+      <section class="panel">
+        <h2>Scope &amp; Integrity</h2>
+        <ul class="mb-0">
+          <li>Individual, common Java 25 console application (simulated roles only).</li>
+          <li>Out of scope: real authentication, payment gateways, ticket generation, GUI/web UI, external databases, or networking.</li>
+          <li>No AI coding tools permitted for implementation.</li>
+        </ul>
+      </section>
+      <nav class="pager no-print" aria-label="Page pagination">
+  <a class="pager-link prev" href="m03.html"><span class="pager-dir">&larr; Previous</span><span class="pager-title">M3: Categories, relationships and copies</span></a>
+  <a class="pager-link next" href="m05.html"><span class="pager-dir">Next &rarr;</span><span class="pager-title">M5: Registration workflows, capacity and eligibility</span></a>
+</nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>CEUC104 &mdash; Object-Oriented Programming</h3>
+          <p>Charotar University of Science and Technology (CHARUSAT)</p>
+          <p>B.Tech Semester II &middot; Even Semester 2026&ndash;27 &middot; Java 25</p>
         </div>
-    </nav>
-
-    <main>
-        <section class="hero">
-            <div class="container">
-                <h1>M4: Event Classification & Participation</h1>
-                <p>Polymorphism and Abstract Classes - Week 5</p>
-            </div>
-        </section>
-
-        <section>
-            <div class="container">
-                <div class="milestone-header">
-                    <div class="milestone-info">
-                        <div class="info-item">
-                            <span class="label">Week:</span>
-                            <span class="value">5</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="label">Phase:</span>
-                            <span class="value">Abstraction</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="label">Difficulty:</span>
-                            <span class="value">Intermediate</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="label">Prerequisites:</span>
-                            <span class="value">M1-M3</span>
-                        </div>
-                    </div>
-                </div>
-
-                <h2>Objective</h2>
-                <p>Enhance the event hierarchy using abstract classes and interfaces for polymorphic behavior. Implement participant management with event-specific registration logic and implement role-based participation tracking.</p>
-
-                <h2>Key Concepts</h2>
-                <ul class="content-list">
-                    <li>Abstract classes and abstract methods</li>
-                    <li>Interfaces and contracts</li>
-                    <li>Polymorphic method calls</li>
-                    <li>Method implementation in subclasses</li>
-                    <li>Role-based classification</li>
-                    <li>Participant management</li>
-                </ul>
-
-                <h2>Requirements</h2>
-                <div class="requirements-box">
-                    <h3>Abstract Event Hierarchy</h3>
-                    <ul class="content-list">
-                        <li><strong>Make Event abstract</strong> with abstract methods</li>
-                        <li><strong>Implement EventParticipation interface:</strong> register(), unregister(), getParticipantCount()</li>
-                        <li><strong>Polymorphic participation logic:</strong> Each event type has custom registration rules</li>
-                        <li><strong>Participant roles:</strong> Participant, Speaker, Judge, Organizer</li>
-                    </ul>
-                </div>
-
-                <div class="requirements-box">
-                    <h3>ParticipationRole Enum or Classes</h3>
-                    <ul class="content-list">
-                        <li>PARTICIPANT - Standard participant</li>
-                        <li>SPEAKER - For seminars</li>
-                        <li>JUDGE - For competitions</li>
-                        <li>ORGANIZER - Organizes the event</li>
-                    </ul>
-                </div>
-
-                <h2>Sample Structure</h2>
-                <div class="code-block">
-                    <pre><code>public abstract class Event implements EventParticipation {
-    // M1 & M2 attributes
-    // Abstract methods for event-specific logic
-    
-    public abstract boolean canParticipate(Participant p);
-    public abstract void calculateResults();
-    public abstract String getEventSpecificInfo();
-}
-
-public interface EventParticipation {
-    void registerParticipant(Participant p, ParticipationRole role);
-    void unregisterParticipant(String participantId);
-    int getParticipantCount();
-    List&lt;Participant&gt; getParticipantsList();
-}
-
-public enum ParticipationRole {
-    PARTICIPANT, SPEAKER, JUDGE, ORGANIZER
-}
-
-public class Seminar extends Event {
-    // Implement abstract methods specific to Seminar
-    @Override
-    public boolean canParticipate(Participant p) {
-        // Seminar-specific eligibility
-    }
-}</code></pre>
-                </div>
-
-                <h2>Test Cases</h2>
-                <div class="test-cases">
-                    <div class="test-case">
-                        <h4>Test Case 1: Abstract Class Instantiation</h4>
-                        <p><strong>Input:</strong> Try to create Event event = new Event()</p>
-                        <p><strong>Expected:</strong> Compilation error (cannot instantiate abstract class)</p>
-                    </div>
-                    <div class="test-case">
-                        <h4>Test Case 2: Polymorphic Registration</h4>
-                        <p><strong>Input:</strong> Event e = new Seminar(...); e.registerParticipant(...)</p>
-                        <p><strong>Expected:</strong> Seminar's specific registration logic executes</p>
-                    </div>
-                    <div class="test-case">
-                        <h4>Test Case 3: Role-Based Participation</h4>
-                        <p><strong>Input:</strong> Register as SPEAKER in Seminar, JUDGE in Competition</p>
-                        <p><strong>Expected:</strong> Different roles stored and managed correctly</p>
-                    </div>
-                    <div class="test-case">
-                        <h4>Test Case 4: Participant Eligibility</h4>
-                        <p><strong>Input:</strong> Check canParticipate() for different event types</p>
-                        <p><strong>Expected:</strong> Each event type has custom eligibility logic</p>
-                    </div>
-                </div>
-
-                <h2>Viva Questions</h2>
-                <div class="viva-questions">
-                    <div class="question">
-                        <h4>Q1: What is an abstract class and why use it?</h4>
-                        <p><strong>Answer Focus:</strong> Cannot instantiate; defines contract; forces subclasses to implement methods.</p>
-                    </div>
-                    <div class="question">
-                        <h4>Q2: What is an interface and how does it differ from abstract class?</h4>
-                        <p><strong>Answer Focus:</strong> Interface defines contract only; abstract class can have partial implementation; multiple interface implementation.</p>
-                    </div>
-                    <div class="question">
-                        <h4>Q3: What is polymorphism?</h4>
-                        <p><strong>Answer Focus:</strong> Many forms; same interface, different implementations; method overriding enables runtime polymorphism.</p>
-                    </div>
-                </div>
-
-                <h2>Deliverables</h2>
-                <ul class="content-list">
-                    <li>Abstract Event class with abstract methods</li>
-                    <li>EventParticipation interface</li>
-                    <li>ParticipationRole enum</li>
-                    <li>Updated subclasses with polymorphic methods</li>
-                    <li>M4Main.java - Demonstration program</li>
-                </ul>
-
-                <h2>Related Resources</h2>
-                <div class="related-concepts">
-                    <div class="concept-link">
-                        <h4><a href="../theory.html">Unit 3: Interfaces & Abstract Classes</a></h4>
-                        <p>Abstraction and polymorphic design</p>
-                    </div>
-                    <div class="concept-link">
-                        <h4><a href="m03.html">M3: Review</a></h4>
-                        <p>Inheritance foundation required for this milestone</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="course-highlights">
-            <div class="container">
-                <h2>Milestone Navigation</h2>
-                <div class="milestone-nav">
-                    <div><strong>Previous:</strong> <a href="m03.html">M3: Categories, Relationships & Copies</a></div>
-                    <div><strong>Next:</strong> <a href="m05.html">M5: Registration Workflows & Eligibility</a></div>
-                    <div><strong>Checkpoint:</strong> <a href="../mini-project.html">Checkpoint 2 (Week 9)</a></div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>Mini-Project</h4>
-                <ul>
-                    <li><a href="../mini-project.html">Project Overview</a></li>
-                    <li><a href="m04.html">M4-M6: Abstraction</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>Course</h4>
-                <ul>
-                    <li><a href="../theory.html">Theory Units</a></li>
-                    <li><a href="../practicals.html">Practicals</a></li>
-                    <li><a href="../evaluation.html">Evaluation</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>CHARUSAT</h4>
-                <p>Chandubhai S. Patel Institute of Technology</p>
-            </div>
+        <div>
+          <h3>Course &amp; Theory</h3>
+          <ul>
+            <li><a href="../course.html">Course Overview</a></li>
+            <li><a href="../theory.html">Theory Units</a></li>
+            <li><a href="../sessions.html">Sessions</a></li>
+          </ul>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 CHARUSAT. CEUC104 Course Website.</p>
+        <div>
+          <h3>Laboratory &amp; Project</h3>
+          <ul>
+            <li><a href="../practicals.html">Practical Schedule</a></li>
+            <li><a href="../lab-manuals.html">Lab Manuals</a></li>
+            <li><a href="../mini-project.html">Mini Project (CECMS)</a></li>
+          </ul>
         </div>
-    </footer>
+        <div>
+          <h3>Assessment &amp; References</h3>
+          <ul>
+            <li><a href="../evaluation.html">Evaluation</a></li>
+            <li><a href="../resources.html">Resources</a></li>
+            <li><a href="../index.html">Home</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026&ndash;2027 CHARUSAT</span>
+        <span>CEUC104 &middot; Object-Oriented Programming</span>
+      </div>
+    </div>
+  </footer>
 
-    <style>
-        .milestone-header {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            margin-bottom: var(--spacing-xl);
-        }
-
-        .milestone-info {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: var(--spacing-lg);
-        }
-
-        .info-item {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .info-item .label {
-            font-weight: 600;
-            color: var(--light-text);
-            font-size: 0.9rem;
-        }
-
-        .info-item .value {
-            font-size: 1.5rem;
-            color: var(--secondary-color);
-            font-weight: 700;
-        }
-
-        .requirements-box {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            margin-bottom: var(--spacing-lg);
-            border-left: 4px solid var(--secondary-color);
-        }
-
-        .requirements-box h3 {
-            margin-bottom: var(--spacing-md);
-            color: var(--primary-color);
-        }
-
-        .code-block {
-            background-color: #f4f4f4;
-            border: 1px solid var(--border-color);
-            border-radius: var(--border-radius);
-            padding: var(--spacing-lg);
-            margin: var(--spacing-lg) 0;
-            overflow-x: auto;
-        }
-
-        .code-block pre {
-            margin: 0;
-            font-family: 'Courier New', monospace;
-            font-size: 0.9rem;
-            line-height: 1.5;
-        }
-
-        .test-cases {
-            margin: var(--spacing-lg) 0;
-        }
-
-        .test-case {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            margin-bottom: var(--spacing-md);
-            border-left: 4px solid var(--accent-color);
-        }
-
-        .test-case h4 {
-            margin-bottom: var(--spacing-sm);
-            color: var(--primary-color);
-        }
-
-        .test-case p {
-            margin: var(--spacing-sm) 0;
-            font-size: 0.95rem;
-        }
-
-        .viva-questions {
-            margin: var(--spacing-lg) 0;
-        }
-
-        .question {
-            background-color: var(--white);
-            border: 1px solid var(--border-color);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            margin-bottom: var(--spacing-md);
-        }
-
-        .question h4 {
-            margin-bottom: var(--spacing-sm);
-            color: var(--secondary-color);
-        }
-
-        .question p {
-            margin: 0;
-            font-size: 0.95rem;
-        }
-
-        .related-concepts {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: var(--spacing-lg);
-            margin-top: var(--spacing-lg);
-        }
-
-        .concept-link {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            border-left: 4px solid var(--accent-color);
-        }
-
-        .concept-link h4 {
-            margin-bottom: var(--spacing-sm);
-        }
-
-        .concept-link a {
-            color: var(--secondary-color);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .concept-link a:hover {
-            text-decoration: underline;
-        }
-
-        .milestone-nav {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            display: grid;
-            gap: var(--spacing-md);
-        }
-
-        .milestone-nav a {
-            color: var(--secondary-color);
-            font-weight: 600;
-            text-decoration: none;
-        }
-
-        .milestone-nav a:hover {
-            text-decoration: underline;
-        }
-
-        @media (max-width: 768px) {
-            .milestone-info {
-                grid-template-columns: 1fr;
-            }
-
-            .related-concepts {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
-
-    <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/navigation.js"></script>
 </body>
 </html>

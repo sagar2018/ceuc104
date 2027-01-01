@@ -1,191 +1,211 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CEUC104 Object-Oriented Programming</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <meta name="ceuc104-root" content="./">
+  <meta name="description" content="CEUC104 Object-Oriented Programming course portal for B.Tech Semester II, Even Semester 2026–27 at CHARUSAT (Java 25).">
+  <title>CEUC104 — Object-Oriented Programming</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
 </head>
-<body>
+<body data-nav="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<!-- ── Navbar ─────────────────────────────────────────────────────────────── -->
-<nav class="navbar navbar-expand-lg navbar-dark">
-  <div class="container">
-    <a class="navbar-brand" href="index.html">CEUC104</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav me-auto">
-        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="course.html">Course Overview</a></li>
-        <li class="nav-item"><a class="nav-link" href="theory.html">Theory Units</a></li>
-        <li class="nav-item"><a class="nav-link" href="practicals.html">Practicals</a></li>
-        <li class="nav-item"><a class="nav-link" href="mini-project.html">Mini Project</a></li>
-        <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
-      </ul>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark" aria-hidden="true">OOP</span>
+        <span class="brand-text">
+          <span class="brand-code">CEUC104</span>
+          <span class="brand-sub">Object-Oriented Programming &middot; Java 25</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="course.html">Course</a></li>
+          <li><a href="theory.html">Theory</a></li>
+          <li><a href="sessions.html">Sessions</a></li>
+          <li><a href="practicals.html">Practicals</a></li>
+          <li><a href="lab-manuals.html">Lab Manuals</a></li>
+          <li><a href="mini-project.html">Mini Project</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="evaluation.html">Evaluation</a></li>
+        </ul>
+      </nav>
     </div>
-  </div>
-</nav>
+  </header>
 
-<!-- ── Page Header ────────────────────────────────────────────────────────── -->
-<div class="page-header">
-  <div class="container">
-    <h1>Object-Oriented Programming</h1>
-    <p class="sub">
-      Charotar University of Science and Technology (CHARUSAT) &nbsp;&middot;&nbsp;
-      Faculty of Technology and Engineering (FTE) &nbsp;&middot;&nbsp;
-      B.Tech Semester II
-    </p>
-  </div>
-</div>
+  <section class="site-masthead" aria-labelledby="masthead-title">
+    <div class="container masthead-grid">
+      <div>
+        <p class="masthead-eyebrow">CHARUSAT &middot; B.Tech Semester II &middot; Even Semester 2026&ndash;27</p>
+        <h1 id="masthead-title">CEUC104: Object-Oriented Programming</h1>
+        <p class="masthead-lead">
+          Course portal for theory units, session planning, the 15-week laboratory schedule, lab manuals,
+          and the Campus Event and Competition Management System (CECMS) mini-project.
+        </p>
+      </div>
+      <aside class="masthead-meta" aria-label="Course facts">
+        <dl>
+          <dt>Credits</dt><dd>5 (3 Theory + 2 Practical)</dd>
+          <dt>Weekly Load</dt><dd>3 hrs Theory + 4 hrs Lab (2 + 2)</dd>
+          <dt>Total Hours</dt><dd>45 Theory + 60 Laboratory (15 wks)</dd>
+          <dt>Language</dt><dd>Java 25 (Console / JDK 25)</dd>
+          <dt>Marks</dt><dd>200 (100 Theory + 100 Practical)</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
 
-<!-- ── Main content ───────────────────────────────────────────────────────── -->
-<main class="container">
+  <main id="main-content" class="page-body">
+    <div class="container">
 
-  <!-- Quick Facts -->
-  <div class="row g-3 mb-4">
-    <div class="col-6 col-md-2">
-      <div class="stat-box">
-        <h3>5</h3>
-        <p>Units</p>
+      <section class="section" aria-labelledby="actions-heading">
+        <div class="section-head">
+          <h2 id="actions-heading">Quick Access</h2>
+          <a class="section-head-link" href="course.html">Syllabus &amp; outcomes &rarr;</a>
+        </div>
+        <div class="grid grid-4">
+          <a class="action-card" href="theory.html">
+            <strong>Explore Theory <span aria-hidden="true">&rarr;</span></strong>
+            <span>5 syllabus units, 24 topic pages, and session links.</span>
+          </a>
+          <a class="action-card accent-teal" href="practicals.html">
+            <strong>Practical Schedule <span aria-hidden="true">&rarr;</span></strong>
+            <span>15-week schedule: P1&ndash;P9, 18 mandatory and 9 optional problems.</span>
+          </a>
+          <a class="action-card accent-teal" href="lab-manuals.html">
+            <strong>Lab Manuals <span aria-hidden="true">&rarr;</span></strong>
+            <span>P1&ndash;P9 pages, Week 1 readiness, and consolidation guides.</span>
+          </a>
+          <a class="action-card" href="mini-project.html">
+            <strong>Mini Project (CECMS) <span aria-hidden="true">&rarr;</span></strong>
+            <span>Campus Event and Competition Management System (M1&ndash;M9).</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="activities-heading">
+        <div class="section-head">
+          <h2 id="activities-heading">Current &amp; Next Lab Weeks</h2>
+          <a class="section-head-link" href="practicals.html">All 15 weeks &rarr;</a>
+        </div>
+        <div id="home-activities" class="grid grid-2">
+          <article class="card card-accent">
+            <div class="card-meta"><span>Week 2</span><span>28 Dec 2026&ndash;3 Jan 2027</span></div>
+            <h3><a href="practicals/p01.html">P1 Classes, Objects and Constructors</a></h3>
+            <p>Lab 1 (2 hrs): A: Rectangle Modelling | B: Electricity Billing | C (optional): Product Stock Management</p>
+            <p>Lab 2 (2 hrs): <a href="milestones/m01.html">M1 Basic event and participant records</a></p>
+          </article>
+          <article class="card card-accent">
+            <div class="card-meta"><span>Week 3</span><span>4&ndash;10 Jan 2027</span></div>
+            <h3><a href="practicals/p02.html">P2 Encapsulation, Data Validation and Immutability</a></h3>
+            <p>Lab 1 (2 hrs): A: Savings Account | B: Immutable Temperature Reading | C (optional): Controlled Inventory</p>
+            <p>Lab 2 (2 hrs): <a href="milestones/m02.html">M2 Secure and validate data</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="units-heading">
+        <div class="section-head">
+          <h2 id="units-heading">Theory Units (45 Hours)</h2>
+          <a class="section-head-link" href="sessions.html">Session plan &rarr;</a>
+        </div>
+        <div id="home-units" class="grid grid-5">
+          <article class="card card-teal"><h3><a href="theory/unit-01/index.html">Unit 1: OOP Foundations</a></h3><p>10 hrs (22%) &middot; CO1</p></article>
+          <article class="card card-teal"><h3><a href="theory/unit-02/index.html">Unit 2: Inheritance, Polymorphism</a></h3><p>11 hrs (25%) &middot; CO2</p></article>
+          <article class="card card-teal"><h3><a href="theory/unit-03/index.html">Unit 3: Advanced OOP &amp; Modular</a></h3><p>9 hrs (20%) &middot; CO4</p></article>
+          <article class="card card-teal"><h3><a href="theory/unit-04/index.html">Unit 4: OOD &amp; Design Patterns</a></h3><p>8 hrs (18%) &middot; CO3</p></article>
+          <article class="card card-teal"><h3><a href="theory/unit-05/index.html">Unit 5: Concurrency &amp; Language Design</a></h3><p>7 hrs (15%) &middot; CO5</p></article>
+        </div>
+      </section>
+
+      <section class="section split-2" aria-label="Roadmap and key references">
+        <div class="panel">
+          <div class="section-head">
+            <h2>Lab &amp; Project Roadmap</h2>
+            <a class="section-head-link" href="evaluation.html">Marks &amp; rules &rarr;</a>
+          </div>
+          <ul class="plain-list">
+            <li><span><strong>Week 1</strong> (21&ndash;27 Dec): Java 25 readiness &amp; CECMS orientation</span><span class="tag">Activity</span></li>
+            <li><span><strong>Weeks 2&ndash;4:</strong> P1&ndash;P3 &amp; M1&ndash;M3</span><span class="status-label status-checkpoint">Checkpoint 1</span></li>
+            <li><span><strong>Weeks 5&ndash;7:</strong> P4, P5 (A/B) &amp; M4, M5 (A/B)</span><span class="tag">Inheritance &amp; Poly.</span></li>
+            <li><span><strong>Week 8</strong> (8&ndash;14 Feb): Reserve, revision &amp; remediation</span><span class="tag">Reserve</span></li>
+            <li><span><strong>Week 9</strong> (15&ndash;21 Feb): P6 &amp; M6</span><span class="status-label status-checkpoint">Checkpoint 2</span></li>
+            <li><span><strong>Weeks 10&ndash;13:</strong> P7, P8 (A/B) &amp; M7, M8 (A/B); Wk 12 reserve</span><span class="tag">Persistence &amp; OOD</span></li>
+            <li><span><strong>Week 14</strong> (22&ndash;28 Mar): P9 &amp; M9</span><span class="status-label status-checkpoint">Checkpoint 3</span></li>
+            <li><span><strong>Week 15</strong> (29 Mar&ndash;4 Apr): Final integration, Git, viva &amp; demo</span><span class="status-label status-checkpoint">Final Viva &amp; Demo</span></li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <div class="section-head">
+            <h2>Key References</h2>
+            <a class="section-head-link" href="resources.html">All resources &rarr;</a>
+          </div>
+          <ul id="home-resources" class="plain-list">
+            <li><span><a href="https://docs.oracle.com/en/java/javase/25/docs/api/index.html" target="_blank" rel="noopener noreferrer">Java SE 25 &amp; JDK 25 API Specification</a></span><span class="text-xs text-muted">Official API Docs</span></li>
+            <li><span><a href="https://dev.java/learn/" target="_blank" rel="noopener noreferrer">Oracle Dev.java Learning Portal</a></span><span class="text-xs text-muted">Official Tutorials</span></li>
+            <li><span><a href="https://drive.google.com/drive/folders/1yhQvduI6Fn-tgOZvXdXvuVqEW7LMiWVf?usp=share_link" target="_blank" rel="noopener noreferrer">CEUC104 Course Drive Folder</a></span><span class="text-xs text-muted">Google Drive Folder</span></li>
+            <li><span><a href="https://drive.google.com/drive/folders/1CD7pGnp_U4dXW9Cr3MIShG9A4lntyKjM" target="_blank" rel="noopener noreferrer">Practicals &amp; Lab Manuals Drive Folder</a></span><span class="text-xs text-muted">Google Drive Folder</span></li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>CEUC104 &mdash; Object-Oriented Programming</h3>
+          <p>Charotar University of Science and Technology (CHARUSAT)</p>
+          <p>B.Tech Semester II &middot; Even Semester 2026&ndash;27 &middot; Java 25</p>
+        </div>
+        <div>
+          <h3>Course &amp; Theory</h3>
+          <ul>
+            <li><a href="course.html">Course Overview</a></li>
+            <li><a href="theory.html">Theory Units</a></li>
+            <li><a href="sessions.html">Sessions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Laboratory &amp; Project</h3>
+          <ul>
+            <li><a href="practicals.html">Practical Schedule</a></li>
+            <li><a href="lab-manuals.html">Lab Manuals</a></li>
+            <li><a href="mini-project.html">Mini Project (CECMS)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Assessment &amp; References</h3>
+          <ul>
+            <li><a href="evaluation.html">Evaluation</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="index.html">Home</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026&ndash;2027 CHARUSAT</span>
+        <span>CEUC104 &middot; Object-Oriented Programming</span>
       </div>
     </div>
-    <div class="col-6 col-md-2">
-      <div class="stat-box">
-        <h3>5</h3>
-        <p>Credits</p>
-      </div>
-    </div>
-    <div class="col-6 col-md-2">
-      <div class="stat-box">
-        <h3>3+4</h3>
-        <p>Hrs / Week</p>
-      </div>
-    </div>
-    <div class="col-6 col-md-2">
-      <div class="stat-box">
-        <h3>100</h3>
-        <p>Theory Marks</p>
-      </div>
-    </div>
-    <div class="col-6 col-md-2">
-      <div class="stat-box">
-        <h3>100</h3>
-        <p>Practical Marks</p>
-      </div>
-    </div>
-    <div class="col-6 col-md-2">
-      <div class="stat-box">
-        <h3>5</h3>
-        <p>COs</p>
-      </div>
-    </div>
-  </div>
+  </footer>
 
-  <!-- Course Description -->
-  <div class="section-block">
-    <h2>About This Course</h2>
-    <p>
-      CEUC104 introduces students to Object-Oriented Programming using Java.
-      The course covers OOP principles (encapsulation, abstraction, access control), inheritance, polymorphism,
-      design patterns, modular programming, exception handling, and concurrent programming.
-    </p>
-    <p class="mb-0">
-      Sessions combine lecture-based theory (3 hrs/week) with hands-on lab practicals (4 hrs/week),
-      covering 5 comprehensive units across OOP foundations, design patterns, and advanced concepts
-      with 200 total marks (100 theory + 100 practical).
-    </p>
-  </div>
-
-  <!-- Unit Overview -->
-  <div class="section-block">
-    <h2>Unit Overview</h2>
-    <div class="table-responsive">
-      <table class="table table-bordered table-sm">
-        <thead>
-          <tr>
-            <th style="width:10%">Unit</th>
-            <th>Topic</th>
-            <th style="width:12%">Hours</th>
-            <th style="width:12%">CO</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><span class="badge unit-1">1</span></td>
-            <td>OOP Foundations</td>
-            <td>10 hrs (22%)</td>
-            <td>CO1</td>
-          </tr>
-          <tr>
-            <td><span class="badge unit-2">2</span></td>
-            <td>Basic OOP Concepts: Inheritance, Polymorphism</td>
-            <td>11 hrs (25%)</td>
-            <td>CO2</td>
-          </tr>
-          <tr>
-            <td><span class="badge unit-3">3</span></td>
-            <td>Advanced OOP Concepts and Modular Programming</td>
-            <td>09 hrs (20%)</td>
-            <td>CO3</td>
-          </tr>
-          <tr>
-            <td><span class="badge unit-4">4</span></td>
-            <td>Object-Oriented Design and Design Patterns</td>
-            <td>08 hrs (18%)</td>
-            <td>CO4</td>
-          </tr>
-          <tr>
-            <td><span class="badge unit-5">5</span></td>
-            <td>Concurrent Programming & Language Design Issues</td>
-            <td>07 hrs (15%)</td>
-            <td>CO5</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-
-  <!-- Quick Navigation -->
-  <div class="section-block">
-    <h2>Quick Navigation</h2>
-    <div class="d-flex flex-wrap gap-2">
-      <a href="course.html" class="btn btn-primary">
-        <i class="bi bi-journal-text"></i>&nbsp; Course Overview
-      </a>
-      <a href="theory.html" class="btn btn-primary">
-        <i class="bi bi-book"></i>&nbsp; Theory Units
-      </a>
-      <a href="practicals.html" class="btn btn-primary">
-        <i class="bi bi-code-slash"></i>&nbsp; Practicals
-      </a>
-      <a href="mini-project.html" class="btn btn-primary">
-        <i class="bi bi-box-seam"></i>&nbsp; Mini Project
-      </a>
-      <a href="resources.html" class="btn btn-primary">
-        <i class="bi bi-bookmark"></i>&nbsp; Resources
-      </a>
-      <a href="evaluation.html" class="btn btn-outline-primary">
-        <i class="bi bi-pencil-square"></i>&nbsp; Evaluation
-      </a>
-    </div>
-  </div>
-
-</main>
-
-<!-- ── Footer ─────────────────────────────────────────────────────────────── -->
-<footer class="site-footer">
-  <div class="container">
-    <p><strong>CEUC104 Object-Oriented Programming</strong></p>
-    <p>Charotar University of Science and Technology (CHARUSAT) &middot; Faculty of Technology and Engineering</p>
-    <p class="text-muted">2nd Semester &nbsp;&middot;&nbsp; Academic Year 2026–27 &nbsp;&middot;&nbsp; &copy; 2026 CHARUSAT</p>
-  </div>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="data/course.js"></script>
+  <script src="data/theory.js"></script>
+  <script src="data/practicals.js"></script>
+  <script src="data/resources.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/search.js"></script>
+  <script src="assets/js/content-index.js"></script>
 </body>
 </html>

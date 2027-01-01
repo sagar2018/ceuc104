@@ -1,120 +1,136 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CEUC104 Milestone M6 - Validation & Collections">
-    <title>M6: Validation & Collections - CEUC104</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="../assets/css/responsive.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="ceuc104-root" content="../">
+  <meta name="description" content="CEUC104 CECMS Milestone M6: Validation, exceptions and collections.">
+  <title>M6: Validation, exceptions and collections — CEUC104</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/print.css" media="print">
 </head>
-<body>
-    <header class="header">
-        <nav class="navbar">
-            <div class="nav-container">
-                <div class="logo">
-                    <h1>CEUC104</h1>
-                    <p>Object-Oriented Programming</p>
-                </div>
-                <ul class="nav-menu">
-                    <li><a href="../index.html">Home</a></li>
-                    <li><a href="../course.html">Course</a></li>
-                    <li><a href="../theory.html">Theory</a></li>
-                    <li><a href="../sessions.html">Sessions</a></li>
-                    <li><a href="../practicals.html">Practicals</a></li>
-                    <li><a href="../lab-manuals.html">Lab Manuals</a></li>
-                    <li><a href="../mini-project.html">Project</a></li>
-                    <li><a href="../resources.html">Resources</a></li>
-                    <li><a href="../evaluation.html">Evaluation</a></li>
-                </ul>
-                <div class="hamburger"><span></span><span></span><span></span></div>
-            </div>
-        </nav>
-    </header>
+<body data-nav="mini-project">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <nav class="breadcrumb">
-        <div class="container">
-            <ul class="breadcrumb-list">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../mini-project.html">Mini-Project</a></li>
-                <li class="active">M6: Validation & Collections</li>
-            </ul>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">OOP</span>
+        <span class="brand-text">
+          <span class="brand-code">CEUC104</span>
+          <span class="brand-sub">Object-Oriented Programming &middot; Java 25</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../course.html">Course</a></li>
+          <li><a href="../theory.html">Theory</a></li>
+          <li><a href="../sessions.html">Sessions</a></li>
+          <li><a href="../practicals.html">Practicals</a></li>
+          <li><a href="../lab-manuals.html">Lab Manuals</a></li>
+          <li><a href="../mini-project.html" class="active" aria-current="page">Mini Project</a></li>
+          <li><a href="../resources.html">Resources</a></li>
+          <li><a href="../evaluation.html">Evaluation</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../mini-project.html">Mini Project (CECMS)</a></li>
+        <li aria-current="page">M6</li>
+      </ol>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <p class="page-eyebrow">CECMS Milestone M6 · Week 9</p>
+        <h1>M6: Validation, exceptions and collections</h1>
+        <p class="page-lead">Campus Event and Competition Management System (CECMS) — Java 25 console project.</p>
+      </div>
+      <div class="page-hero-actions"><a class="btn btn-secondary btn-sm" href="../mini-project.html">All milestones</a><button type="button" class="btn btn-secondary btn-sm" data-print-page>Print</button></div>
+    </div>
+  </section>
+
+  <main id="main-content" class="page-body">
+    <div class="container">
+      <div class="meta-grid">
+        <div class="meta-item"><span class="label">Milestone</span><span class="value">M6 of 9</span></div>
+        <div class="meta-item"><span class="label">Schedule</span><span class="value">Week 9 (15–21 Feb 2027)</span></div>
+        <div class="meta-item"><span class="label">Depends On</span><span class="value"><a href="m05.html">M5</a></span></div>
+        <div class="meta-item"><span class="label">Checkpoint</span><span class="value">Checkpoint 2 (Wk 9)</span></div>
+      </div>
+
+      <section class="panel">
+        <h2>Summary</h2>
+        <p>Strengthen CECMS with interfaces/abstract types, domain exceptions, generics, and Java Collections. Reviewed at Checkpoint 2 (Week 9).</p>
+        <p class="mb-0"><strong>Aligned Practical:</strong> <a href="../practicals/p06.html">P6: Interfaces, Abstract Classes, Exception Handling and Generics</a></p>
+      </section>
+
+      <section class="panel">
+        <h2>Scope &amp; Integrity</h2>
+        <ul class="mb-0">
+          <li>Individual, common Java 25 console application (simulated roles only).</li>
+          <li>Out of scope: real authentication, payment gateways, ticket generation, GUI/web UI, external databases, or networking.</li>
+          <li>No AI coding tools permitted for implementation.</li>
+        </ul>
+      </section>
+      <nav class="pager no-print" aria-label="Page pagination">
+  <a class="pager-link prev" href="m05.html"><span class="pager-dir">&larr; Previous</span><span class="pager-title">M5: Registration workflows, capacity and eligibility</span></a>
+  <a class="pager-link next" href="m07.html"><span class="pager-dir">Next &rarr;</span><span class="pager-title">M7: Text/CSV, serialization and restoration</span></a>
+</nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>CEUC104 &mdash; Object-Oriented Programming</h3>
+          <p>Charotar University of Science and Technology (CHARUSAT)</p>
+          <p>B.Tech Semester II &middot; Even Semester 2026&ndash;27 &middot; Java 25</p>
         </div>
-    </nav>
-
-    <main>
-        <section class="hero">
-            <div class="container">
-                <h1>M6: Validation, Exceptions & Collections</h1>
-                <p>Exception Handling and Collection Frameworks - Week 9</p>
-            </div>
-        </section>
-
-        <section>
-            <div class="container">
-                <div class="milestone-header">
-                    <div class="milestone-info">
-                        <div class="info-item"><span class="label">Week:</span><span class="value">9</span></div>
-                        <div class="info-item"><span class="label">Phase:</span><span class="value">Abstraction</span></div>
-                        <div class="info-item"><span class="label">Difficulty:</span><span class="value">Advanced</span></div>
-                    </div>
-                </div>
-
-                <h2>Objective</h2>
-                <p>Implement comprehensive exception handling and use Java Collections framework (List, Set, Map) for managing events and participants efficiently. Build custom exceptions for domain-specific errors.</p>
-
-                <h2>Key Concepts</h2>
-                <ul class="content-list">
-                    <li>Exception hierarchy and custom exceptions</li>
-                    <li>Try-catch-finally blocks</li>
-                    <li>ArrayList, LinkedList, HashSet, HashMap</li>
-                    <li>Iterator patterns</li>
-                    <li>Collections utility methods</li>
-                </ul>
-
-                <h2>Deliverables</h2>
-                <ul class="content-list">
-                    <li>Custom exception classes</li>
-                    <li>EventManager using Collections</li>
-                    <li>ParticipantManager using Collections</li>
-                    <li>M6Main.java with comprehensive error handling</li>
-                </ul>
-
-                <div class="milestone-nav">
-                    <div><strong>Previous:</strong> <a href="m05.html">M5: Registration Workflows</a></div>
-                    <div><strong>Next:</strong> <a href="m07.html">M7: File Persistence</a></div>
-                    <div><strong>Checkpoint:</strong> Checkpoint 2 (Week 9)</div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>Mini-Project</h4>
-                <ul><li><a href="../mini-project.html">Project Overview</a></li></ul>
-            </div>
-            <div class="footer-section">
-                <h4>CHARUSAT</h4>
-                <p>Chandubhai S. Patel Institute of Technology</p>
-            </div>
+        <div>
+          <h3>Course &amp; Theory</h3>
+          <ul>
+            <li><a href="../course.html">Course Overview</a></li>
+            <li><a href="../theory.html">Theory Units</a></li>
+            <li><a href="../sessions.html">Sessions</a></li>
+          </ul>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 CHARUSAT. CEUC104 Course Website.</p>
+        <div>
+          <h3>Laboratory &amp; Project</h3>
+          <ul>
+            <li><a href="../practicals.html">Practical Schedule</a></li>
+            <li><a href="../lab-manuals.html">Lab Manuals</a></li>
+            <li><a href="../mini-project.html">Mini Project (CECMS)</a></li>
+          </ul>
         </div>
-    </footer>
+        <div>
+          <h3>Assessment &amp; References</h3>
+          <ul>
+            <li><a href="../evaluation.html">Evaluation</a></li>
+            <li><a href="../resources.html">Resources</a></li>
+            <li><a href="../index.html">Home</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026&ndash;2027 CHARUSAT</span>
+        <span>CEUC104 &middot; Object-Oriented Programming</span>
+      </div>
+    </div>
+  </footer>
 
-    <style>
-        .milestone-header { background-color: var(--light-bg); padding: var(--spacing-lg); border-radius: var(--border-radius); margin-bottom: var(--spacing-xl); }
-        .milestone-info { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--spacing-lg); }
-        .info-item { display: flex; flex-direction: column; }
-        .info-item .label { font-weight: 600; color: var(--light-text); font-size: 0.9rem; }
-        .info-item .value { font-size: 1.5rem; color: var(--secondary-color); font-weight: 700; }
-        .milestone-nav { background-color: var(--light-bg); padding: var(--spacing-lg); border-radius: var(--border-radius); display: grid; gap: var(--spacing-md); margin-top: var(--spacing-xl); }
-        .milestone-nav a { color: var(--secondary-color); font-weight: 600; text-decoration: none; }
-        @media (max-width: 768px) { .milestone-info { grid-template-columns: 1fr; } }
-    </style>
-    <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/navigation.js"></script>
 </body>
 </html>

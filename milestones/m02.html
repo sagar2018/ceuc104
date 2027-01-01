@@ -1,442 +1,136 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CEUC104 Milestone M2 - Secure & Validate Data">
-    <title>M2: Secure & Validate - CEUC104</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
-    <link rel="stylesheet" href="../assets/css/responsive.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="ceuc104-root" content="../">
+  <meta name="description" content="CEUC104 CECMS Milestone M2: Secure and validate data.">
+  <title>M2: Secure and validate data — CEUC104</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/print.css" media="print">
 </head>
-<body>
-    <header class="header">
-        <nav class="navbar">
-            <div class="nav-container">
-                <div class="logo">
-                    <h1>CEUC104</h1>
-                    <p>Object-Oriented Programming</p>
-                </div>
-                <ul class="nav-menu">
-                    <li><a href="../index.html">Home</a></li>
-                    <li><a href="../course.html">Course</a></li>
-                    <li><a href="../theory.html">Theory</a></li>
-                    <li><a href="../sessions.html">Sessions</a></li>
-                    <li><a href="../practicals.html">Practicals</a></li>
-                    <li><a href="../lab-manuals.html">Lab Manuals</a></li>
-                    <li><a href="../mini-project.html">Project</a></li>
-                    <li><a href="../resources.html">Resources</a></li>
-                    <li><a href="../evaluation.html">Evaluation</a></li>
-                </ul>
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
-        </nav>
-    </header>
+<body data-nav="mini-project">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <nav class="breadcrumb">
-        <div class="container">
-            <ul class="breadcrumb-list">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../mini-project.html">Mini-Project</a></li>
-                <li class="active">M2: Secure & Validate</li>
-            </ul>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">OOP</span>
+        <span class="brand-text">
+          <span class="brand-code">CEUC104</span>
+          <span class="brand-sub">Object-Oriented Programming &middot; Java 25</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../course.html">Course</a></li>
+          <li><a href="../theory.html">Theory</a></li>
+          <li><a href="../sessions.html">Sessions</a></li>
+          <li><a href="../practicals.html">Practicals</a></li>
+          <li><a href="../lab-manuals.html">Lab Manuals</a></li>
+          <li><a href="../mini-project.html" class="active" aria-current="page">Mini Project</a></li>
+          <li><a href="../resources.html">Resources</a></li>
+          <li><a href="../evaluation.html">Evaluation</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../mini-project.html">Mini Project (CECMS)</a></li>
+        <li aria-current="page">M2</li>
+      </ol>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <p class="page-eyebrow">CECMS Milestone M2 · Week 3</p>
+        <h1>M2: Secure and validate data</h1>
+        <p class="page-lead">Campus Event and Competition Management System (CECMS) — Java 25 console project.</p>
+      </div>
+      <div class="page-hero-actions"><a class="btn btn-secondary btn-sm" href="../mini-project.html">All milestones</a><button type="button" class="btn btn-secondary btn-sm" data-print-page>Print</button></div>
+    </div>
+  </section>
+
+  <main id="main-content" class="page-body">
+    <div class="container">
+      <div class="meta-grid">
+        <div class="meta-item"><span class="label">Milestone</span><span class="value">M2 of 9</span></div>
+        <div class="meta-item"><span class="label">Schedule</span><span class="value">Week 3 (4–10 Jan 2027)</span></div>
+        <div class="meta-item"><span class="label">Depends On</span><span class="value"><a href="m01.html">M1</a></span></div>
+        <div class="meta-item"><span class="label">Checkpoint</span><span class="value">Checkpoint 1 (Wk 4)</span></div>
+      </div>
+
+      <section class="panel">
+        <h2>Summary</h2>
+        <p>Apply encapsulation, access control, invariant checks, and immutable value modelling to protect CECMS records.</p>
+        <p class="mb-0"><strong>Aligned Practical:</strong> <a href="../practicals/p02.html">P2: Encapsulation, Data Validation and Immutability</a></p>
+      </section>
+
+      <section class="panel">
+        <h2>Scope &amp; Integrity</h2>
+        <ul class="mb-0">
+          <li>Individual, common Java 25 console application (simulated roles only).</li>
+          <li>Out of scope: real authentication, payment gateways, ticket generation, GUI/web UI, external databases, or networking.</li>
+          <li>No AI coding tools permitted for implementation.</li>
+        </ul>
+      </section>
+      <nav class="pager no-print" aria-label="Page pagination">
+  <a class="pager-link prev" href="m01.html"><span class="pager-dir">&larr; Previous</span><span class="pager-title">M1: Basic event and participant records</span></a>
+  <a class="pager-link next" href="m03.html"><span class="pager-dir">Next &rarr;</span><span class="pager-title">M3: Categories, relationships and copies</span></a>
+</nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>CEUC104 &mdash; Object-Oriented Programming</h3>
+          <p>Charotar University of Science and Technology (CHARUSAT)</p>
+          <p>B.Tech Semester II &middot; Even Semester 2026&ndash;27 &middot; Java 25</p>
         </div>
-    </nav>
-
-    <main>
-        <section class="hero">
-            <div class="container">
-                <h1>M2: Secure & Validate Data</h1>
-                <p>Encapsulation and Input Validation - Week 2</p>
-            </div>
-        </section>
-
-        <section>
-            <div class="container">
-                <div class="milestone-header">
-                    <div class="milestone-info">
-                        <div class="info-item">
-                            <span class="label">Week:</span>
-                            <span class="value">2</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="label">Phase:</span>
-                            <span class="value">Foundation</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="label">Difficulty:</span>
-                            <span class="value">Beginner</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="label">Prerequisites:</span>
-                            <span class="value">M1</span>
-                        </div>
-                    </div>
-                </div>
-
-                <h2>Objective</h2>
-                <p>Enhance the Event and Participant classes from M1 with comprehensive input validation and secure data handling. Implement encapsulation principles to protect data integrity through validation logic in setter methods.</p>
-
-                <h2>Key Concepts</h2>
-                <ul class="content-list">
-                    <li>Encapsulation and access modifiers (private, public)</li>
-                    <li>Input validation patterns</li>
-                    <li>Exception throwing for invalid data</li>
-                    <li>Defensive copying</li>
-                    <li>Immutable patterns</li>
-                    <li>Range and format validation</li>
-                </ul>
-
-                <h2>Requirements</h2>
-                <div class="requirements-box">
-                    <h3>Enhanced Event Class Validation</h3>
-                    <ul class="content-list">
-                        <li><strong>eventId:</strong> Must be non-null, non-empty, unique format (EVT + 3 digits)</li>
-                        <li><strong>eventName:</strong> Must be non-null, length 3-100 characters</li>
-                        <li><strong>eventDate:</strong> Must be in DD/MM/YYYY format and in future</li>
-                        <li><strong>eventCategory:</strong> Must be from predefined list (Seminar, Competition, Workshop, Fest)</li>
-                        <li><strong>maxCapacity:</strong> Must be positive integer between 10 and 1000</li>
-                        <li><strong>currentParticipants:</strong> Cannot exceed maxCapacity</li>
-                    </ul>
-                </div>
-
-                <div class="requirements-box">
-                    <h3>Enhanced Participant Class Validation</h3>
-                    <ul class="content-list">
-                        <li><strong>participantId:</strong> Must be non-null, format P + 4 digits</li>
-                        <li><strong>name:</strong> Must be 3-50 characters, alphabetic with spaces allowed</li>
-                        <li><strong>email:</strong> Must be valid email format and institutional domain</li>
-                        <li><strong>department:</strong> Must be from valid department list (CSE, ECE, CE, ME, Electrical)</li>
-                        <li><strong>semester:</strong> Must be integer between 1 and 8</li>
-                        <li><strong>registrationDate:</strong> Cannot be in future</li>
-                    </ul>
-                </div>
-
-                <h2>Validation Methods Required</h2>
-                <div class="code-block">
-                    <pre><code>// In Event class
-private void validateEventId(String eventId) {
-    if (eventId == null || eventId.isEmpty()) {
-        throw new IllegalArgumentException("Event ID cannot be empty");
-    }
-    if (!eventId.matches("EVT\\d{3}")) {
-        throw new IllegalArgumentException("Invalid Event ID format");
-    }
-}
-
-private void validateEventDate(String date) {
-    if (!date.matches("\\d{2}/\\d{2}/\\d{4}")) {
-        throw new IllegalArgumentException("Date must be DD/MM/YYYY");
-    }
-    // Check if date is in future
-}
-
-public void setMaxCapacity(int capacity) {
-    if (capacity < 10 || capacity > 1000) {
-        throw new IllegalArgumentException("Capacity must be 10-1000");
-    }
-    this.maxCapacity = capacity;
-}</code></pre>
-                </div>
-
-                <h2>Test Cases</h2>
-                <div class="test-cases">
-                    <div class="test-case">
-                        <h4>Test Case 1: Valid Event ID</h4>
-                        <p><strong>Input:</strong> Event ID "EVT001" (valid format)</p>
-                        <p><strong>Expected:</strong> Event created successfully</p>
-                    </div>
-                    <div class="test-case">
-                        <h4>Test Case 2: Invalid Event ID</h4>
-                        <p><strong>Input:</strong> Event ID "INVALID" or "EVT01" (wrong format)</p>
-                        <p><strong>Expected:</strong> IllegalArgumentException thrown</p>
-                    </div>
-                    <div class="test-case">
-                        <h4>Test Case 3: Invalid Capacity Range</h4>
-                        <p><strong>Input:</strong> maxCapacity = 5 or maxCapacity = 2000</p>
-                        <p><strong>Expected:</strong> IllegalArgumentException for out-of-range value</p>
-                    </div>
-                    <div class="test-case">
-                        <h4>Test Case 4: Invalid Email Format</h4>
-                        <p><strong>Input:</strong> Email "notanemail" or "user@invalid.com"</p>
-                        <p><strong>Expected:</strong> IllegalArgumentException for invalid format</p>
-                    </div>
-                    <div class="test-case">
-                        <h4>Test Case 5: Invalid Semester</h4>
-                        <p><strong>Input:</strong> semester = 0 or semester = 9</p>
-                        <p><strong>Expected:</strong> IllegalArgumentException for out-of-range semester</p>
-                    </div>
-                </div>
-
-                <h2>Viva Questions</h2>
-                <div class="viva-questions">
-                    <div class="question">
-                        <h4>Q1: What is encapsulation and why is it important?</h4>
-                        <p><strong>Answer Focus:</strong> Bundling data and methods; controlling access to maintain data integrity and security.</p>
-                    </div>
-                    <div class="question">
-                        <h4>Q2: What are access modifiers and when to use them?</h4>
-                        <p><strong>Answer Focus:</strong> private (internal), public (external), protected (inheritance). Use private for data.</p>
-                    </div>
-                    <div class="question">
-                        <h4>Q3: Why validate data in setter methods?</h4>
-                        <p><strong>Answer Focus:</strong> Prevent invalid data from entering object state; maintain consistency and correctness.</p>
-                    </div>
-                    <div class="question">
-                        <h4>Q4: What is a regular expression and how is it used for validation?</h4>
-                        <p><strong>Answer Focus:</strong> Pattern matching; matches() method in Java; examples like "EVT\\d{3}" for ID validation.</p>
-                    </div>
-                    <div class="question">
-                        <h4>Q5: What is defensive copying and when is it needed?</h4>
-                        <p><strong>Answer Focus:</strong> Creating copies of mutable objects to prevent external modification; important for Date/List objects.</p>
-                    </div>
-                </div>
-
-                <h2>Common Mistakes</h2>
-                <ul class="mistake-list">
-                    <li><strong>Validation in constructor only:</strong> Validate in setters too; constructor can be bypassed</li>
-                    <li><strong>Poor error messages:</strong> Provide specific, helpful error messages in exceptions</li>
-                    <li><strong>No regex handling:</strong> Learn regex patterns for email, ID, date validation</li>
-                    <li><strong>Allowing null values:</strong> Always check for null before processing</li>
-                    <li><strong>Inconsistent validation:</strong> Same validation logic everywhere; consider helper methods</li>
-                </ul>
-
-                <h2>Deliverables</h2>
-                <ul class="content-list">
-                    <li>Enhanced Event.java with validation methods</li>
-                    <li>Enhanced Participant.java with validation methods</li>
-                    <li>M2Main.java - Test program with valid and invalid inputs</li>
-                    <li>Documentation of validation rules</li>
-                </ul>
-
-                <h2>Related Concepts</h2>
-                <div class="related-concepts">
-                    <div class="concept-link">
-                        <h4><a href="../theory.html">Unit 1: OOP Principles</a></h4>
-                        <p>Encapsulation and data hiding</p>
-                    </div>
-                    <div class="concept-link">
-                        <h4><a href="../lab-manuals.html">Practical P2</a></h4>
-                        <p>Validation and error handling</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="course-highlights">
-            <div class="container">
-                <h2>Milestone Navigation</h2>
-                <div class="milestone-nav">
-                    <div><strong>Previous:</strong> <a href="m01.html">M1: Basic Records</a></div>
-                    <div><strong>Next:</strong> <a href="m03.html">M3: Categories, Relationships & Copies</a></div>
-                    <div><strong>Checkpoint:</strong> <a href="../mini-project.html">Checkpoint 1 (Week 4)</a></div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>Mini-Project</h4>
-                <ul>
-                    <li><a href="../mini-project.html">Project Overview</a></li>
-                    <li><a href="m01.html">M1-M3: Foundations</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>Course</h4>
-                <ul>
-                    <li><a href="../theory.html">Theory Units</a></li>
-                    <li><a href="../practicals.html">Practicals</a></li>
-                    <li><a href="../evaluation.html">Evaluation</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>CHARUSAT</h4>
-                <p>Chandubhai S. Patel Institute of Technology</p>
-            </div>
+        <div>
+          <h3>Course &amp; Theory</h3>
+          <ul>
+            <li><a href="../course.html">Course Overview</a></li>
+            <li><a href="../theory.html">Theory Units</a></li>
+            <li><a href="../sessions.html">Sessions</a></li>
+          </ul>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 CHARUSAT. CEUC104 Course Website.</p>
+        <div>
+          <h3>Laboratory &amp; Project</h3>
+          <ul>
+            <li><a href="../practicals.html">Practical Schedule</a></li>
+            <li><a href="../lab-manuals.html">Lab Manuals</a></li>
+            <li><a href="../mini-project.html">Mini Project (CECMS)</a></li>
+          </ul>
         </div>
-    </footer>
+        <div>
+          <h3>Assessment &amp; References</h3>
+          <ul>
+            <li><a href="../evaluation.html">Evaluation</a></li>
+            <li><a href="../resources.html">Resources</a></li>
+            <li><a href="../index.html">Home</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026&ndash;2027 CHARUSAT</span>
+        <span>CEUC104 &middot; Object-Oriented Programming</span>
+      </div>
+    </div>
+  </footer>
 
-    <style>
-        .milestone-header {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            margin-bottom: var(--spacing-xl);
-        }
-
-        .milestone-info {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: var(--spacing-lg);
-        }
-
-        .info-item {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .info-item .label {
-            font-weight: 600;
-            color: var(--light-text);
-            font-size: 0.9rem;
-        }
-
-        .info-item .value {
-            font-size: 1.5rem;
-            color: var(--secondary-color);
-            font-weight: 700;
-        }
-
-        .requirements-box {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            margin-bottom: var(--spacing-lg);
-            border-left: 4px solid var(--secondary-color);
-        }
-
-        .requirements-box h3 {
-            margin-bottom: var(--spacing-md);
-            color: var(--primary-color);
-        }
-
-        .code-block {
-            background-color: #f4f4f4;
-            border: 1px solid var(--border-color);
-            border-radius: var(--border-radius);
-            padding: var(--spacing-lg);
-            margin: var(--spacing-lg) 0;
-            overflow-x: auto;
-        }
-
-        .code-block pre {
-            margin: 0;
-            font-family: 'Courier New', monospace;
-            font-size: 0.9rem;
-            line-height: 1.5;
-        }
-
-        .test-cases {
-            margin: var(--spacing-lg) 0;
-        }
-
-        .test-case {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            margin-bottom: var(--spacing-md);
-            border-left: 4px solid var(--accent-color);
-        }
-
-        .test-case h4 {
-            margin-bottom: var(--spacing-sm);
-            color: var(--primary-color);
-        }
-
-        .test-case p {
-            margin: var(--spacing-sm) 0;
-            font-size: 0.95rem;
-        }
-
-        .viva-questions {
-            margin: var(--spacing-lg) 0;
-        }
-
-        .question {
-            background-color: var(--white);
-            border: 1px solid var(--border-color);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            margin-bottom: var(--spacing-md);
-        }
-
-        .question h4 {
-            margin-bottom: var(--spacing-sm);
-            color: var(--secondary-color);
-        }
-
-        .question p {
-            margin: 0;
-            font-size: 0.95rem;
-        }
-
-        .mistake-list {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            border-left: 4px solid #d9534f;
-        }
-
-        .mistake-list li {
-            margin-bottom: var(--spacing-sm);
-        }
-
-        .related-concepts {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: var(--spacing-lg);
-            margin-top: var(--spacing-lg);
-        }
-
-        .concept-link {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            border-left: 4px solid var(--accent-color);
-        }
-
-        .concept-link h4 {
-            margin-bottom: var(--spacing-sm);
-        }
-
-        .concept-link a {
-            color: var(--secondary-color);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .concept-link a:hover {
-            text-decoration: underline;
-        }
-
-        .milestone-nav {
-            background-color: var(--light-bg);
-            padding: var(--spacing-lg);
-            border-radius: var(--border-radius);
-            display: grid;
-            gap: var(--spacing-md);
-        }
-
-        .milestone-nav a {
-            color: var(--secondary-color);
-            font-weight: 600;
-            text-decoration: none;
-        }
-
-        .milestone-nav a:hover {
-            text-decoration: underline;
-        }
-
-        @media (max-width: 768px) {
-            .milestone-info {
-                grid-template-columns: 1fr;
-            }
-
-            .related-concepts {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
-
-    <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/navigation.js"></script>
 </body>
 </html>

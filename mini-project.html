@@ -1,344 +1,183 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mini Project - CEUC104</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <meta name="ceuc104-root" content="./">
+  <meta name="description" content="Campus Event and Competition Management System (CECMS) — individual Java 25 console mini-project with milestones M1–M9.">
+  <title>Mini Project: CECMS — CEUC104</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
 </head>
-<body>
+<body data-nav="mini-project">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<!-- ── Navbar ─────────────────────────────────────────────────────────────── -->
-<nav class="navbar navbar-expand-lg navbar-dark">
-  <div class="container">
-    <a class="navbar-brand" href="index.html">CEUC104</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav me-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="course.html">Course Overview</a></li>
-        <li class="nav-item"><a class="nav-link" href="theory.html">Theory Units</a></li>
-        <li class="nav-item"><a class="nav-link" href="practicals.html">Practicals</a></li>
-        <li class="nav-item"><a class="nav-link active" href="mini-project.html">Mini Project</a></li>
-        <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
-      </ul>
-    </div>
-  </div>
-</nav>
-
-<!-- ── Page Header ────────────────────────────────────────────────────────── -->
-<div class="page-header">
-  <div class="container">
-    <h1>Mini Project: Event Management System</h1>
-    <p class="sub">CEUC104 - Comprehensive OOP Implementation</p>
-  </div>
-</div>
-
-<!-- ── Main content ───────────────────────────────────────────────────────── -->
-<main class="container">
-
-  <!-- Project Overview -->
-  <div class="section-block">
-    <h2>Project Overview</h2>
-    <p>
-      The <strong>Comprehensive Event Management System (CECMS)</strong> is a semester-long mini project
-      where students incrementally build a complete event management application using Java.
-    </p>
-    <p>
-      The project is divided into <strong>9 progressive milestones</strong> across <strong>3 checkpoints</strong>,
-      covering all OOP concepts from basic classes to advanced features.
-    </p>
-  </div>
-
-  <!-- Project Statistics -->
-  <div class="row g-3 mb-4">
-    <div class="col-6 col-md-3">
-      <div class="stat-box">
-        <h3>9</h3>
-        <p>Milestones</p>
-      </div>
-    </div>
-    <div class="col-6 col-md-3">
-      <div class="stat-box">
-        <h3>3</h3>
-        <p>Checkpoints</p>
-      </div>
-    </div>
-    <div class="col-6 col-md-3">
-      <div class="stat-box">
-        <h3>50</h3>
-        <p>Total Marks</p>
-      </div>
-    </div>
-    <div class="col-6 col-md-3">
-      <div class="stat-box">
-        <h3>15</h3>
-        <p>Weeks</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Project Features -->
-  <div class="section-block">
-    <h2>System Features</h2>
-    <div class="row">
-      <div class="col-md-6">
-        <h5>Core Features</h5>
-        <ul>
-          <li>Event creation and management</li>
-          <li>User registration and authentication</li>
-          <li>Event registration system</li>
-          <li>Participant management</li>
-          <li>Ticket generation</li>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark" aria-hidden="true">OOP</span>
+        <span class="brand-text">
+          <span class="brand-code">CEUC104</span>
+          <span class="brand-sub">Object-Oriented Programming &middot; Java 25</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="course.html">Course</a></li>
+          <li><a href="theory.html">Theory</a></li>
+          <li><a href="sessions.html">Sessions</a></li>
+          <li><a href="practicals.html">Practicals</a></li>
+          <li><a href="lab-manuals.html">Lab Manuals</a></li>
+          <li><a href="mini-project.html" class="active" aria-current="page">Mini Project</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="evaluation.html">Evaluation</a></li>
         </ul>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Mini Project (CECMS)</li>
+      </ol>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <p class="page-eyebrow">Individual Common Project &middot; Java 25 Console Application</p>
+        <h1>Campus Event and Competition Management System (CECMS)</h1>
+        <p class="page-lead">Progressive Java 25 console application built across 9 milestones (M1&ndash;M9) with 4 review checkpoints. Evaluated under Practical (Internal) Termwork + Mini Project (20 marks) and Practical (External) Viva (10 marks).</p>
       </div>
-      <div class="col-md-6">
-        <h5>Advanced Features</h5>
-        <ul>
-          <li>Payment processing</li>
-          <li>Report generation</li>
-          <li>Data persistence (file storage)</li>
-          <li>Search and filter functionality</li>
-          <li>Concurrent booking system</li>
-        </ul>
+      <div class="page-hero-actions">
+        <a class="btn btn-secondary btn-sm" href="evaluation.html">Evaluation &amp; rules</a>
       </div>
     </div>
-  </div>
+  </section>
 
-  <!-- Project Timeline -->
-  <div class="section-block">
-    <h2>Project Timeline & Checkpoints</h2>
-    
-    <h5 class="mb-3">Checkpoint 1: Weeks 1-4 (10 marks)</h5>
-    <div class="accordion mb-3" id="checkpoint1">
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#m1">
-            <span class="badge bg-success me-2">M1</span> Basic Event Records
-          </button>
-        </h2>
-        <div id="m1" class="accordion-collapse collapse show" data-bs-parent="#checkpoint1">
-          <div class="accordion-body">
-            Create Event and User classes with properties and basic methods. (2.5 marks)
-          </div>
+  <main id="main-content" class="page-body">
+    <div class="container">
+
+      <section class="section split-2" aria-label="Project scope">
+        <div class="panel">
+          <h2>In Scope</h2>
+          <ul id="cecms-in-scope">
+            <li>Simulated roles via console menus (no real authentication)</li>
+            <li>Configurable campus events and categories</li>
+            <li>Individual and team registrations</li>
+            <li>Capacity limits and eligibility checks</li>
+            <li>Participation tracking and competition results</li>
+            <li>Console summary reports</li>
+            <li>Text/CSV persistence and Java object serialization/restoration</li>
+            <li>Thread-safe concurrent registration</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h2>Out of Scope</h2>
+          <ul id="cecms-out-scope">
+            <li>Real user authentication, login credentials, or password storage</li>
+            <li>Payment processing or financial gateways</li>
+            <li>Ticket generation, QR codes, or PDF passes</li>
+            <li>Graphical user interface (GUI) or web frontend</li>
+            <li>External relational/NoSQL databases</li>
+            <li>Networking, sockets, or REST APIs</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="checkpoints-heading">
+        <div class="section-head">
+          <h2 id="checkpoints-heading">Review Checkpoints</h2>
+          <a class="section-head-link" href="evaluation.html">Marks distribution &rarr;</a>
+        </div>
+        <div data-checkpoint-table>
+          <p class="text-sm text-muted">Week 4 (M1&ndash;M3) &middot; Week 9 (M4&ndash;M6) &middot; Week 14 (M7&ndash;M9) &middot; Week 15 Final Viva &amp; Demo.</p>
+        </div>
+        <p class="text-xs text-muted mt-2 mb-0">M7 begins in Week 10, after Checkpoint 2.</p>
+      </section>
+
+      <section class="section" aria-labelledby="milestones-heading">
+        <div class="section-head"><h2 id="milestones-heading">Nine Milestones (M1&ndash;M9)</h2></div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>ID</th><th>Milestone &amp; Summary</th><th>Week(s)</th><th>Lab 1 Alignment</th><th>Depends On</th><th>Checkpoint</th></tr>
+            </thead>
+            <tbody id="milestones-table-body">
+              <tr><th scope="row">M1</th><td><a href="milestones/m01.html">Basic event and participant records</a></td><td>Week 2</td><td><a href="practicals/p01.html">P1</a></td><td>None</td><td>Checkpoint 1 (Wk 4)</td></tr>
+              <tr><th scope="row">M2</th><td><a href="milestones/m02.html">Secure and validate data</a></td><td>Week 3</td><td><a href="practicals/p02.html">P2</a></td><td>M1</td><td>Checkpoint 1 (Wk 4)</td></tr>
+              <tr><th scope="row">M3</th><td><a href="milestones/m03.html">Categories, relationships and copies</a></td><td>Week 4</td><td><a href="practicals/p03.html">P3</a></td><td>M2</td><td>Checkpoint 1 (Wk 4)</td></tr>
+              <tr><th scope="row">M4</th><td><a href="milestones/m04.html">Event classification and individual/team participation</a></td><td>Week 5</td><td><a href="practicals/p04.html">P4</a></td><td>M3</td><td>Checkpoint 2 (Wk 9)</td></tr>
+              <tr><th scope="row">M5</th><td><a href="milestones/m05.html">Registration workflows, capacity and eligibility</a></td><td>Weeks 6 &amp; 7</td><td><a href="practicals/p05.html">P5</a></td><td>M4</td><td>Checkpoint 2 (Wk 9)</td></tr>
+              <tr><th scope="row">M6</th><td><a href="milestones/m06.html">Validation, exceptions and collections</a></td><td>Week 9</td><td><a href="practicals/p06.html">P6</a></td><td>M5</td><td>Checkpoint 2 (Wk 9)</td></tr>
+              <tr><th scope="row">M7</th><td><a href="milestones/m07.html">Text/CSV, serialization and restoration</a></td><td>Week 10</td><td><a href="practicals/p07.html">P7</a></td><td>M6</td><td>Checkpoint 3 (Wk 14)</td></tr>
+              <tr><th scope="row">M8</th><td><a href="milestones/m08.html">Design, participation, results, reports, refactoring and role-based menus</a></td><td>Weeks 11 &amp; 13</td><td><a href="practicals/p08.html">P8</a></td><td>M7</td><td>Checkpoint 3 (Wk 14)</td></tr>
+              <tr><th scope="row">M9</th><td><a href="milestones/m09.html">Thread-safe concurrent registration</a></td><td>Week 14</td><td><a href="practicals/p09.html">P9</a></td><td>M8</td><td>Checkpoint 3 (Wk 14)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="full-marks-heading">
+        <div class="section-head"><h2 id="full-marks-heading">Marks Distribution</h2></div>
+        <div data-eval-summary></div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>CEUC104 &mdash; Object-Oriented Programming</h3>
+          <p>Charotar University of Science and Technology (CHARUSAT)</p>
+          <p>B.Tech Semester II &middot; Even Semester 2026&ndash;27 &middot; Java 25</p>
+        </div>
+        <div>
+          <h3>Course &amp; Theory</h3>
+          <ul>
+            <li><a href="course.html">Course Overview</a></li>
+            <li><a href="theory.html">Theory Units</a></li>
+            <li><a href="sessions.html">Sessions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Laboratory &amp; Project</h3>
+          <ul>
+            <li><a href="practicals.html">Practical Schedule</a></li>
+            <li><a href="lab-manuals.html">Lab Manuals</a></li>
+            <li><a href="mini-project.html">Mini Project (CECMS)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Assessment &amp; References</h3>
+          <ul>
+            <li><a href="evaluation.html">Evaluation</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="index.html">Home</a></li>
+          </ul>
         </div>
       </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m2">
-            <span class="badge bg-success me-2">M2</span> Secure & Validate Data
-          </button>
-        </h2>
-        <div id="m2" class="accordion-collapse collapse" data-bs-parent="#checkpoint1">
-          <div class="accordion-body">
-            Add validation logic, exception handling, and secure input validation. (3.75 marks)
-          </div>
-        </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m3">
-            <span class="badge bg-success me-2">M3</span> Categories & Relationships
-          </button>
-        </h2>
-        <div id="m3" class="accordion-collapse collapse" data-bs-parent="#checkpoint1">
-          <div class="accordion-body">
-            Implement event categories, relationships, and inheritance hierarchy. (3.75 marks)
-          </div>
-        </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026&ndash;2027 CHARUSAT</span>
+        <span>CEUC104 &middot; Object-Oriented Programming</span>
       </div>
     </div>
+  </footer>
 
-    <h5 class="mb-3">Checkpoint 2: Weeks 5-9 (15 marks)</h5>
-    <div class="accordion mb-3" id="checkpoint2">
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#m4">
-            <span class="badge bg-info me-2">M4</span> Event Classification System
-          </button>
-        </h2>
-        <div id="m4" class="accordion-collapse collapse" data-bs-parent="#checkpoint2">
-          <div class="accordion-body">
-            Implement abstract classes and polymorphism for event types. (3 marks)
-          </div>
-        </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m5">
-            <span class="badge bg-info me-2">M5</span> Registration Workflows
-          </button>
-        </h2>
-        <div id="m5" class="accordion-collapse collapse" data-bs-parent="#checkpoint2">
-          <div class="accordion-body">
-            Create registration process and participant management system. (4 marks)
-          </div>
-        </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m6">
-            <span class="badge bg-info me-2">M6</span> Validation & Collections
-          </button>
-        </h2>
-        <div id="m6" class="accordion-collapse collapse" data-bs-parent="#checkpoint2">
-          <div class="accordion-body">
-            Use Collections Framework for managing participants and events. (4 marks)
-          </div>
-        </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m7">
-            <span class="badge bg-info me-2">M7</span> File Persistence
-          </button>
-        </h2>
-        <div id="m7" class="accordion-collapse collapse" data-bs-parent="#checkpoint2">
-          <div class="accordion-body">
-            Implement file I/O for data persistence and serialization. (4 marks)
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <h5 class="mb-3">Checkpoint 3: Weeks 10-15 (25 marks)</h5>
-    <div class="accordion" id="checkpoint3">
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#m8">
-            <span class="badge bg-warning me-2">M8</span> Advanced Design & Reporting
-          </button>
-        </h2>
-        <div id="m8" class="accordion-collapse collapse" data-bs-parent="#checkpoint3">
-          <div class="accordion-body">
-            Add design patterns and reporting features. (5 marks)
-          </div>
-        </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m9">
-            <span class="badge bg-warning me-2">M9</span> Concurrent Registration
-          </button>
-        </h2>
-        <div id="m9" class="accordion-collapse collapse" data-bs-parent="#checkpoint3">
-          <div class="accordion-body">
-            Implement multithreading for concurrent booking and synchronization. (5 marks)
-          </div>
-        </div>
-      </div>
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#final">
-            <span class="badge bg-warning me-2">Final</span> Final Submission & Viva
-          </button>
-        </h2>
-        <div id="final" class="accordion-collapse collapse" data-bs-parent="#checkpoint3">
-          <div class="accordion-body">
-            Complete project submission with documentation and viva voce examination. (10 marks)
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Evaluation Criteria -->
-  <div class="section-block">
-    <h2>Evaluation Criteria</h2>
-    <div class="table-responsive">
-      <table class="table table-sm">
-        <thead>
-          <tr>
-            <th>Component</th>
-            <th>Marks</th>
-            <th>Criteria</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Checkpoint 1</td>
-            <td>10</td>
-            <td>Basic implementation, encapsulation</td>
-          </tr>
-          <tr>
-            <td>Checkpoint 2</td>
-            <td>15</td>
-            <td>OOP concepts, exception handling</td>
-          </tr>
-          <tr>
-            <td>Checkpoint 3</td>
-            <td>15</td>
-            <td>Advanced features, file I/O, threading</td>
-          </tr>
-          <tr>
-            <td>Final Viva</td>
-            <td>10</td>
-            <td>Code understanding, design decisions</td>
-          </tr>
-          <tr>
-            <td class="fw-bold">Total</td>
-            <td class="fw-bold">50</td>
-            <td>Comprehensive OOP mastery</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-
-  <!-- Requirements -->
-  <div class="section-block">
-    <h2>Project Requirements</h2>
-    <div class="row">
-      <div class="col-md-6">
-        <h5>Functional Requirements</h5>
-        <ul class="list-unstyled">
-          <li><i class="bi bi-check-circle text-primary"></i> Event CRUD operations</li>
-          <li><i class="bi bi-check-circle text-primary"></i> User authentication</li>
-          <li><i class="bi bi-check-circle text-primary"></i> Registration workflow</li>
-          <li><i class="bi bi-check-circle text-primary"></i> Data validation</li>
-          <li><i class="bi bi-check-circle text-primary"></i> Report generation</li>
-        </ul>
-      </div>
-      <div class="col-md-6">
-        <h5>Non-Functional Requirements</h5>
-        <ul class="list-unstyled">
-          <li><i class="bi bi-check-circle text-primary"></i> OOP principles</li>
-          <li><i class="bi bi-check-circle text-primary"></i> Clean code</li>
-          <li><i class="bi bi-check-circle text-primary"></i> Proper documentation</li>
-          <li><i class="bi bi-check-circle text-primary"></i> Error handling</li>
-          <li><i class="bi bi-check-circle text-primary"></i> Performance</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <!-- Quick Links -->
-  <div class="section-block">
-    <h2>Related Resources</h2>
-    <div class="d-flex flex-wrap gap-2">
-      <a href="theory.html" class="btn btn-primary"><i class="bi bi-book"></i> Theory Units</a>
-      <a href="practicals.html" class="btn btn-primary"><i class="bi bi-code-slash"></i> Practicals</a>
-      <a href="resources.html" class="btn btn-primary"><i class="bi bi-bookmark"></i> Resources</a>
-      <a href="course.html" class="btn btn-outline-primary"><i class="bi bi-journal-text"></i> Course Overview</a>
-    </div>
-  </div>
-
-</main>
-
-<!-- ── Footer ─────────────────────────────────────────────────────────────── -->
-<footer class="site-footer">
-  <div class="container">
-    <p><strong>CEUC104 Object-Oriented Programming</strong></p>
-    <p>Charotar University of Science and Technology (CHARUSAT) &middot; Faculty of Technology and Engineering</p>
-    <p class="text-muted">2nd Semester &nbsp;&middot;&nbsp; Academic Year 2026–27 &nbsp;&middot;&nbsp; &copy; 2026 CHARUSAT</p>
-  </div>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="data/course.js"></script>
+  <script src="data/practicals.js"></script>
+  <script src="data/milestones.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/search.js"></script>
+  <script src="assets/js/content-index.js"></script>
 </body>
 </html>

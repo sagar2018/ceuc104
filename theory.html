@@ -1,260 +1,155 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Theory Units - CEUC104</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <meta name="ceuc104-root" content="./">
+  <meta name="description" content="5 theory units and 24 searchable syllabus topics for CEUC104.">
+  <title>Theory Units &amp; Topics — CEUC104</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
 </head>
-<body>
+<body data-nav="theory">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<!-- ── Navbar ─────────────────────────────────────────────────────────────── -->
-<nav class="navbar navbar-expand-lg navbar-dark">
-  <div class="container">
-    <a class="navbar-brand" href="index.html">CEUC104</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav me-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="course.html">Course Overview</a></li>
-        <li class="nav-item"><a class="nav-link active" href="theory.html">Theory Units</a></li>
-        <li class="nav-item"><a class="nav-link" href="practicals.html">Practicals</a></li>
-        <li class="nav-item"><a class="nav-link" href="mini-project.html">Mini Project</a></li>
-        <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
-      </ul>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark" aria-hidden="true">OOP</span>
+        <span class="brand-text">
+          <span class="brand-code">CEUC104</span>
+          <span class="brand-sub">Object-Oriented Programming &middot; Java 25</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="course.html">Course</a></li>
+          <li><a href="theory.html" class="active" aria-current="page">Theory</a></li>
+          <li><a href="sessions.html">Sessions</a></li>
+          <li><a href="practicals.html">Practicals</a></li>
+          <li><a href="lab-manuals.html">Lab Manuals</a></li>
+          <li><a href="mini-project.html">Mini Project</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="evaluation.html">Evaluation</a></li>
+        </ul>
+      </nav>
     </div>
-  </div>
-</nav>
+  </header>
 
-<!-- ── Page Header ────────────────────────────────────────────────────────── -->
-<div class="page-header">
-  <div class="container">
-    <h1>Theory Units</h1>
-    <p class="sub">CEUC104 - 5 Units | 45 Hours | Object-Oriented Programming</p>
-  </div>
-</div>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Theory</li>
+      </ol>
+    </div>
+  </nav>
 
-<!-- ── Main content ───────────────────────────────────────────────────────── -->
-<main class="container">
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <p class="page-eyebrow">5 Units &middot; 45 Theory Hours</p>
+        <h1>Theory Units &amp; Topic Directory</h1>
+        <p class="page-lead">Browse all five syllabus units and filter individual topic pages by keyword, unit, or related practical.</p>
+      </div>
+      <div class="page-hero-actions">
+        <a class="btn btn-secondary btn-sm" href="sessions.html">Sessions</a>
+      </div>
+    </div>
+  </section>
 
-  <!-- Introduction -->
-  <div class="section-block">
-    <h2>Course Theory Overview</h2>
-    <p>
-      The theory component covers fundamental and advanced Object-Oriented Programming concepts.
-      Five comprehensive units (45 hours total) provide a complete foundation in OOP design principles,
-      inheritance, polymorphism, design patterns, modular programming, and concurrent programming.
-    </p>
-  </div>
+  <main id="main-content" class="page-body">
+    <div class="container">
 
-  <!-- Theory Units -->
-  <div class="section-block">
-    <h2>5 Theory Units</h2>
-    
-    <div class="accordion" id="unitsAccordion">
-      <!-- Unit 1 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#unit1">
-            <span class="badge unit-1 me-2">Unit 1</span> OOP Foundations <span class="badge bg-secondary ms-2">10 Hrs (22%)</span>
-          </button>
-        </h2>
-        <div id="unit1" class="accordion-collapse collapse show" data-bs-parent="#unitsAccordion">
-          <div class="accordion-body">
-            <h5>Topics Covered:</h5>
-            <ul>
-              <li>Introduction to Object-Oriented Programming</li>
-              <li>Object Model and Characteristics of OOP</li>
-              <li>Class–Object Relationship</li>
-              <li>Object Creation and Memory Management</li>
-              <li>Constructors and Destructors, Resource Acquisition Is Initialization (RAII)</li>
-              <li>Encapsulation and Data Protection, Access Modifiers (Public, Private, Protected)</li>
-              <li>Immutability Models</li>
-              <li>Object Copying and Binding Concepts, Deep Copy vs. Shallow Copy</li>
-            </ul>
-            <h5 class="mt-3">Learning Outcomes:</h5>
-            <p>Apply the core principles of object-oriented programming—encapsulation, abstraction, access control, and object relationships—to model real-world entities as classes with appropriate construction, copying, and lifetime behavior.</p>
-            <p class="text-muted"><strong>CO:</strong> CO1</p>
+      <section class="section" aria-labelledby="unit-dir-heading">
+        <div class="section-head"><h2 id="unit-dir-heading">Unit Directory</h2></div>
+        <div id="theory-unit-cards" class="grid grid-3">
+          <article class="card card-accent"><h3><a href="theory/unit-01/index.html">Unit 1: OOP Foundations</a></h3><p>10 hrs (22%) &middot; CO1</p></article>
+          <article class="card card-accent"><h3><a href="theory/unit-02/index.html">Unit 2: Basic OOP Concepts: Inheritance, Polymorphism</a></h3><p>11 hrs (25%) &middot; CO2</p></article>
+          <article class="card card-accent"><h3><a href="theory/unit-03/index.html">Unit 3: Advanced OOP Concepts and Modular Programming</a></h3><p>9 hrs (20%) &middot; CO4</p></article>
+          <article class="card card-accent"><h3><a href="theory/unit-04/index.html">Unit 4: Object-Oriented Design and Design Patterns</a></h3><p>8 hrs (18%) &middot; CO3</p></article>
+          <article class="card card-accent"><h3><a href="theory/unit-05/index.html">Unit 5: Concurrent Programming &amp; Language Design Issues</a></h3><p>7 hrs (15%) &middot; CO5</p></article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="topic-index-heading">
+        <div class="section-head"><h2 id="topic-index-heading">Searchable Topic Index</h2></div>
+
+        <div class="toolbar no-print" role="search" aria-label="Search theory topics">
+          <div class="filter-field">
+            <label for="theory-search">Search topic, keyword, CO, or practical</label>
+            <input type="search" id="theory-search" placeholder="e.g., polymorphism, SOLID, deep copy, P5">
+          </div>
+          <div class="filter-field">
+            <label for="theory-unit-filter">Unit</label>
+            <select id="theory-unit-filter">
+              <option value="">All units</option>
+              <option value="unit-01">Unit 1: OOP Foundations</option>
+              <option value="unit-02">Unit 2: Inheritance &amp; Polymorphism</option>
+              <option value="unit-03">Unit 3: Advanced OOP &amp; Modular</option>
+              <option value="unit-04">Unit 4: OOD &amp; Design Patterns</option>
+              <option value="unit-05">Unit 5: Concurrency &amp; Language Design</option>
+            </select>
           </div>
         </div>
-      </div>
 
-      <!-- Unit 2 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#unit2">
-            <span class="badge unit-2 me-2">Unit 2</span> Basic OOP Concepts: Inheritance, Polymorphism <span class="badge bg-secondary ms-2">11 Hrs (25%)</span>
-          </button>
-        </h2>
-        <div id="unit2" class="accordion-collapse collapse" data-bs-parent="#unitsAccordion">
-          <div class="accordion-body">
-            <h5>Topics Covered:</h5>
-            <ul>
-              <li>Inheritance, Multiple Inheritance, Multilevel Inheritance</li>
-              <li>Polymorphism, Ad-hoc Polymorphism (Function/Operator Overloading)</li>
-              <li>Subtype Polymorphism (Method Overriding)</li>
-              <li>Parametric Polymorphism (Templates/Generics)</li>
-              <li>Dynamic Behaviour in OOP</li>
-              <li>Internal Working of this Pointer, super/Base Class Reference</li>
-              <li>Virtual Table (vtable)</li>
-              <li>Static vs. Dynamic Binding</li>
-            </ul>
-            <h5 class="mt-3">Learning Outcomes:</h5>
-            <p>Implement inheritance hierarchies and the forms of polymorphism (ad-hoc, subtype, parametric), and explain the runtime mechanisms, dynamic dispatch and virtual tables, that produce dynamic behaviour.</p>
-            <p class="text-muted"><strong>CO:</strong> CO2</p>
-          </div>
+        <p id="theory-status" class="filter-status" aria-live="polite"></p>
+        <div id="theory-topic-list">
+          <p class="text-sm text-muted">Open any unit above: <a href="theory/unit-01/index.html">Unit 1</a>, <a href="theory/unit-02/index.html">Unit 2</a>, <a href="theory/unit-03/index.html">Unit 3</a>, <a href="theory/unit-04/index.html">Unit 4</a>, <a href="theory/unit-05/index.html">Unit 5</a>.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>CEUC104 &mdash; Object-Oriented Programming</h3>
+          <p>Charotar University of Science and Technology (CHARUSAT)</p>
+          <p>B.Tech Semester II &middot; Even Semester 2026&ndash;27 &middot; Java 25</p>
+        </div>
+        <div>
+          <h3>Course &amp; Theory</h3>
+          <ul>
+            <li><a href="course.html">Course Overview</a></li>
+            <li><a href="theory.html">Theory Units</a></li>
+            <li><a href="sessions.html">Sessions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Laboratory &amp; Project</h3>
+          <ul>
+            <li><a href="practicals.html">Practical Schedule</a></li>
+            <li><a href="lab-manuals.html">Lab Manuals</a></li>
+            <li><a href="mini-project.html">Mini Project (CECMS)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Assessment &amp; References</h3>
+          <ul>
+            <li><a href="evaluation.html">Evaluation</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="index.html">Home</a></li>
+          </ul>
         </div>
       </div>
-
-      <!-- Unit 3 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#unit3">
-            <span class="badge unit-3 me-2">Unit 3</span> Advanced OOP Concepts and Modular Programming <span class="badge bg-secondary ms-2">09 Hrs (20%)</span>
-          </button>
-        </h2>
-        <div id="unit3" class="accordion-collapse collapse" data-bs-parent="#unitsAccordion">
-          <div class="accordion-body">
-            <h5>Topics Covered:</h5>
-            <ul>
-              <li>Interface and Abstract Classes</li>
-              <li>Exception Hierarchy and Design Considerations</li>
-              <li>Generic Programming</li>
-              <li>Templates and specialization</li>
-              <li>Modular Programming through Namespaces</li>
-              <li>File Handling and Object Persistence using I/O Streams, File Operations</li>
-              <li>Serialization and Deserialization</li>
-              <li>Object Memory and Lifetime Management including Stack and Heap Memory</li>
-              <li>Object Creation and Destruction, Overview of Covariance, Contravariance, Invariance, and Escape Analysis</li>
-            </ul>
-            <h5 class="mt-3">Learning Outcomes:</h5>
-            <p>Develop modular and robust programs using abstract types, generic programming, exception handling, and object persistence through file I/O and serialization.</p>
-            <p class="text-muted"><strong>CO:</strong> CO3</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Unit 4 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#unit4">
-            <span class="badge unit-4 me-2">Unit 4</span> Object-Oriented Design and Design Patterns <span class="badge bg-secondary ms-2">08 Hrs (18%)</span>
-          </button>
-        </h2>
-        <div id="unit4" class="accordion-collapse collapse" data-bs-parent="#unitsAccordion">
-          <div class="accordion-body">
-            <h5>Topics Covered:</h5>
-            <ul>
-              <li>Introduction to Object-Oriented Design (OOD)</li>
-              <li>Designing Classes and Objects, CRC Cards</li>
-              <li>Association, Aggregation, Composition</li>
-              <li>UML Modelling, Use-Case Driven Design</li>
-              <li>Class Diagrams, Sequence Diagrams, UML Activity Diagrams</li>
-              <li>Cohesion and Coupling</li>
-              <li>Modularity and Code Organization</li>
-              <li>Principles of Good Software Design, SOLID Principles</li>
-              <li>Reusability and Extensibility</li>
-              <li>Interface-Based Design Vs Inheritance-Based Design</li>
-              <li>Introduction to Design Patterns, Advanced Design Concepts</li>
-              <li>Common Design Mistakes, Mixins and Traits</li>
-              <li>Protocols/Interfaces and their Applications</li>
-            </ul>
-            <h5 class="mt-3">Learning Outcomes:</h5>
-            <p>Design object-oriented solutions using UML models, SOLID principles, and appropriate design patterns, and evaluate trade-offs between interface-based and inheritance-based designs.</p>
-            <p class="text-muted"><strong>CO:</strong> CO4</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Unit 5 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#unit5">
-            <span class="badge unit-5 me-2">Unit 5</span> Concurrent Programming & Language Design Issues <span class="badge bg-secondary ms-2">07 Hrs (15%)</span>
-          </button>
-        </h2>
-        <div id="unit5" class="accordion-collapse collapse" data-bs-parent="#unitsAccordion">
-          <div class="accordion-body">
-            <h5>Topics Covered:</h5>
-            <ul>
-              <li>Process vs Thread, Thread Model and Thread Lifecycle</li>
-              <li>Thread Creation and Management</li>
-              <li>Introduction to Concurrent Programming</li>
-              <li>Modern Concurrent Programming Techniques</li>
-              <li>Concurrent Collections, Futures, Executors and Parallel Streams</li>
-              <li>Actor Model Basics</li>
-              <li>Reflection and Language Features</li>
-              <li>Introduction to Reflective and Meta Programming</li>
-              <li>Parsing OOP constructs</li>
-              <li>Overview of Type Inference</li>
-            </ul>
-            <h5 class="mt-3">Learning Outcomes:</h5>
-            <p>Analyze concurrent and runtime language features—threads, reflection, meta-programming, and type inference—and compare how object-oriented abstractions are realized across different programming languages.</p>
-            <p class="text-muted"><strong>CO:</strong> CO5</p>
-          </div>
-        </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026&ndash;2027 CHARUSAT</span>
+        <span>CEUC104 &middot; Object-Oriented Programming</span>
       </div>
     </div>
-  </div>
+  </footer>
 
-  <!-- Course Outcomes Summary -->
-  <div class="section-block">
-    <h2>Course Outcomes (COs)</h2>
-    <div class="row">
-      <div class="col-md-6">
-        <h5><span class="badge unit-1">CO1</span> OOP Principles (Unit 1)</h5>
-        <p>Apply the core principles of object-oriented programming—encapsulation, abstraction, access control, and object relationships—to model real-world entities as classes with appropriate construction, copying, and lifetime behavior.</p>
-      </div>
-      <div class="col-md-6">
-        <h5><span class="badge unit-2">CO2</span> Inheritance & Polymorphism (Unit 2)</h5>
-        <p>Implement inheritance hierarchies and the forms of polymorphism (ad-hoc, subtype, parametric), and explain the runtime mechanisms, dynamic dispatch and virtual tables, that produce dynamic behaviour.</p>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-md-6">
-        <h5><span class="badge unit-3">CO3</span> Modular Programs (Unit 3)</h5>
-        <p>Develop modular and robust programs using abstract types, generic programming, exception handling, and object persistence through file I/O and serialization.</p>
-      </div>
-      <div class="col-md-6">
-        <h5><span class="badge unit-4">CO4</span> OOD & Design Patterns (Unit 4)</h5>
-        <p>Design object-oriented solutions using UML models, SOLID principles, and appropriate design patterns, and evaluate trade-offs between interface-based and inheritance-based designs.</p>
-      </div>
-    </div>
-    <div class="row mt-3">
-      <div class="col-md-12">
-        <h5><span class="badge unit-5">CO5</span> Concurrent Programming (Unit 5)</h5>
-        <p>Analyze concurrent and runtime language features—threads, reflection, meta-programming, and type inference—and compare how object-oriented abstractions are realized across different programming languages.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Quick Links -->
-  <div class="section-block">
-    <h2>Related Resources</h2>
-    <div class="d-flex flex-wrap gap-2">
-      <a href="course.html" class="btn btn-primary"><i class="bi bi-journal-text"></i> Course Overview</a>
-      <a href="practicals.html" class="btn btn-primary"><i class="bi bi-code-slash"></i> Practicals</a>
-      <a href="mini-project.html" class="btn btn-primary"><i class="bi bi-lightbulb"></i> Mini Project</a>
-      <a href="resources.html" class="btn btn-primary"><i class="bi bi-bookmark"></i> Resources</a>
-    </div>
-  </div>
-
-</main>
-
-<!-- ── Footer ─────────────────────────────────────────────────────────────── -->
-<footer class="site-footer">
-  <div class="container">
-    <p><strong>CEUC104 Object-Oriented Programming</strong></p>
-    <p>Charotar University of Science and Technology (CHARUSAT) &middot; Faculty of Technology and Engineering</p>
-    <p class="text-muted">2nd Semester &nbsp;&middot;&nbsp; Academic Year 2026–27 &nbsp;&middot;&nbsp; &copy; 2026 CHARUSAT</p>
-  </div>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="data/theory.js"></script>
+  <script src="data/practicals.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/search.js"></script>
+  <script src="assets/js/content-index.js"></script>
 </body>
 </html>

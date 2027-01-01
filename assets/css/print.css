@@ -1,0 +1,101 @@
+/* ============================================================================
+   CEUC104 — Object-Oriented Programming
+   print.css : Clean print stylesheet for notes, practicals, manuals & milestones
+   ============================================================================ */
+
+@media print {
+  @page {
+    margin: 1.5cm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 10.5pt;
+    line-height: 1.45;
+  }
+
+  .site-header,
+  .site-footer,
+  .nav-toggle,
+  .primary-nav,
+  .toolbar,
+  .scroll-top-btn,
+  .copy-code-btn,
+  .page-hero-actions,
+  .pager,
+  .skip-link,
+  .toc-box,
+  .no-print {
+    display: none !important;
+  }
+
+  .container {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .page-hero,
+  .site-masthead {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border-bottom: 2px solid #000000 !important;
+    padding: 0 0 0.75rem !important;
+  }
+
+  .page-hero h1,
+  .site-masthead h1,
+  h1, h2, h3, h4 {
+    color: #000000 !important;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  .breadcrumbs {
+    border-bottom: 1px solid #cccccc !important;
+    font-size: 9pt;
+  }
+
+  .panel,
+  .card,
+  .callout,
+  .meta-item,
+  pre,
+  .table-wrap {
+    box-shadow: none !important;
+    border-color: #999999 !important;
+    background: #ffffff !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .data-table thead th {
+    background: #eeeeee !important;
+    color: #000000 !important;
+    border-bottom: 1.5px solid #000000 !important;
+  }
+
+  .schedule-desktop-only {
+    display: block !important;
+  }
+
+  .schedule-cards {
+    display: none !important;
+  }
+
+  a {
+    color: #000000 !important;
+    text-decoration: underline;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 8.5pt;
+    color: #444444;
+    word-break: break-all;
+  }
+
+  .detail-layout.has-toc {
+    grid-template-columns: 1fr !important;
+  }
+}

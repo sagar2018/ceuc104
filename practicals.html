@@ -1,355 +1,197 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Practicals - CEUC104</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <meta name="ceuc104-root" content="./">
+  <meta name="description" content="15-week CEUC104 practical schedule with P1–P9, 18 mandatory A/B problems, 9 optional C problems, and CECMS milestones.">
+  <title>Practical Schedule — CEUC104</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
 </head>
-<body>
+<body data-nav="practicals">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<!-- ── Navbar ─────────────────────────────────────────────────────────────── -->
-<nav class="navbar navbar-expand-lg navbar-dark">
-  <div class="container">
-    <a class="navbar-brand" href="index.html">CEUC104</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav me-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="course.html">Course Overview</a></li>
-        <li class="nav-item"><a class="nav-link" href="theory.html">Theory Units</a></li>
-        <li class="nav-item"><a class="nav-link active" href="practicals.html">Practicals</a></li>
-        <li class="nav-item"><a class="nav-link" href="mini-project.html">Mini Project</a></li>
-        <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
-      </ul>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark" aria-hidden="true">OOP</span>
+        <span class="brand-text">
+          <span class="brand-code">CEUC104</span>
+          <span class="brand-sub">Object-Oriented Programming &middot; Java 25</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="course.html">Course</a></li>
+          <li><a href="theory.html">Theory</a></li>
+          <li><a href="sessions.html">Sessions</a></li>
+          <li><a href="practicals.html" class="active" aria-current="page">Practicals</a></li>
+          <li><a href="lab-manuals.html">Lab Manuals</a></li>
+          <li><a href="mini-project.html">Mini Project</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="evaluation.html">Evaluation</a></li>
+        </ul>
+      </nav>
     </div>
-  </div>
-</nav>
+  </header>
 
-<!-- ── Page Header ────────────────────────────────────────────────────────── -->
-<div class="page-header">
-  <div class="container">
-    <h1>Practical Problems</h1>
-    <p class="sub">CEUC104 - Object-Oriented Programming</p>
-  </div>
-</div>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Practicals</li>
+      </ol>
+    </div>
+  </nav>
 
-<!-- ── Main content ───────────────────────────────────────────────────────── -->
-<main class="container">
-
-  <!-- Introduction -->
-  <div class="section-block">
-    <h2>Hands-On Programming Practicals</h2>
-    <p>
-      Nine comprehensive practical problems aligned with theory units, designed to build practical skills
-      in object-oriented programming. Each practical includes problem statement, expected output, test cases, and viva questions.
-    </p>
-  </div>
-
-  <!-- Practicals Grid -->
-  <div class="section-block">
-    <h2>9 Practical Problems</h2>
-    
-    <div class="accordion" id="practicalsAccordion">
-      <!-- P1 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#p1">
-            <span class="badge unit-1 me-2">P1</span> Basic Class Design - Student Record System
-          </button>
-        </h2>
-        <div id="p1" class="accordion-collapse collapse show" data-bs-parent="#practicalsAccordion">
-          <div class="accordion-body">
-            <h5>Problem Statement:</h5>
-            <p>Create a Student class with properties: roll number, name, marks (3 subjects), and calculate GPA.</p>
-            <h5>Concepts:</h5>
-            <p>Classes, objects, instance variables, constructors, methods, encapsulation</p>
-            <h5>Expected Output:</h5>
-            <pre>Roll: 101, Name: Rahul, GPA: 8.5</pre>
-            <p class="text-muted mt-2"><strong>Difficulty:</strong> Easy | <strong>Time:</strong> 1 hour</p>
-          </div>
-        </div>
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <p class="page-eyebrow">15 Weeks &middot; 60 Laboratory Hours</p>
+        <h1>Practical Schedule &amp; Problem Index</h1>
+        <p class="page-lead">2-hour Lab 1 + 2-hour Lab 2 per week. 9 numbered practicals (P1&ndash;P9), 18 mandatory (A/B) problems, 9 optional (C) problems, and 9 CECMS milestones.</p>
       </div>
-
-      <!-- P2 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#p2">
-            <span class="badge unit-2 me-2">P2</span> Method Overloading - Calculator Implementation
-          </button>
-        </h2>
-        <div id="p2" class="accordion-collapse collapse" data-bs-parent="#practicalsAccordion">
-          <div class="accordion-body">
-            <h5>Problem Statement:</h5>
-            <p>Implement a Calculator class with add() method for int, double, and string concatenation.</p>
-            <h5>Concepts:</h5>
-            <p>Method overloading, parameter types, return types</p>
-            <h5>Expected Output:</h5>
-            <pre>Add(5, 10) = 15
-Add(5.5, 10.5) = 16.0
-Add("Hello", "World") = HelloWorld</pre>
-            <p class="text-muted mt-2"><strong>Difficulty:</strong> Easy | <strong>Time:</strong> 1.5 hours</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- P3 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#p3">
-            <span class="badge unit-2 me-2">P3</span> Static Members - Library Management
-          </button>
-        </h2>
-        <div id="p3" class="accordion-collapse collapse" data-bs-parent="#practicalsAccordion">
-          <div class="accordion-body">
-            <h5>Problem Statement:</h5>
-            <p>Create a Book class with static variable to track total books and instance methods for details.</p>
-            <h5>Concepts:</h5>
-            <p>Static variables, static methods, instance members, class-level data</p>
-            <h5>Expected Output:</h5>
-            <pre>Total Books: 5
-Book 1: Java Basics
-Total Books: 10</pre>
-            <p class="text-muted mt-2"><strong>Difficulty:</strong> Easy | <strong>Time:</strong> 1.5 hours</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- P4 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#p4">
-            <span class="badge unit-3 me-2">P4</span> Inheritance - Employee Hierarchy
-          </button>
-        </h2>
-        <div id="p4" class="accordion-collapse collapse" data-bs-parent="#practicalsAccordion">
-          <div class="accordion-body">
-            <h5>Problem Statement:</h5>
-            <p>Create Employee superclass, with Manager and Developer subclasses, implementing salary calculation.</p>
-            <h5>Concepts:</h5>
-            <p>Inheritance, method overriding, super keyword, polymorphism</p>
-            <h5>Expected Output:</h5>
-            <pre>Employee: Rahul, Salary: 50000
-Manager: Priya, Salary: 70000
-Developer: Amit, Salary: 60000</pre>
-            <p class="text-muted mt-2"><strong>Difficulty:</strong> Medium | <strong>Time:</strong> 2 hours</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- P5 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#p5">
-            <span class="badge unit-3 me-2">P5</span> Abstract Classes & Interfaces - Shape Hierarchy
-          </button>
-        </h2>
-        <div id="p5" class="accordion-collapse collapse" data-bs-parent="#practicalsAccordion">
-          <div class="accordion-body">
-            <h5>Problem Statement:</h5>
-            <p>Create abstract Shape class and implement Circle, Rectangle, Triangle with area/perimeter calculation.</p>
-            <h5>Concepts:</h5>
-            <p>Abstract classes, interfaces, polymorphism, method implementation</p>
-            <h5>Expected Output:</h5>
-            <pre>Circle Area: 78.5, Perimeter: 31.4
-Rectangle Area: 20, Perimeter: 18
-Triangle Area: 6, Perimeter: 12</pre>
-            <p class="text-muted mt-2"><strong>Difficulty:</strong> Medium | <strong>Time:</strong> 2 hours</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- P6 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#p6">
-            <span class="badge unit-4 me-2">P6</span> Exception Handling - Validation System
-          </button>
-        </h2>
-        <div id="p6" class="accordion-collapse collapse" data-bs-parent="#practicalsAccordion">
-          <div class="accordion-body">
-            <h5>Problem Statement:</h5>
-            <p>Implement a BankAccount class with custom exceptions for invalid transactions.</p>
-            <h5>Concepts:</h5>
-            <p>Exception handling, try-catch-finally, custom exceptions, error handling</p>
-            <h5>Expected Output:</h5>
-            <pre>Deposit: 1000 - Success
-Withdraw: 500 - Success
-Withdraw: 1000 - Insufficient Balance Exception</pre>
-            <p class="text-muted mt-2"><strong>Difficulty:</strong> Medium | <strong>Time:</strong> 2 hours</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- P7 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#p7">
-            <span class="badge unit-4 me-2">P7</span> Collections Framework - Student Grade Management
-          </button>
-        </h2>
-        <div id="p7" class="accordion-collapse collapse" data-bs-parent="#practicalsAccordion">
-          <div class="accordion-body">
-            <h5>Problem Statement:</h5>
-            <p>Use ArrayList/HashMap to manage students, search, sort, and filter by grades.</p>
-            <h5>Concepts:</h5>
-            <p>Collections (List, Map, Set), generics, iteration, sorting</p>
-            <h5>Expected Output:</h5>
-            <pre>Total Students: 5
-Toppers (Grade A): 2 students
-Sorted by marks: [Rahul, Priya, Amit...]</pre>
-            <p class="text-muted mt-2"><strong>Difficulty:</strong> Medium | <strong>Time:</strong> 2 hours</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- P8 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#p8">
-            <span class="badge unit-5 me-2">P8</span> File I/O - Data Persistence
-          </button>
-        </h2>
-        <div id="p8" class="accordion-collapse collapse" data-bs-parent="#practicalsAccordion">
-          <div class="accordion-body">
-            <h5>Problem Statement:</h5>
-            <p>Read/write student records to file using serialization and CSV formats.</p>
-            <h5>Concepts:</h5>
-            <p>File I/O, streams, serialization, deserialization, file formats</p>
-            <h5>Expected Output:</h5>
-            <pre>Records written to file: 10
-Records read from file: 10
-Data verified successfully</pre>
-            <p class="text-muted mt-2"><strong>Difficulty:</strong> Hard | <strong>Time:</strong> 2.5 hours</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- P9 -->
-      <div class="accordion-item">
-        <h2 class="accordion-header">
-          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#p9">
-            <span class="badge unit-5 me-2">P9</span> Multithreading - Concurrent Download Simulator
-          </button>
-        </h2>
-        <div id="p9" class="accordion-collapse collapse" data-bs-parent="#practicalsAccordion">
-          <div class="accordion-body">
-            <h5>Problem Statement:</h5>
-            <p>Create multiple threads to simulate concurrent file downloads with progress tracking.</p>
-            <h5>Concepts:</h5>
-            <p>Thread creation, synchronization, thread safety, concurrent programming</p>
-            <h5>Expected Output:</h5>
-            <pre>Thread 1 downloading: 25%
-Thread 2 downloading: 50%
-Thread 1 downloading: 75%
-All downloads completed</pre>
-            <p class="text-muted mt-2"><strong>Difficulty:</strong> Hard | <strong>Time:</strong> 3 hours</p>
-          </div>
-        </div>
+      <div class="page-hero-actions">
+        <a class="btn btn-secondary btn-sm" href="lab-manuals.html">Lab Manuals</a>
+        <button type="button" class="btn btn-secondary btn-sm" data-print-page>Print schedule</button>
       </div>
     </div>
-  </div>
+  </section>
 
-  <!-- Practical Schedule -->
-  <div class="section-block">
-    <h2>Practical Schedule</h2>
-    <div class="table-responsive">
-      <table class="table table-sm table-hover">
-        <thead>
-          <tr>
-            <th>Practical</th>
-            <th>Week</th>
-            <th>Topic</th>
-            <th>Duration</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><span class="badge unit-1">P1</span></td>
-            <td>Week 2</td>
-            <td>Basic Class Design</td>
-            <td>1 hour</td>
-          </tr>
-          <tr>
-            <td><span class="badge unit-2">P2</span></td>
-            <td>Week 3</td>
-            <td>Method Overloading</td>
-            <td>1.5 hours</td>
-          </tr>
-          <tr>
-            <td><span class="badge unit-2">P3</span></td>
-            <td>Week 4</td>
-            <td>Static Members</td>
-            <td>1.5 hours</td>
-          </tr>
-          <tr>
-            <td><span class="badge unit-3">P4</span></td>
-            <td>Week 6</td>
-            <td>Inheritance</td>
-            <td>2 hours</td>
-          </tr>
-          <tr>
-            <td><span class="badge unit-3">P5</span></td>
-            <td>Week 8</td>
-            <td>Abstract Classes</td>
-            <td>2 hours</td>
-          </tr>
-          <tr>
-            <td><span class="badge unit-4">P6</span></td>
-            <td>Week 10</td>
-            <td>Exception Handling</td>
-            <td>2 hours</td>
-          </tr>
-          <tr>
-            <td><span class="badge unit-4">P7</span></td>
-            <td>Week 11</td>
-            <td>Collections Framework</td>
-            <td>2 hours</td>
-          </tr>
-          <tr>
-            <td><span class="badge unit-5">P8</span></td>
-            <td>Week 13</td>
-            <td>File I/O</td>
-            <td>2.5 hours</td>
-          </tr>
-          <tr>
-            <td><span class="badge unit-5">P9</span></td>
-            <td>Week 14</td>
-            <td>Multithreading</td>
-            <td>3 hours</td>
-          </tr>
-        </tbody>
-      </table>
+  <main id="main-content" class="page-body">
+    <div class="container">
+
+      <div class="facts-strip mb-4" aria-label="Laboratory summary">
+        <span><strong>9</strong> practicals (P1&ndash;P9)</span>
+        <span><strong>18</strong> mandatory (A/B)</span>
+        <span><strong>9</strong> optional (C)</span>
+        <span><strong>2 + 2 hrs</strong> weekly</span>
+        <span><strong>P5 (Wks 6&ndash;7)</strong> &amp; <strong>P8 (Wks 11, 13)</strong> count once</span>
+      </div>
+
+      <section class="section" aria-labelledby="sched-heading">
+        <div class="section-head"><h2 id="sched-heading">15-Week Laboratory Schedule</h2></div>
+
+        <div class="toolbar no-print" role="search" aria-label="Filter practical schedule">
+          <div class="filter-field">
+            <label for="schedule-search">Search week, practical, problem, or milestone</label>
+            <input type="search" id="schedule-search" placeholder="e.g., P5, Payroll, Checkpoint 2, M7">
+          </div>
+          <div class="filter-field">
+            <label for="schedule-type-filter">Week type</label>
+            <select id="schedule-type-filter">
+              <option value="">All 15 weeks</option>
+              <option value="practical">Numbered practical weeks</option>
+              <option value="checkpoint">Checkpoint / final weeks</option>
+              <option value="reserve">Reserve weeks (8 &amp; 12)</option>
+              <option value="activity">Readiness / orientation (Week 1)</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="schedule-status" class="filter-status" aria-live="polite"></p>
+
+        <div class="table-wrap schedule-desktop-only">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Week / Date</th>
+                <th>Theory Alignment</th>
+                <th>Lab 1 (2 hrs) &amp; Problem A</th>
+                <th>Problem B (mandatory)</th>
+                <th>Problem C (optional)</th>
+                <th>Lab 2 (2 hrs) / Checkpoint</th>
+              </tr>
+            </thead>
+            <tbody id="schedule-table-body">
+              <tr><th scope="row">Week 1<br>21&ndash;27 Dec 2026</th><td>Unit 1 &mdash; Orientation</td><td><a href="practicals/week-01.html">Java readiness and foundation</a></td><td>&mdash;</td><td>&mdash;</td><td><a href="mini-project.html">Project orientation</a></td></tr>
+              <tr><th scope="row">Week 2<br>28 Dec 2026&ndash;3 Jan 2027</th><td>Unit 1 &mdash; Classes</td><td><a href="practicals/p01.html">P1 Classes, Objects and Constructors</a> / A: Rectangle Modelling</td><td>Electricity Billing</td><td>Product Stock Management</td><td><a href="milestones/m01.html">M1 Basic event and participant records</a></td></tr>
+              <tr><th scope="row">Week 3<br>4&ndash;10 Jan 2027</th><td>Unit 1 &mdash; Encapsulation</td><td><a href="practicals/p02.html">P2 Encapsulation, Data Validation and Immutability</a> / A: Savings Account</td><td>Immutable Temperature Reading</td><td>Controlled Inventory</td><td><a href="milestones/m02.html">M2 Secure and validate data</a></td></tr>
+              <tr class="is-checkpoint"><th scope="row">Week 4<br>11&ndash;17 Jan 2027</th><td>Unit 1 &mdash; Copying</td><td><a href="practicals/p03.html">P3 Object References, Shallow Copy and Deep Copy</a> / A: Address Book</td><td>Independent Order Snapshot</td><td>Playlist Duplication</td><td><a href="milestones/m03.html">M3 Categories, relationships and copies</a>; <strong>Checkpoint 1</strong></td></tr>
+              <tr><th scope="row">Week 5<br>18&ndash;24 Jan 2027</th><td>Unit 2 &mdash; Inheritance</td><td><a href="practicals/p04.html">P4 Inheritance and Method Overloading</a> / A: Shipment Records</td><td>Printing Service</td><td>Equipment Hierarchy</td><td><a href="milestones/m04.html">M4 Event classification and individual/team participation</a></td></tr>
+              <tr><th scope="row">Week 6<br>25&ndash;31 Jan 2027</th><td>Unit 2 &mdash; Polymorphism</td><td><a href="practicals/p05.html#part-a">P5 Polymorphism and Dynamic Binding (Part A)</a> / A: Transport Fare Calculator</td><td>&mdash;</td><td>&mdash;</td><td><a href="milestones/m05.html#part-a">M5 Part A Registration workflows</a></td></tr>
+              <tr><th scope="row">Week 7<br>1&ndash;7 Feb 2027</th><td>Unit 2 &mdash; Dynamic Binding</td><td><a href="practicals/p05.html#part-b">P5 Part B</a></td><td>Payroll Calculation Service</td><td>Binding Observation</td><td><a href="milestones/m05.html#part-b">M5 Part B Registration, capacity and eligibility</a></td></tr>
+              <tr class="is-reserve"><th scope="row">Week 8<br>8&ndash;14 Feb 2027</th><td>Reserve</td><td><a href="practicals/revision-and-final.html#week-08">Reserve: revision, verification, remediation</a></td><td>&mdash;</td><td>&mdash;</td><td>Pending project work and improvements</td></tr>
+              <tr class="is-checkpoint"><th scope="row">Week 9<br>15&ndash;21 Feb 2027</th><td>Unit 3 &mdash; Abstraction &amp; Generics</td><td><a href="practicals/p06.html">P6 Interfaces, Abstract Classes, Exception Handling and Generics</a> / A: Parcel Dispatch</td><td>Generic Item Register</td><td>Capacity-Limited Generic Register</td><td><a href="milestones/m06.html">M6 Validation, exceptions and collections</a>; <strong>Checkpoint 2</strong></td></tr>
+              <tr><th scope="row">Week 10<br>22&ndash;28 Feb 2027</th><td>Unit 3 &mdash; Persistence</td><td><a href="practicals/p07.html">P7 File Handling and Object Persistence</a> / A: Inventory CSV Persistence</td><td>Reading List Object Persistence</td><td>CSV Record Update</td><td><a href="milestones/m07.html">M7 Text/CSV, serialization and restoration</a></td></tr>
+              <tr><th scope="row">Week 11<br>1&ndash;7 Mar 2027</th><td>Unit 4 &mdash; OOD</td><td><a href="practicals/p08.html#part-a">P8 Object-Oriented Design and Design Principles (Part A)</a> / A: Shopping Order Model</td><td>&mdash;</td><td>&mdash;</td><td><a href="milestones/m08.html#part-a">M8 Part A Design, participation, results and reports</a></td></tr>
+              <tr class="is-reserve"><th scope="row">Week 12<br>8&ndash;14 Mar 2027</th><td>Reserve</td><td><a href="practicals/revision-and-final.html#week-12">Reserve: revision and verification</a></td><td>&mdash;</td><td>&mdash;</td><td>Project review, documentation and defect resolution</td></tr>
+              <tr><th scope="row">Week 13<br>15&ndash;21 Mar 2027</th><td>Unit 4 &mdash; Design Principles</td><td><a href="practicals/p08.html#part-b">P8 Part B</a></td><td>Extensible Delivery Pricing</td><td>Repository Abstraction</td><td><a href="milestones/m08.html#part-b">M8 Part B Refactoring and role-based menus</a></td></tr>
+              <tr class="is-checkpoint"><th scope="row">Week 14<br>22&ndash;28 Mar 2027</th><td>Unit 5 &mdash; Concurrency</td><td><a href="practicals/p09.html">P9 Multithreading and Concurrent Programming</a> / A: Concurrent Stock Reservation</td><td>Parallel Document Statistics</td><td>Concurrent Word Frequency</td><td><a href="milestones/m09.html">M9 Thread-safe concurrent registration</a>; <strong>Checkpoint 3</strong></td></tr>
+              <tr class="is-checkpoint"><th scope="row">Week 15<br>29 Mar&ndash;4 Apr 2027</th><td>Consolidation</td><td><a href="practicals/revision-and-final.html#week-15">Consolidation and verification</a></td><td>&mdash;</td><td>&mdash;</td><td>Final integration, Git submission, viva and demonstration; <strong>Final Viva &amp; Demo</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div id="schedule-mobile-cards" class="schedule-cards" aria-label="Mobile practical schedule cards"></div>
+        <p class="text-xs text-muted mt-2 mb-0">Weeks 8 and 12 are laboratory reserve windows and distinct from institute-wide examination dates. Problem C applies only to Part B in P5 (Week 7) and P8 (Week 13).</p>
+      </section>
+
+      <section class="section" aria-labelledby="index-heading">
+        <div class="section-head"><h2 id="index-heading">P1&ndash;P9 &amp; A/B/C Problem Index</h2></div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>ID</th><th>Practical Title &amp; Schedule</th><th>Problems (A/B Mandatory, C Optional)</th><th>Milestone</th></tr>
+            </thead>
+            <tbody id="problem-index-body">
+              <tr><td colspan="4" class="text-muted">Open any practical link in the schedule table above.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
     </div>
-  </div>
+  </main>
 
-  <!-- Quick Links -->
-  <div class="section-block">
-    <h2>Related Resources</h2>
-    <div class="d-flex flex-wrap gap-2">
-      <a href="theory.html" class="btn btn-primary"><i class="bi bi-book"></i> Theory Units</a>
-      <a href="mini-project.html" class="btn btn-primary"><i class="bi bi-box-seam"></i> Mini Project</a>
-      <a href="resources.html" class="btn btn-primary"><i class="bi bi-bookmark"></i> Resources</a>
-      <a href="course.html" class="btn btn-outline-primary"><i class="bi bi-journal-text"></i> Course Overview</a>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>CEUC104 &mdash; Object-Oriented Programming</h3>
+          <p>Charotar University of Science and Technology (CHARUSAT)</p>
+          <p>B.Tech Semester II &middot; Even Semester 2026&ndash;27 &middot; Java 25</p>
+        </div>
+        <div>
+          <h3>Course &amp; Theory</h3>
+          <ul>
+            <li><a href="course.html">Course Overview</a></li>
+            <li><a href="theory.html">Theory Units</a></li>
+            <li><a href="sessions.html">Sessions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Laboratory &amp; Project</h3>
+          <ul>
+            <li><a href="practicals.html">Practical Schedule</a></li>
+            <li><a href="lab-manuals.html">Lab Manuals</a></li>
+            <li><a href="mini-project.html">Mini Project (CECMS)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Assessment &amp; References</h3>
+          <ul>
+            <li><a href="evaluation.html">Evaluation</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="index.html">Home</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026&ndash;2027 CHARUSAT</span>
+        <span>CEUC104 &middot; Object-Oriented Programming</span>
+      </div>
     </div>
-  </div>
+  </footer>
 
-</main>
-
-<!-- ── Footer ─────────────────────────────────────────────────────────────── -->
-<footer class="site-footer">
-  <div class="container">
-    <p><strong>CEUC104 Object-Oriented Programming</strong></p>
-    <p>Charotar University of Science and Technology (CHARUSAT) &middot; Faculty of Technology and Engineering</p>
-    <p class="text-muted">2nd Semester &nbsp;&middot;&nbsp; Academic Year 2026–27 &nbsp;&middot;&nbsp; &copy; 2026 CHARUSAT</p>
-  </div>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/main.js"></script>
+  <script src="data/practicals.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/search.js"></script>
+  <script src="assets/js/content-index.js"></script>
 </body>
 </html>

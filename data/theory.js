@@ -200,7 +200,7 @@ window.CEUC104_DATA.theoryTopics = [
     resources: [],
     status: "Final",
     lastUpdated: "2027-01-01",
-    javaScopeNote: "Java 25 supports single class inheritance (extends) and multiple interface implementation (implements)—not multiple class inheritance."
+    javaScopeNote: "Java 25 supports single class inheritance (extends) and multiple interface implementation (implements) not multiple class inheritance."
   },
   {
     id: "u02-polymorphism-adhoc",

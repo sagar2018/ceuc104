@@ -68,11 +68,11 @@ Charotar University of Science and Technology (CHARUSAT) · Faculty of Technolog
 
 | CO | Title | Description | Unit |
 |----|-------|-------------|------|
-| **CO1** | OOP Principles | Apply core OOP principles—encapsulation, abstraction, access control, and object relationships—to model real-world entities as classes | Unit 1 |
+| **CO1** | OOP Principles | Apply core OOP principles encapsulation, abstraction, access control, and object relationships to model real-world entities as classes | Unit 1 |
 | **CO2** | Inheritance & Polymorphism | Implement inheritance hierarchies and forms of polymorphism, explain runtime mechanisms, dynamic dispatch and virtual tables | Unit 2 |
 | **CO3** | Modular Programs | Develop modular and robust programs using abstract types, generics, exception handling, and object persistence | Unit 3 |
 | **CO4** | OOD & Design Patterns | Design solutions using UML models, SOLID principles, and design patterns; evaluate interface-based vs inheritance-based designs | Unit 4 |
-| **CO5** | Concurrent Programming | Analyze concurrent features—threads, reflection, meta-programming, type inference; compare OO abstractions across languages | Unit 5 |
+| **CO5** | Concurrent Programming | Analyze concurrent features threads, reflection, meta-programming, type inference; compare OO abstractions across languages | Unit 5 |
 
 ✅ **Status:** All mapped from official syllabus
 

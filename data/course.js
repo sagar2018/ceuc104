@@ -24,7 +24,7 @@ window.CEUC104_DATA.course = {
       id: "CO1",
       shortTitle: "OOP Principles & Modelling",
       description:
-        "Apply the core principles of object-oriented programming—encapsulation, abstraction, access control, and object relationships—to model real-world entities as classes with appropriate construction, copying, and lifetime behavior.",
+        "Apply the core principles of object-oriented programming encapsulation, abstraction, access control, and object relationships to model real-world entities as classes with appropriate construction, copying, and lifetime behavior.",
       unitRef: "Unit 1",
       conflictFlag: false
     },
@@ -56,7 +56,7 @@ window.CEUC104_DATA.course = {
       id: "CO5",
       shortTitle: "Concurrency & Language Features",
       description:
-        "Analyze concurrent and runtime language features—threads, reflection, meta-programming, and type inference—and compare how object-oriented abstractions are realized across different programming languages.",
+        "Analyze concurrent and runtime language features threads, reflection, meta-programming, and type inference and compare how object-oriented abstractions are realized across different programming languages.",
       unitRef: "Unit 5",
       conflictFlag: false
     }

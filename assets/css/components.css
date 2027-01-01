@@ -240,7 +240,7 @@
 }
 
 .status-unavailable::before {
-  content: "—";
+  content: " ";
   font-weight: 700;
 }
 
